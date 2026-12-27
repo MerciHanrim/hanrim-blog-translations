@@ -1,0 +1,41 @@
+#EN Little Tools
+I made them one at a time, whenever I needed one, and before I knew it there were several.
+
+All of them are free to use.
+
+Merges, converts, and fixes text and e-book files, and tidies up their names all at once. It’s a program for Windows.
+
+Shrinks several images at once and converts them to WebP. Images that wouldn’t get any smaller are left as they are.
+
+Lay similar images side by side and choose among them, leaving scores and notes as you go.
+
+Adds a name plate and a border to a single picture and turns it into a card you can print.
+
+Opens one topic in eight directions, then widens it again into sixty-four ideas.
+
+Draw how resources flow and build up, then run it yourself and see how it behaves.
+
+Except for File Nexus Suite, all of these run in your browser with nothing to install. Read opens the post about the tool, and Open takes you straight to the tool.
+
+When I make something new, I’ll add it here.
+
+#JP 小さな道具
+必要になるたびに一つずつ作っていたら、いつの間にかいくつもになりました。
+
+すべて無料でお使いいただけます。
+
+テキストと電子書籍のファイルをまとめ、変換し、直し、名前まで一度に整理します。Windows用のプログラムです。
+
+複数の画像を一度に軽くし、WebPに変換します。それ以上小さくならない画像は、元のまま残します。
+
+似た画像を並べて広げ、点数とメモを残しながら選びます。
+
+一枚の絵に名札と枠を加えて、印刷できるカードに仕上げます。
+
+一つのテーマを八つの方向に広げ、さらに六十四の考えへと広げていきます。
+
+資源が流れてたまっていく様子を図に描き、実際に動かしながら確かめます。
+
+File Nexus Suiteを除けば、どれもインストールせずにブラウザで使える道具です。Readを押すと紹介の記事が、Openを押すと道具がすぐに開きます。
+
+新しく作ったものができたら、ここに加えておきます。
