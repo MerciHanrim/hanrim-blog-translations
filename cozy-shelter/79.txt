@@ -1,0 +1,25 @@
+#EN The Four Seasons of This House
+[Spring Evening](1)
+I turn my chair toward the cherry blossoms.
+
+[Summer Night](2)
+I leave the window open and listen to the insects outside. Crickets.
+
+[Autumn Day](3)
+I walk a loop along the path in front of the house, stepping on fallen leaves.
+
+[Winter Morning](4)
+There are footprints in the snow. First, I put the kettle on.
+
+#JP この家の四つの季節
+[春の夕暮れ](1)
+桜の見えるほうへ、椅子の向きを変える。
+
+[夏の夜](2)
+窓を開けたまま、虫の声を聴く。こおろぎだ。
+
+[秋の昼](3)
+落ち葉を踏みながら、家の前の道をひとまわり歩く。
+
+[冬の朝](4)
+雪の上に足跡がある。まずは湯を沸かす。
