@@ -1,0 +1,191 @@
+#EN (Release) The Janggi Game I Promised, Rebuilt from Scratch: Cozy Janggi v1.0
+Back in June, I posted [Building a Korean Janggi Web Game, Step by Step](1). The game’s screens are in Korean.
+At the end of that post, I wrote down three things I wanted to do next.
+
+Tuning the difficulty, a game review feature, and a tutorial that explains even the role of each piece.
+
+I said I’d improve them one step at a time, but the work stalled for a long while.
+The things I’d written down stayed on my mind.
+
+So this time, instead of fixing it, I built it again from the start.
+It’s 쉼터 장기 (Cozy Janggi), a 3D janggi game you play on a PC, not in a browser.
+
+I set a wooden janggi board on the floor of a hanok, with late afternoon sunlight coming in.
+It’s a game I made to give to my father.
+
+■ Tuning the difficulty
+
+The web game had four levels of opponents.
+This time, thirteen opponents with names and ratings are waiting. The weakest, "꼬마 솔이" (Little Sol), is rated 350, and the strongest, "은둔 고수" (Hidden Master), is rated 3140.
+
+The ratings come from having the computer play many games against itself.
+They only apply inside this game, so they differ from ratings elsewhere.
+
+On the first launch, the game asks how much janggi you’ve played and recommends a suitable opponent.
+If you keep losing, it suggests an easier opponent or a handicap game in which your opponent plays without a chariot.
+
+■ Game review
+
+You can step back and forth through a finished game, one move at a time.
+It shows how your winning chances changed with each move, and where you made a mistake, a green arrow points to a better one.
+You can also save the game record to a file and open it again.
+
+For those who find it hard to review alone, I added 명인 지도 (master’s guidance).
+When you make a big mistake, the master tells you why and gives you another chance.
+
+■ A fuller tutorial
+
+You learn in fifteen steps, playing them yourself, from how the pieces move to the blocking points, the cannon’s rules, check, and checkmate.
+
+I also added what was missing last time: the role each piece plays.
+After you move a piece yourself, it points out things like why the chariot is worth saving and why the cannon is strong early on.
+
+■ And a little more
+
+· 박보 풀기 (puzzles): 400 problems, from mate in 1 to mate in 5
+· Play with a friend: use an invite code to play with another PC. It connects best on the same Wi-Fi, and between different homes it may not work, depending on the router.
+· 장기 도감 (janggi guide): see words like 뜰장 and 멍군 as scenes on the board
+· 장기 이야기 (janggi stories): six old tales, such as the Goryeo sailor’s pebble janggi and the day Shin Sukju lost
+· Large text and light graphics: for those with tired eyes or older laptops
+
+■ How it differs from the web game
+
+It only runs on Windows PCs, and it’s only in Korean.
+It also doesn’t have the bikjang rule, where the game is drawn when the two generals face each other.
+
+If you’d like to play on your phone or need another language, the web game is still open.
+[Go to the web janggi game](2).
+
+■ How to get it
+
+Easy download: [Get it from Google Drive](3)
+You’ll see a notice that Google can’t scan the file for viruses because it’s large. It doesn’t mean a virus was found.
+
+Download from GitHub: [Download Cozy Janggi v1.0](4)
+
+The files in both places are identical. Just get one from whichever is easier.
+
+1. Download CozyJanggi_v1.0_NoInstall.zip (about 74MB) and unzip it first. It won’t run properly if you start it from inside the zip file.
+2. Run "쉼터 장기.exe" in the folder. No installation needed.
+
+The first time you run it, a "Windows protected your PC" window may appear.
+It shows up because this is a small free game without a code signing certificate. It doesn’t mean anything harmful was found. If you got the file from this post, click "More info" and then "Run anyway", as in the picture below.
+
+If it feels slow, try changing the graphics quality to "가볍게" (light) in the settings.
+
+Anyone can enjoy it for free. However, I don’t permit modifying the game, uploading it under another name, or selling it.
+If you introduce it to someone, I’d be grateful if you shared the address of this post instead of uploading the file again.
+
+■ How it was made
+
+I planned it, decided how it looks and behaves, and made the calls by playing it myself.
+The code and tests were done with Claude, Anthropic’s AI.
+
+· Janggi engine: Fairy-Stockfish 14 (GPLv3)
+· Game engine: Godot Engine 4.8
+· Background art: images made with GPT
+· 장군 and 멍군 voices: AI synthesized speech (TTS For Free)
+· Background music: HEALING SOUND 417 HZ · sonorahealing (Pixabay)
+· Birdsong: Forest Wind with Birds Singing · Eryliaa (Pixabay)
+· Janggi terms: Korea Janggi Association
+
+The engine, fonts, music, and other bundled items follow their own licenses.
+
+This time, I won’t write down "things I want to do next".
+If anything feels awkward when you play, feel free to leave me a note.
+
+#JP （配布）約束していた韓国将棋を、はじめから作り直しました。Cozy Janggi v1.0
+今年の6月に、[韓国将棋のウェブゲームを、少しずつ作っています](1)という記事を書きました。ゲームの画面は韓国語です。
+その記事の最後に、「これからやりたいこと」を三つ書いておきました。
+
+難易度の調整、棋譜を振り返る機能、そして駒の役割まで説明するチュートリアルです。
+
+一歩ずつ磨いていくと言っておきながら、その後は長いあいだ止まっていました。
+書いておいたことが、ずっと心に残っていました。
+
+それで今回は、直すのではなく、はじめから作り直しました。
+ブラウザではなくPCで指す3Dの韓国将棋、쉼터 장기（Cozy Janggi）です。
+
+夕方近くの日差しが入る韓屋の板の間に、木の将棋盤をひとつ置きました。
+父に贈ろうと思って作ったゲームです。
+
+■ 難易度の調整
+
+ウェブ版の相手は4段階でした。
+今回は、名前と点数のついた13人の相手が待っています。いちばん弱い「꼬마 솔이」（ちびっこソリ）が350点、いちばん強い「은둔 고수」（隠れた達人）が3140点です。
+
+点数は、コンピューター同士で何局も指させて付けました。
+このゲームの中だけで使う点数なので、ほかの場所の点数とは違います。
+
+はじめて起動すると、将棋をどれくらい指してきたかを尋ねて、合いそうな相手をおすすめします。
+負けが続くと、もっと易しい相手や、相手が車を落として指す駒落ちの対局をすすめてくれます。
+
+■ 振り返り機能
+
+終わった対局を、一手ずつ前後に動かして見られます。
+一手ごとに勝つ見込みがどう変わったかが表示され、ミスをしたところでは、より良い手を緑の矢印で教えてくれます。
+棋譜をファイルに保存して、あとで開くこともできます。
+
+一人で振り返るのが難しい方のために、「명인 지도」（名人の指導）も入れました。
+大きなミスをすると、名人が理由を話して、指し直す機会をくれます。
+
+■ チュートリアルの充実
+
+駒の動きから、足止め、砲のルール、王手と詰みまで、15の段階を自分で指しながら学びます。
+
+前回足りなかった「それぞれの駒がどんな役割をするのか」も入れました。
+駒を自分で動かしたあと、車はなぜ大事にするのか、砲はなぜ序盤に強いのかを、ひとつずつ押さえてくれます。
+
+■ そして、もう少し
+
+・「박보 풀기」（詰将棋を解く）：1手詰めから5手詰めまで400問
+・友だちと指す：招待コードで、ほかのPCと一緒に指せます。同じWi-Fiがいちばんつながりやすく、別々の家ではルーターによってつながらないこともあります。
+・「장기 도감」（将棋図鑑）：뜰장、멍군といった言葉を盤上の場面で見る
+・「장기 이야기」（将棋の話）：高麗の船乗りの小石の将棋、申叔舟が負けた日など、昔話が6編
+・大きな文字と軽い画質：目がかすむ方や、古いノートPCをお使いの方のために
+
+■ ウェブ版と違うところ
+
+Windows PCでしか動かず、韓国語しかありません。
+王同士が向かい合うと引き分けになる、ビッジャンのルールもありません。
+
+スマートフォンで指したい方や、ほかの言語が必要な方は、ウェブ版もそのまま開いています。
+[ウェブ版の韓国将棋で指す](2)。
+
+■ 入手方法
+
+かんたんに受け取る：[Google ドライブから受け取る](3)
+ファイルが大きいため、Googleがウイルス検査をできないという案内が出ます。ウイルスが見つかったという意味ではありません。
+
+GitHubから受け取る：[Cozy Janggi v1.0をダウンロードする](4)
+
+二つの場所のファイルは同じです。便利なほうからひとつだけ受け取ってください。
+
+1. CozyJanggi_v1.0_NoInstall.zip（約74MB）を受け取り、まず展開します。圧縮ファイルの中から直接起動すると、正しく動きません。
+2. フォルダの中の「쉼터 장기.exe」を実行します。インストールは必要ありません。
+
+はじめて起動するとき、「Windows によって PC が保護されました」という画面が出ることがあります。
+コード署名証明書のない小さな無料ゲームなので出る案内です。有害なものが見つかったという意味ではありません。この記事から受け取ったファイルなら、下の絵のように「詳細情報」を押してから「実行」を押してください。
+
+動きが遅く感じたら、設定で画質を「가볍게」（軽く）に変えてみてください。
+
+どなたでも無料で楽しめます。ただし、ゲームを改変すること、別の名前で公開すること、販売することは認めていません。
+紹介してくださるときは、ファイルを再びアップするかわりに、この記事のアドレスを伝えていただけるとうれしいです。
+
+■ 作り方
+
+私が企画し、見た目と動きを決め、自分で指してみながら判断しました。
+コードとテストは、AnthropicのAIであるClaudeと一緒に進めました。
+
+・将棋エンジン：Fairy-Stockfish 14（GPLv3）
+・ゲームエンジン：Godot Engine 4.8
+・背景画像：GPTで作った絵
+・장군・멍군の声：AI合成音声（TTS For Free）
+・背景音楽：HEALING SOUND 417 HZ · sonorahealing（Pixabay）
+・鳥の声：Forest Wind with Birds Singing · Eryliaa（Pixabay）
+・将棋用語の参考：大韓将棋協会
+
+一緒に入っているエンジン、フォント、音楽などは、それぞれのライセンスに従います。
+
+今回は「これからやりたいこと」を書かないことにします。
+指してみて気になるところがあれば、気軽に書き残してください。

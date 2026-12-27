@@ -1,0 +1,39 @@
+#EN Thirty Thousand Days: Where Am I Now?
+I learned of it while watching a video introducing "晩餐歌" (Bansanka) by tuki.
+
+I liked the story behind the song. Apparently, tuki. had heard this from their parents:
+
+a person lives about 30,000 days.
+
+That thought stayed with me. So I did the math. How many days have I lived so far?
+
+The result was 57.7%.
+
+I had come much farther than I thought.
+
+It was just a number, but I didn’t quite want to leave it at that. So I made a little timeline of a life to keep a record.
+
+Enter your date of birth to see how many days you’ve lived, how many are left on that 30,000-day timeline, and where you are on it.
+
+The broken layout of the thirty-thousand-day calculator on iOS Safari has been fixed.
+(If it doesn't display properly, go to Settings > Safari > clear the cache, and it should look right.)
+
+#JP 三万日、私は今どのあたり
+tuki.の「晩餐歌」を紹介する動画を見ていて知った。
+
+曲が生まれた背景がおもしろかった。親にこんな話を聞いたのだという。
+
+人は一生に約3万日を生きる、と。
+
+その言葉がずっと頭に引っかかった。だから、ただ計算してみた。私は今、何日目を生きているのだろう。
+
+結果は57.7%。
+
+思ったより、ずいぶん先まで来ていた。
+
+数字ひとつにすぎないけれど、そのまま伏せておくのも少し惜しくて、記録がてら小さな人生の時間表を作ってみた。
+
+生年月日を入力すると、これまで生きてきた日数と残りの日数、そして三万日という時間表のどのあたりにいるのかがわかる。
+
+iOS Safariで三万日計算機の表示が崩れる問題を修正しました。
+（うまく表示されない場合は、「設定」から「Safari」を開いてキャッシュを削除し、もう一度ご覧ください。）

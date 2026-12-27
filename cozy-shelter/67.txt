@@ -1,0 +1,99 @@
+#EN (Release) Lotus Studio v0.6.24: Expanding One Topic into 8 Angles and 64 Ideas
+I’ve introduced the flow of picking candidates in Visual Review, finishing cards in Card Studio, and wrapping up in Image Studio.
+This time I’m bringing out a tool of a slightly different kind. It isn’t for making or decorating, but for spreading out and organizing thoughts.
+
+Lotus Studio lets you use Lotus Blossom Brainstorming in your browser. It’s a structured idea method said to have been developed by Yasuo Matsumura of Japan.
+You put one topic in the center, surround it with eight subtopics, and each subtopic gets eight cells of its own.
+Instead of branching freely like a mind map, you push your thinking within a set frame, and I’ve found that this actually takes me deeper.
+
+Lotus Blossom Brainstorming itself is already fairly well known. But the tools I found often went no further than filling in cells in Excel, or borrowing it as one template tucked inside another mind map program.
+They worked, but the results were hard to take in at a glance. This tool started from that frustration.
+
+What you can do with it
+
+You write 73 items in all: 1 central topic, 8 subtopics, and 64 detailed ideas. Since the 8 subtopics repeat once in the center cell of each outer block, a completed lotus diagram shows 81 cells.
+
+Each of the eight directions has its own color, so you can tell at a glance which branch you’re looking at.
+
+You can see the same content three ways: Grid, Separated, and Mind map. Grid is the default screen, laying out all 81 cells for quick filling, and Separated unfolds the center and the eight blocks in a lotus shape. In Mind map view you can spread branches radially or horizontally, fold away the ones you don’t need, and open them again.
+
+Zoom and pan let you move freely around the whole structure.
+
+Your work is saved in the browser automatically, and you can export and import it as JSON, which makes it easy to continue on another device or another day.
+Finished results can be exported as PNG (1×, 2×, or 3× resolution), Markdown, or CSV. Markdown moves nicely into writing tools or Notion, and CSV into Excel or Google Sheets. One-page A4 and A3 printing is also supported.
+You can switch between Korean and English.
+
+Where it’s useful
+
+Use it to find a direction for a new project, or to look at one problem from several angles, such as a travel plan, content topics, or a product idea.
+
+You don’t need to fill all 64 ideas from the start. Write down the eight directions that come to mind from the center first, then expand the ones where your thoughts flow, one at a time. An empty cell remains as a space showing an angle you haven’t looked at yet.
+
+No login, no server uploads
+
+Lotus Studio runs entirely inside your browser.
+You don’t need to sign up or log in, and what you write isn’t sent to any outside server.
+I wanted it to be a tool you just open, use, and close when you want to sort out your thoughts lightly.
+
+Another tool in the Cozy Shelter Studio line
+
+After Visual Review, Card Studio, and Image Studio, it shares the same design language.
+It keeps a consistent look, but I deliberately left this tool its own colors, like the eight-direction palette.
+
+From one cell to the next eight
+
+Sometimes we get stuck not because we have no ideas at all, but because we keep repeating the same thought within one point of view.
+
+Lotus Studio doesn’t come up with answers for you. It opens one topic in eight directions, with room to ask eight more questions in each.
+
+Rather than forcing yourself to fill every cell, use it to find the one cell you haven’t seen yet.
+
+#JP （配布）一つのテーマを8つの視点と64のアイデアに広げる Lotus Studio v0.6.24
+Visual Reviewで候補を選び、Card Studioでカードを仕上げ、Image Studioで整える流れを紹介してきました。画面は韓国語と英語です。
+今回は少し性格の違う道具を一つ出してみます。作ったり飾ったりする道具ではなく、考えを広げて整理する道具です。
+
+Lotus Studioは、日本の松村寧雄（Yasuo Matsumura）さんが開発したとされる構造的な発想法、Lotus Blossom Brainstormingをブラウザの中で使えるようにした道具です。
+真ん中に一つのテーマを置き、まわりを八つのサブテーマで囲み、そのサブテーマ一つひとつがまた自分の八マスを持つ構造です。
+マインドマップのように自由に枝を伸ばすのではなく、決まった枠の中で考えを押し進めるので、かえって深く入っていくことがあります。
+
+Lotus Blossom Brainstorming自体は、すでにかなり知られています。ただ、私が探した道具には、Excelにマスを分けて埋めたり、ほかのマインドマップソフトの中のテンプレート一つとして借りて使ったりする程度のものが多くありました。
+機能はしても、出来上がりが目に入りにくかったのです。その物足りなさから始めた道具です。
+
+何ができるのか
+
+自分で書くのは、中心テーマ1個、サブテーマ8個、細かなアイデア64個の合わせて73個です。ただし、サブテーマ8個は外側の各ブロックの中心にも一度ずつ現れるので、完成したロータス図は全部で81マスに見えます。
+
+八つの方向にそれぞれ違う色を付け、今どの枝を見ているかがひと目で分かるようにしました。
+
+Grid（格子）、Separated（分離）、Mind map（マインドマップ）の三つの表示で、同じ内容を違う形で見られます。Gridは81マスを一度に置いて手早く埋める基本の画面で、Separatedは中心と八つのブロックの関係を蓮の花の形に開いて見せます。Mind mapの表示では放射状や左右に枝を伸ばせて、要らない枝は畳んでおき、また開くこともできます。
+
+ズームと移動で、全体の構造を自由に行き来できます。
+
+作業中の内容はブラウザに自動で保存され、JSONで書き出したり読み込んだりできるので、別の端末や別の日に続けるのも楽です。
+仕上がった結果は、PNG（1倍・2倍・3倍の解像度）、Markdown、CSVで書き出せます。Markdownは執筆ツールやNotionに、CSVはExcelやGoogleスプレッドシートに移しやすく、A4・A3一枚の印刷にも対応しています。
+韓国語と英語の切り替えにも対応しています。
+
+どんな場面で使えるか
+
+新しいプロジェクトの方向を決めるときや、旅行の計画、コンテンツのテーマ、製品のアイデアのように、一つの問題をいくつもの視点から眺めるときに使えます。
+
+最初から64個のアイデアを全部埋める必要はありません。中心テーマから思い浮かぶ八つの方向を先に書き、考えがつながりやすい枝から一つずつ広げれば大丈夫です。空いたマスも、まだ見ていない視点を示す場所として残ります。
+
+ログインもサーバーへのアップロードもありません
+
+Lotus Studioは、完全にブラウザの中だけで動きます。
+どこかに登録したりログインしたりする必要はなく、書いた内容が外部のサーバーに送られることもありません。
+気軽に考えを整理したいとき、ただ開いて使って閉じればいい道具にしたかったのです。
+
+Cozy Shelter Studioシリーズのもう一つの道具
+
+Visual Review、Card Studio、Image Studioに続き、同じデザインの言葉を共有する道具です。
+見た目の統一感は保ちながら、八方向のパレットのように、この道具だけの色はあえて残しました。
+
+一つのマスから次の八マスへ
+
+考えが行き詰まるのは、アイデアがまったくないからというより、一つの視点の中だけで同じ考えを繰り返しているから、という場合があります。
+
+Lotus Studioは、答えを代わりに作る道具ではありません。一つのテーマを八方向に分け、それぞれの方向でまた八回問いかけられる席を用意します。
+
+すべてのマスを無理に埋めるより、これまで見えなかった一マスを見つけるために使ってみてください。

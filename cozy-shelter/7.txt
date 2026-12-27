@@ -1,0 +1,53 @@
+#EN (Release) A Tool I Made for Working with Text and E-book Files
+(Added December 2026) File Nexus Suite 2.1.1 is out. You can read the new post [here](1).
+
+I work with files a lot. After enough moments of thinking, “it’d be handy to have something for this,” I ended up making a tool myself.
+If you often work with text files, e-books (EPUB), or PDFs, you might recognize the feeling.
+The tool is called File Nexus Suite, with a separate tab for each feature.
+
+Text Merger: combines several files such as TXT, DOCX, PDF, and XLSX into one TXT or MD file
+Text Converter: batch converts between TXT and EPUB
+Tag Editor: adds or removes tags in filenames in bulk and adjusts the padding of numbers at the start of filenames
+Batch Renamer: renames folders and files in bulk, with options such as adding a number prefix or finding and replacing text
+Text Fixer: tidies the paragraphs of text files with jumbled line breaks
+Bulk Fixer: applies Text Fixer to many files at once
+
+It’s a portable version, so there’s no installation; just unzip it wherever you like and run the exe. A Windows security warning may appear the first time you run it, because it’s a personally made program without a code signing certificate. You can ignore it and run it.
+
+I applied for review to get a code signing certificate, but was turned down for not being well known enough and having too few Stars. So for now I have no choice but to distribute it with the warning.
+
+I’m not a professional developer. I just made this because I needed it, so there are probably rough edges. I’m sharing it in case it helps anyone doing similar work, even a little.
+
+If you try it and like it, I’d be happy if you logged in to the GitHub page and pressed Star at the top right 😊
+
+GitHub: [https://github.com/MerciHanrim/FileNexusSuite](2)
+
+Get the zip file from the link below, unzip it, and run the exe.
+▶ [Download (last Python version v1.1.4)](3)
+
+#JP （配布）テキスト・電子書籍ファイルの作業で使おうと作ったツール
+（2026年12月追記）File Nexus Suite 2.1.1が出た。新しい記事は[こちら](1)で読める。
+
+ファイルの作業をよくしていると、こういうものが一つあれば楽なのにという思いが積もって、自分で作ることになった。
+テキストファイルや電子書籍（EPUB）、PDFのようなものを扱うことが多い方なら、一度は共感できるかもしれない。
+File Nexus Suiteという名前のツールで、タブ一つずつに機能を収めた構造だ。
+
+Text Merger：TXT、DOCX、PDF、XLSXのような複数のファイルを、TXTかMDのファイル一つにまとめる
+Text Converter：TXT ↔ EPUB形式に一括変換する
+Tag Editor：ファイル名にタグを一括で付けたり外したりし、前に付いた数字の桁埋めも整える
+Batch Renamer：フォルダ名とファイル名の一括変更。前に番号を付ける、検索して置き換えるなどができる
+Text Fixer：改行がばらばらのテキストファイルの段落を整える
+Bulk Fixer：Text Fixerを複数のファイルに一度に適用する
+
+ポータブル版なのでインストールは不要で、zipを好きな場所に展開してexeを実行すればいい。はじめて実行するときにWindowsのセキュリティ警告が出ることがあるが、個人が作ったプログラムでコード署名証明書がないためだ。無視して実行すればいい。
+
+コード署名証明書を受けようと審査を申し込んだのだが、知名度とStarの数が足りないという理由で落ちた。だから当分は、警告が出たまま配布するしかない。
+
+専門の開発者が作ったわけでもなく、自分が必要だから作っただけなので足りないところがあるかもしれないが、似た作業をする方に少しでも役立てばと思って共有してみる。
+
+使ってみて気に入ったら、GitHubのページにログインして右上のStarを押してもらえるとうれしい 😊
+
+GitHub：[https://github.com/MerciHanrim/FileNexusSuite](2)
+
+下のリンクからzipファイルを受け取り、展開してexeを実行すればいい。
+▶ [ダウンロード（Python最後のバージョンv1.1.4）](3)

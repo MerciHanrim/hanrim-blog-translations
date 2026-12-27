@@ -1,0 +1,89 @@
+#EN One Voice
+The tarot is finished. To be exact, one ideal came to an end with two different conclusions.
+
+From the start I was after one thing. A tarot deck whose 78 cards all looked as though the same hand had painted them, the way one artist paints a series with a single brush. A deck that spoke in one voice from beginning to end, without seeming to change painters from card to card.
+
+The Major Arcana achieved that ideal three times. Old Book, Night, Dawn. Old Book wasn’t really my first attempt. It was a return to something I’d once erased. As I redrew the same 22 cards three times, the look went from old book to painting to watercolor. The voice changed each time, but it held steady across all 22 cards in each set. All three sets are finished. Now I can lay them side by side and draw a card a day.
+
+Old Book · Night · Dawn, three sets of Major Arcana
+
+I stopped work on the Minor Arcana while still pursuing that ideal.
+
+At first I finished the Wands, Cups, and Swords in the Old Book version. I started the Pentacles and stopped. Then I began drawing them all again from the beginning in a new way. I had newly finished the Cups and was working on the Wands.
+
+Midjourney was the best at bringing out that single voice. It only came through when the whole image emerged at once. Building it up one line at a time didn’t bring it out.
+
+But for the same reason, the count was always trouble.
+
+A Wands card has to show exactly as many wands as its number calls for. The same goes for cups and swords. Unless I could place each line one by one, as in vector drawing, it was hard to get AI-generated images to show the right number every time once there were more than five. One object would disappear, or an extra would turn up. I tried everything I could within those limits. After nearly two months of wrestling with them, I decided to end the journey there.
+
+Looking back, there were tools I made during those two months.
+
+I needed somewhere to put several drafts of a card side by side and see which got the count right and which stayed true to the voice. So I made a tool to lay out the candidates, rate them with stars, and pick the one that felt right. That was Deck Wall.
+
+Once a card was finished, I needed something to set the border and title, so I made Card Studio. A tool to convert images for posting on the blog and a tool to shrink file sizes were added one by one. When I had named them all, there were four.
+
+Each had been made when it was needed, so they all looked different. The colors differed, and even the way versions were written differed from tool to tool. That bothered me, so I decided to set a standard. I took Deck Wall, the one I had used longest, as the reference and put everything into a table, from colors and spacing down to the small letters in the header. Then I revised the other three to follow it.
+
+The day the four looked like one set, I thought that was the finish.
+
+But as I closed the journey of the Minor Arcana and decided to make no more tarot, the standard itself was shaken.
+
+There was no longer a reason for the tools to share a brand look. They were tools for working with images, not cards. Sage green and paper textures gave way to more businesslike colors. That left half as many tools following the design table I’d spent half a day putting together.
+
+I do not use Deck Wall anymore. Instead, its function of comparing candidates side by side was sifted and polished and born again under the name Visual Review. A tool born to choose drafts that kept one voice moved on to be a general image review tool that has nothing to do with cards.
+
+Image Studio stayed on and even grew. What began as adding a single line of text, because I wanted to leave a copyright mark, became a feature where you can choose the font, point to a position among nine spots, and even lay a signature image on top.
+
+Looking back, the order was a little strange.
+
+I made tools to carry one voice through to the end. With the Minor Arcana, the method reached its limit, and the tools were what remained. I even made a design table to decide how their colors should go together. Even though only one tool follows it now.
+
+The Major Arcana achieved that voice in three sets, and the Minor Arcana chased the same voice as far as it could go and stopped. Neither was a failure. One went to the end, and the other went to its limit. The tools made in between are still moving, each in its own place.
+
+The three finished sets can be seen through Today's Tarot at the top of the blog, or by going straight to cozy-tarot.pages.dev.
+
+#JP ひとつの声
+タロットが終わった。正確には、ひとつの理想が二つの違う結末を迎えて終わった。
+
+私が追いかけてきたのは、最初からひとつだった。一人が一本の筆で連作を描くように、同じ手で78枚すべてを描いたようなタロット。カードごとに画家が替わったようには見えない、ひとつの声で最初から最後まで続くデッキ。
+
+大アルカナは、その理想を三度かなえた。古書、夜、夜明け。古書は、実は最初の試みではない。一度消したものの続きを、また描き始めたのだ。同じ22枚を三度描き直すうちに、古い本のようだった絵は、絵画になり、水彩画になった。そのたびに声は違ったが、一組の中では22枚を通して揺らがなかった。三組とも仕上がり、今は並べて広げて、一日に一枚ずつ引くことができる。
+
+古書 · 夜 · 夜明け、三組の大アルカナ
+
+小アルカナは、その理想を追ううちに止まった。
+
+もともと古書版で、ワンド、カップ、ソードまで終えた。ペンタクルを始めて、止まった。それから、新しいやり方で最初からもう一度描き始めた。カップを新たに仕上げ、ワンドを進めているところだった。
+
+そのひとつの声をいちばんうまく描き出せるのは、Midjourneyだった。線を一本ずつ引くやり方ではなく、絵が丸ごと浮かび上がるやり方でなければ、その声は出なかった。
+
+ところが同じ理由で、数はいつも厄介だった。
+
+ワンドのカードには、カードの数字と同じ本数の杖が要る。カップなら杯、ソードなら剣が、やはり数字と同じ数だけ要る。ベクター描画のように線を一本ずつ置いていくのでなければ、AIが描く絵で五つを超える数を毎回ぴたりと合わせるのは難しかった。ひとつ欠けたり、ひとつ増えたりした。その中でできることは全部試した。二か月近くその限界と格闘して、そこで旅を終えることにした。
+
+振り返れば、その二か月のあいだに作った道具があった。
+
+同じカードの案を何枚も出して、どれが数が合っているか、どれがあの声から外れていないかを目で比べる場所がなくて、作った道具だった。候補を並べて表示し、星をつけて、これだというものを選ぶためのもの。それがDeck Wallだった。
+
+カードが仕上がると、今度は縁と題を据える場所が必要で、Card Studioを作った。画像をブログに載せやすく変える道具、容量を小さくする道具も、ひとつずつ増えた。名前をつけてみると、四つになっていた。
+
+それぞれ必要なときに作ったものだから、姿はばらばらだった。色も違えば、バージョンの書き方も道具ごとに違った。それが目について、基準をひとつ立てることにした。いちばん長く使っていたDeck Wallを基準点に置き、色と余白、ヘッダーにつく小さな文字ひとつまで表にまとめた。その表に従って、残りの三つを直した。
+
+四つがひと揃いに見えるようになった日、それで完成だと思った。
+
+ところが、小アルカナの旅を締めくくり、もうタロットは作らないと決めると、その基準そのものが揺らいだ。
+
+ブランドの色調を合わせる理由がなくなった道具たちだった。どのみち、カードではなく画像を扱う作業道具なのだから。セージ色と紙の質感の代わりに、もっと事務的な色に変わった。半日かけてまとめた基準表に従う道具は、そうして半分に減った。
+
+Deck Wallは、もう使っていない。その代わり、候補を並べて比べるあの機能が選び抜かれ、磨かれて、Visual Reviewという名前で生まれ直した。ひとつの声を守る案を選ぶために生まれた道具が、カードとは関係のない一般の画像確認の道具へと移っていった。
+
+Image Studioは残り、むしろさらに育った。著作権表示を残したいという一言から、はじめは文言をひとつ入れるだけだった。それがいつのまにか、フォントを選び、九つの位置からひとつを選び、署名画像まで重ねられる機能になった。
+
+振り返ってみると、順番が少しおかしかった。
+
+ひとつの声を最後まで守ろうと道具を作った。小アルカナでその手法が限界に突き当たり、道具だけが残った。道具どうしの色をどう合わせるか、基準表まで一枚できた。肝心のその表に従う道具は、今ではひとつだけなのに。
+
+大アルカナは三組でその声をかなえ、小アルカナは同じ声を追って行けるところまで行き、止まった。どちらも失敗ではなかった。ひとつは最後まで行き、ひとつは限界まで行った。そのあいだに作った道具たちは、それぞれの場所で動き続けている。
+
+仕上がった三組は、ブログ上部のToday's Tarotから、または cozy-tarot.pages.dev に直接行けば見ることができる。

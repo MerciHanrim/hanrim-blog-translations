@@ -1,0 +1,253 @@
+#EN (Release) Visual Review v2.1.10: A Tool for Comparing and Rating Images Side by Side
+Once you have several similar images, choosing is harder than you’d think.
+
+If you compare them by opening and closing files one by one, it’s hard to remember the fine differences in the one you just saw. File names alone don’t tell you what differed, and as you move the ones you like somewhere else, your selection criteria blur at some point.
+
+I needed a place to lay the images out together and compare them.
+
+Visual Review is a tool I made to compare and sort multiple images, photos, and card drafts side by side in the browser.
+
+There’s nothing to install; just open the HTML file and use it. Drag in images or folders, look over the candidates, and leave scores, verdicts, categories, and notes.
+
+The images you load and the ratings you give them aren’t sent to an external server.
+
+From Deck Wall to Visual Review
+
+This tool started with tarot cards.
+
+After making several drafts of the same card, I needed a place to compare which image really carried the symbol, and which hadn’t strayed from the style of the whole deck.
+
+Deck Wall was the tool I made to spread candidates side by side, give them stars, and pick images.
+
+At first it was close to a tool just for vertical tarot cards. It centered on grouping by card number and comparing candidates for the same card in one row.
+
+As I wrapped up work on the tarot project, I no longer needed Deck Wall.
+
+But there was no reason to throw away the side-by-side comparing and rating along with it. I stripped out the structure tied only to tarot and reworked it for ordinary images too, including photos and illustrations.
+
+And so Deck Wall became Visual Review.
+
+Spread them out and look
+
+Visual Review has two project types: General Image · Photo Review and Tarot · Card Deck.
+
+In the general image mode you can view photos and illustrations of different ratios as they are. If you like, you can also unify them as square, landscape, or portrait thumbnails.
+
+The Tarot · Card Deck mode offers defaults that suit vertical cards and a way to compare candidates.
+
+You can add images one at a time or load a whole folder. Images in subfolders are read too.
+
+You can change the number of columns, spacing, and whether file names show, and choose to show the whole image uncropped or fill the area. You can also change the margin color to suit bright or dark images.
+
+With many images spread across the screen, differences show more easily than when opening files one at a time.
+
+Take in the overall impression first, pick the candidates that catch your eye, then open only the ones you need at full size to check the details.
+
+Scores, verdicts, and notes
+
+In Visual Review you can give each image stars and mark it Pick, Hold, or Reject. You can also make your own categories or write review notes.
+
+Comparing images isn’t only about ranking them.
+
+Some you can pick right away, while others need more thought. Sometimes you need to note why you rejected one, or what to fix later.
+
+Check the boxes on several images and a selection bar appears at the bottom of the screen. You can mark the selected ones as Pick or remove them from the list all at once, or gather just the chosen candidates in a separate window to compare.
+
+Once ratings pile up, you can sort by highest score, verdict, or category. There are also filters to show only unrated, Pick, Hold, or Reject images.
+
+These are there so you don’t lose track of what you’re reviewing, even with many candidates.
+
+Opening large to check details
+
+After getting the overall impression in the gallery, you can open one image large and check the details.
+
+Zoom in and out smoothly with the mouse wheel or the + and − keys. Drag the enlarged image with the mouse to move around, and a minimap at the top right shows where you are.
+
+You can also click the minimap, or drag the marked area in it, to jump elsewhere.
+
+The 0 key shows the image at 100% of its original pixels, and the F key returns it to fit the screen. The Esc key closes the preview window.
+
+With several images, the left and right arrow keys flip quickly between them. While you zoom with the mouse wheel, the page behind stays fixed so it doesn’t move.
+
+The flow is to see the overall mood in the gallery, and check differences that are hard to judge at a glance, like fine texture, edges, focus, and sharpness, in the enlarged view.
+
+Comparing only the finalists side by side
+
+After checking images one by one, you can gather just the remaining candidates and compare them.
+
+Check the boxes on images in the gallery and press "Compare selected", and only the checked ones appear side by side in a separate comparison window.
+
+Images that looked alike when flipping through files show clearer differences in composition, color, light direction, and detail once they sit close together at the same size.
+
+The file name and stars appear under each image. You can choose the final one while checking the ratings you left earlier.
+
+This doesn’t rearrange the whole list; it sets aside just the few you’re weighing and compares them for a moment. Close the comparison window and your gallery and ratings stay as they were.
+
+In the separate "Compare Images" tab, you can arrange all candidates in set layouts.
+
+General image mode uses 2×2, 3×2, and 4×2 layouts, while Tarot · Card Deck mode compares two to six in a single row.
+
+You can save the current view as a PNG, with the sort order, filters, and layout reflected in the image. Share it to show the comparison, or keep it as a record of how you made your choice. The tarot card candidates I posted earlier in [One Voice](1) were saved this way too.
+
+The 1×, 2×, and 3× save qualities set the resolution of the exported comparison screen. They don’t improve the quality of the original images.
+
+Carrying your ratings forward
+
+Sometimes you need your ratings to carry over after closing the browser.
+
+Visual Review can export the scores, verdicts, categories, and notes you left on images as a JSON file.
+
+When you come back, load the images under the same filenames and import the review data to link each file to its previous review record.
+
+The original images aren’t stored inside the review file. Only the rating information is kept separately, so the images you reload need the same file names as before.
+
+Used together with saving the current view as PNG, you can keep both review data to edit later and a comparison to show others.
+
+Your originals aren’t touched
+
+Visual Review doesn’t modify or delete original images.
+
+Removing images from the list, or using "Clear all & release memory", only tidies the current list loaded in the browser. The original files on your PC stay as they were.
+
+Everything happens in the browser, and images and ratings aren’t sent to any outside server.
+
+However, if you close the page or clear the memory, the current ratings left in the browser are gone too. If there are records you want to keep, export the review data first.
+
+A tool for the process of choosing
+
+Visual Review doesn’t pick the good images for you.
+
+Which image fits better is for you to decide. What the tool does is show the candidates side by side under the same conditions and keep your judgments organized so you don’t forget them.
+
+It was born to choose drafts that would keep the tarot cards in one voice, but now you can use it to review photos, illustrations, and design candidates that have nothing to do with cards.
+
+Looking back, what remained from Deck Wall wasn’t the shape of tarot cards but the way of comparing.
+
+Visual Review is a small review space where, instead of opening and closing images one by one, you lay them out, look, record, and pick the final one.
+
+#JP （配布）画像を並べて比較・評価する道具、Visual Review v2.1.10
+似た画像が何枚もできると、選ぶのは思ったより難しくなる。画面は韓国語と英語だ。
+
+ファイルを一つずつ開いては閉じて比べると、少し前に見た画像の細かな違いが思い出しにくい。ファイル名だけでは何が違ったのか分からず、気に入った候補を別の場所に移していると、いつの間にか選ぶ基準もぼやけてくる。
+
+画像を一か所に広げて比べる場所が必要だった。
+
+Visual Reviewは、複数の画像や写真、カードの試案をブラウザの中で並べて比べ、分類するために作った道具だ。
+
+別のソフトをインストールしなくても、HTMLファイルを開けばすぐに使える。画像やフォルダをドラッグして候補を見ながら、点数と判定、分類とメモを残せる。
+
+読み込んだ画像と評価の情報は、外部のサーバーには送られない。
+
+Deck WallからVisual Reviewへ
+
+この道具の始まりはタロットカードだった。
+
+同じカードの試案を何枚も作ったあと、どの画像が象徴をきちんと宿しているか、どちらがデッキ全体の画風から外れていないかを比べる場所が必要になった。
+
+候補を並べて広げ、星を付けて、採用する画像を選ぶために作った道具がDeck Wallだった。
+
+最初は縦長のタロットカード専用に近い道具だった。カード番号でまとめ、同じカードの候補を一列に置いて比べるのが中心だった。
+
+タロットの制作を終えると、Deck Wallを使い続ける用はなくなった。
+
+しかし、画像を並べて比べ、評価する機能まで一緒に捨てる理由はなかった。タロットだけに縛られた構造を取り払い、写真やイラストを含む一般の画像にも使えるように整え直した。
+
+こうしてDeck Wallは、Visual Reviewという名前に変わった。
+
+一か所に広げて眺める
+
+Visual Reviewには、「General Image · Photo Review（一般画像・写真レビュー）」と「Tarot · Card Deck（タロット・カードデッキ）」の二つのプロジェクト形式がある。
+
+一般画像のモードでは、比率の違う写真やイラストを元の比率のまま見られる。必要なら、正方形や横長、縦長のサムネイルに揃えることもできる。
+
+タロット・カードデッキのモードでは、縦長のカードを見やすい初期設定と、候補を比べる方法を用意している。
+
+画像は一枚ずつ追加することも、フォルダ単位で読み込むこともできる。下位フォルダの画像も一緒に読み込む。
+
+列の数と画像の間隔、ファイル名の表示を変えられ、画像を切らずに全体を表示するか、領域を埋めるかも選べる。明るい画像と暗い画像に合わせて、周りの余白の色も変えられる。
+
+画面に何枚も広げると、ファイルを一つずつ開くときより違いが見えやすい。
+
+まず全体の印象を眺め、目にとまる候補を選んでから、必要な画像だけを大きく開いて細部を確かめられる。
+
+点数と判定、メモを残す
+
+Visual Reviewでは、画像ごとに星を付け、「Pick（採用）」「Hold（保留）」「Reject（除外）」の判定を指定できる。独自の分類を作ったり、検討メモを書いたりもできる。
+
+画像を比べるときに必要なのは、順位を決めることだけではない。
+
+すぐに採用できる画像もあれば、もう少し悩むべき画像もある。除外する理由や、あとで直す部分を記録しておくべきときもある。
+
+複数の画像のチェックボックスを選ぶと、画面の下に選択操作のバーが現れる。選んだ項目をまとめてPickにしたり一覧から外したりでき、選んだ候補だけを別の画面に集めて比べることもできる。
+
+評価がたまったら、点数の高い順や判定順、分類順に並べ替えられる。未評価・Pick・Hold・Rejectの画像だけを見るフィルターもある。
+
+候補が多くなっても、今何を検討しているのかを見失わないための機能だ。
+
+大きく開いて細部を確かめる
+
+ギャラリーで全体の印象を眺めたあとは、画像を一枚大きく開いて細部を確かめられる。
+
+マウスホイールかキーボードの+・−キーで、連続して拡大・縮小できる。拡大した画像はマウスでドラッグして移動しながら見られ、右上のミニマップには今見ている位置が表示される。
+
+ミニマップをクリックするか、その中の表示範囲をドラッグして、別の位置へすぐに移ることもできる。
+
+0キーは画像を元のピクセル基準の100%で表示し、Fキーは今の画面に合う大きさに戻す。Escキーはプレビューの画面を閉じる。
+
+画像が何枚もあるときは、左右の矢印キーで前後の画像を素早くめくれる。マウスホイールで拡大しているあいだは、後ろの本文が動かないように固定される。
+
+全体の雰囲気はギャラリーで見て、小さな質感や境目、ピントや鮮明さのように一目では判断しにくい違いは、拡大画面で確かめる流れだ。
+
+最後の候補だけを選んで並べて比べる
+
+画像を一枚ずつ確かめたあとは、残した候補だけを一か所に集めて比べられる。
+
+ギャラリーで画像のチェックボックスを選んで「Compare selected（選択項目を比較）」を押すと、チェックした画像だけが別の比較画面に並んで表示される。
+
+ファイルを一つずつめくると似て見えた画像も、同じ大きさで近くに置くと、構図や色合い、光の向き、細部の描写の違いがよりはっきりする。
+
+各画像の下にはファイル名と星も一緒に表示される。先に残した評価を確かめながら、最後の候補を選べる。
+
+この機能は一覧全体を並べ直すのではなく、今悩んでいる数枚だけを一時的に取り出して比べる方式だ。比較画面を閉じれば、元のギャラリーと評価の内容はそのまま残る。
+
+別にある「Compare Images（画像比較）」タブでは、すべての候補を決まったレイアウトで配置できる。
+
+一般画像のモードでは2×2、3×2、4×2の形を使い、タロット・カードデッキのモードでは二枚から六枚までを一列に置いて比べる。
+
+今の並べ替えとフィルター、配置の状態はPNGファイルで保存できる。比較の結果をほかの人に見せたり、選んだ過程を記録に残したりするときに使える。以前[ひとつの声](1)に載せたタロットカードの候補画像も、この機能で保存した結果だった。
+
+保存画質の1×・2×・3×は、書き出す比較画面の解像度を決める機能だ。元の画像そのものの画質を上げる機能ではない。
+
+評価の結果を引き継いで使う
+
+ブラウザを閉じたあとも、評価の内容を引き継ぎたいときがある。
+
+Visual Reviewは、画像に残した点数と判定、分類とメモをJSONファイルに書き出せる。
+
+次に同じ名前の画像をもう一度読み込んで評価データを取り込むと、以前の記録が各ファイルに再びつながる。
+
+元の画像を評価ファイルの中に入れる方式ではない。評価の情報だけを別に保管するので、読み込み直す画像のファイル名は以前と同じでなければならない。
+
+今の表示をPNGで保存する機能と併せて使えば、あとで編集し直す評価データと、ほかの人に見せる比較結果の両方を残せる。
+
+元のファイルには触れない
+
+Visual Reviewは、元の画像を書き換えたり削除したりしない。
+
+画像を一覧から外しても、「Clear all & release memory（すべて消去・メモリ解放）」を使っても、ブラウザに読み込んだ今の一覧が整理されるだけだ。PCに保存された元のファイルはそのまま残る。
+
+作業はブラウザの中で行われ、画像と評価の情報は外部のサーバーには送られない。
+
+ただし、ページを閉じるかメモリを空けると、ブラウザに残っていた今の評価も消える。残しておきたい記録があれば、先に評価データを書き出さなければならない。
+
+選ぶ過程のための道具
+
+Visual Reviewは、良い画像を代わりに選んでくれる道具ではない。
+
+どの画像がより合うかは、結局使う人が決めることだ。この道具がするのは、候補を同じ条件で広げて見せ、判断した内容を忘れないように整理することだ。
+
+タロットカードのひとつの声を守る試案を選ぶために生まれたが、今はカードに関係なく、写真やイラスト、いくつものデザイン候補を検討するのに使える。
+
+振り返ると、Deck Wallから残ったのはタロットカードの形ではなく、比べる方法だった。
+
+Visual Reviewは、画像を一枚ずつ開いては閉じるかわりに、一か所に広げて、見て、記録して、最後の候補を選ぶための小さな検討の場だ。

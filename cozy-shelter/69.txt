@@ -1,0 +1,97 @@
+#EN Things Just Plausible Enough
+It happened again a few days ago.
+I typed a few words into the search box, looking for a source. There at the top, as always, was that summary.
+I read it. Nothing in it was wrong. It just felt thin.
+
+I couldn’t see who had written it, what they based it on, which paper it came from, or how long anyone had spent looking into what lay behind that sentence.
+There were just a few lines that sounded plausible enough.
+
+Searching used to feel like looking down into one well after another.
+Some were shallow and some were deep, but at least I leaned over and looked for myself.
+Now it feels like being handed a glass of water someone has already drawn.
+It quenches my thirst, but I drink without knowing which well it came from.
+
+I know it is not only me.
+People who have been searching for a long time say similar things these days.
+Good writing and painstakingly gathered material are surely out there somewhere, yet the one line of summary laid on top catches the eye first, and the clicking ends there.
+The original writing is still where it was, but fewer people reach it.
+
+The strange thing is that the summary isn’t entirely wrong.
+If it were plainly wrong, it would be easy enough to dismiss. Because it sounds right, it’s harder to question.
+Shallow, yet plausible. That’s what makes it so difficult.
+
+I use it too, of course.
+When I’m in a hurry, I read the summary first.
+Sometimes I feel a little sheepish about how readily I lean on it.
+
+So lately I’ve been doing things a little differently.
+
+I type my search terms and add '-ai' at the end.
+Often that keeps the summary from appearing. It doesn’t work every time, but my fingers are used to it now. It’s almost a habit.
+
+Below the results, a tab called ‘Web’ hides beside ‘All,’ ‘Images,’ and ‘Videos.’
+If you don’t see it, open ‘More’ to find it. Select ‘Web’ and you’re back on the old familiar screen, with ten links in a row.
+
+After learning that adding &udm=14 to the end of the address brings up the same screen, I registered that whole address in my browser's search engine settings.
+Now there is nothing more to do. I just type something into the search box, and that screen opens from the start.
+
+I know there are browser extensions too. I hear they hide the summary automatically once you install one.
+I haven’t tried one yet. I suppose I’ve decided I can live with this much effort.
+
+For material that really needs evidence, I go one step further.
+Instead of Google, I open a search tool for academic papers, and instead of a summary, I open the original first.
+
+It is slow. But the slowness is not bad.
+
+Lately I’ve found myself weighing a quick, good-enough answer against a deeper one that takes time to find.
+I haven’t settled on an answer.
+Today I just wanted to write down that I’m still weighing the two.
+
+#JP ほどほどにもっともらしいもの
+数日前もそうだった。
+資料をひとつ探そうと、検索窓にいくつか言葉を打ち込んだのだが、いちばん上に出るのは、いつもあの要約だった。
+読んでみると、間違ったことは言っていない。ただ、どこか薄かった。
+
+誰が何を根拠にそう書いたのか、どの論文から来たのか、その一文の後ろにどれほど長く調べた人がいたのかは、見えない。
+ただ、ほどほどに筋の通った文が数行あるだけだ。
+
+以前の検索は、いくつもの井戸をのぞき込むようなものだった。
+浅い井戸もあれば深い井戸もあったが、少なくとも自分で身をかがめて、中をのぞいていた。
+今は、誰かが先に汲んでくれた水を一杯受け取るような気がする。
+喉は潤うけれど、その水がどの井戸から来たのかは知らないまま飲んでいる。
+
+私だけではないことは、わかっている。
+長く検索を使ってきた人たちも、このごろは似たようなことを言う。
+良い文章や、長く手をかけた資料はきっとどこかにあるのに、その上にのった要約の一行が先に目に入り、クリックはそこで終わる。
+もとの文章はそのままなのに、たどり着く人が減っていくわけだ。
+
+妙なのは、その要約がひどく間違っているわけでもないことだ。
+明らかに間違っていれば、ふるいにかけるのも簡単だろう。正しそうに聞こえるから、かえって疑いにくい。
+浅いのに、もっともらしい。それがいちばん困る。
+
+かといって、私もこれを使わずに暮らしているわけではない。
+急ぐときは、私もその要約から読む。
+便利だと知りながら便利さに寄りかかる自分が、少し気恥ずかしくなることがある。
+
+だから最近は、少しやり方を変えている。
+
+検索窓に言葉を入れて、終わりに「-ai」というひと言をつけ足す。
+そうすると、あの要約が出ない日が多い。毎回効くわけではないが、手になじんで、今ではほとんど癖になった。
+
+検索結果の画面の下には、「すべて」「画像」「動画」の横に「ウェブ」というタブが隠れている。
+見当たらなければ「もっと見る」を押す。「ウェブ」を選ぶと、リンクが十個ずらりと並んだ、見慣れた画面に戻る。
+
+アドレスの末尾に &udm=14 をつけても同じ画面が出ると知ってからは、いっそブラウザの検索エンジンの設定に、そのアドレスを丸ごと登録しておいた。
+もう別に手を加える必要はなく、検索窓に何か打つだけで、最初からその画面が開く。
+
+拡張機能があることも知っている。入れておけば、気にする必要もなく勝手に隠してくれると、みんな言う。
+まだ手は出していない。このくらいの手間はかまわないと、自分でそう決めているのだろう。
+
+本当に根拠が必要な資料は、ここからもう一歩進む。
+Googleの代わりに論文検索の道具を開き、要約の代わりに原文をまず開いてみる。
+
+遅い。けれど、その遅さは悪くない。
+
+すぐに手に入るほどほどの答えと、時間をかけて見つける深い答えを、このごろはよく天秤にかける。
+答えを出したわけではない。
+ただ、今もその二つを天秤にかけていることを、今日は書き留めておきたかった。

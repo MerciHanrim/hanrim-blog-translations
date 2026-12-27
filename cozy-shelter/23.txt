@@ -1,0 +1,65 @@
+#EN I Thought It Was Working
+I spent the whole morning working on the translation feature.
+
+It started while I was browsing Tistory blogs. On the blog [[골방에서 영화나](1)] (movies in a back room), I found multiple languages offered without the Google Translate widget. I was curious how, and decided to build it myself.
+
+At first I tried adding the GTranslate widget and calling 'doGTranslate()' directly. The translation worked. But every time I moved to another page, the widget box showed up again. It wasn’t clean. In the end I switched to clicking the widget’s internal '. glink' directly with JS, and only then did it work reliably.
+
+Another hurdle was fonts. Translating into JP or CN mixed different fonts on the same line. I solved it by detecting the translation state and swapping the font chain, but it took quite a lot of time.
+
+I thought about adding the Google Translate widget’s wording, but it didn’t fit the mood of the blog, so I left it out. I kept just the four language buttons, quietly.
+
+But in the afternoon, another problem was waiting.
+
+I got feedback from my first follower, T.⁠Juli. They couldn’t write in the guestbook. With the guestbook blocked, they couldn’t even tell me directly. It was a note they’d quietly left in a comment on a blog I’d visited.
+
+At first I was puzzled. It had definitely worked when I tested it myself. Then it dawned on me: I’d tested while logged in. For a visitor without an admin login, it had been blocked from the start.
+
+The cause turned up somewhere unexpected: the right-click and copy protection code I’d put in the blog at one time.
+
+At first it was a simple right-click block. But after learning that extensions like 드래그프리 (drag-free) could get through it, I made a stronger version myself. It forced 'user-select: none' on the whole 'body', and even re-injected it every 0.8 seconds in case an outside style overwrote it. It was code I’d put real effort into.
+
+That was the problem. That airtight block had shut the guestbook and comment input boxes too.
+
+I pulled out all the code I’d written without a second thought. Instead I set up the right-click blocking add-on that Tistory officially provides. My conclusion was that to protect content without touching form inputs, the official feature was better than building my own.
+
+And one more thing.
+
+It’s about ads. Looking through the skin, I learned that JB Skin had built-in AdSense code. I’d never placed an ad or entered a slot ID, but Tistory shows its own ads just because code like 'adsbygoogle' exists in the skin. While searching, I first caught the thread from [[this post](2)], and understood the cause clearly from [[this post](3)].
+
+"I have no plans to put ads on Cozy Shelter." So I removed all the related code from the source. I confirmed that no ads appeared after that.
+
+I spent the day looking into quite a lot on this one blog. If it hadn’t been for [T.Juli](4), it might have taken me a long time to notice the guestbook problem. Thanks to them, I found a problem I’d overlooked. I’d like to thank them again here.
+
+#JP うまくいったと思っていた
+午前中ずっと、翻訳機能にかかりきりだった。
+
+始まりは、Tistoryのブログを見て回っていたときだった。[[골방에서 영화나](1)]（奥の部屋で映画でも）というブログで、Google翻訳のウィジェットを使わずに多言語を提供しているのを見つけた。やり方が気になって、自分で作ってみることにした。
+
+最初はGTranslateのウィジェットを入れて、'doGTranslate()'を直接呼ぶ方式を試した。翻訳はできた。ところがほかのページに移るたびに、ウィジェットの枠がまた現れる問題が出た。すっきりしなかった。結局、ウィジェット内部の'. glink'をJSで直接クリックする方式に切り替え、それでようやく安定して動いた。
+
+もう一つの難所はフォントだった。JPやCNに翻訳すると、同じ行に違うフォントが混ざる問題が起きた。翻訳の状態を検知してフォントの並びを変えることで解決はしたが、そこにかなりの時間を使った。
+
+Google翻訳ウィジェットの文言を入れようかとも思ったが、ブログの雰囲気に合わないので外した。四つの言語ボタンだけを静かに残しておいた。
+
+ところが午後には、また別の問題が待っていた。
+
+最初のフォロワーであるT.⁠Juliさんから感想をもらった。ゲストブックに書き込めないという。ゲストブックがふさがっているので、直接知らせることもできなかったのだ。私が訪ねたブログのコメントに、そっと残してくれた言葉だった。
+
+最初は不思議だった。自分で試したときは確かにできたのだから。だがすぐに気づいた。私はログインした状態で試していたのだ。管理者のログインなしでは、つまり訪問者の側では、最初からふさがっていたわけだ。
+
+原因を探すと、思いがけないところにあった。一時期ブログに入れておいた、右クリックとコピーの防止コードだった。
+
+最初は単純な右クリック防止だった。だが드래그프리（ドラッグフリー）のような拡張機能で破られると知ってから、自分で強化版を作って入れた。'body'全体に'user-select: none'を強制し、万一外からスタイルを上書きされないよう、0.8秒ごとに入れ直す仕組みまで入れた。かなり手をかけて作ったコードだった。
+
+それが問題だった。その鉄壁の遮断が、ゲストブックとコメントの入力欄まで一緒にふさいでしまったのだ。
+
+自分で作ったコードは、未練なくすべて取り除いた。かわりにTistoryが公式に提供する右クリック遮断の追加機能を設定した。入力欄に触れずにコンテンツを守るには、自分で作るより公式の機能を使うのが正しい、という結論だった。
+
+そして、もう一つ。
+
+広告の話だ。スキンを眺めていて、JB SkinにAdSense関連のコードが組み込まれていることを知った。自分で広告を入れたことも、スロットIDを入力したこともないのに、Tistoryはスキンに'adsbygoogle'のようなコードがあるだけで自社の広告を表示させる。調べていて、[[この記事](2)]でまず糸口をつかみ、[[この記事](3)]で原因をはっきり理解した。
+
+「Cozy Shelterに広告を入れる考えはない」。だから関連するコードをすべてソースから取り除いた。その後、広告が出ないことを確認した。
+
+今日は一日、ブログ一つにかかりきりで、かなり多くのことをのぞき込んだ。[T.Juli](4)さんがいなければ、ゲストブックの問題はしばらく知らないままだっただろう。おかげで見えていなかった問題を見つけられた。感謝の言葉を、この場にもう一度残しておく。

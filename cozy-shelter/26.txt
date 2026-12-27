@@ -1,0 +1,73 @@
+#EN You Couldn’t See It on Mobile
+Yesterday I added multilingual translation to the blog. But it didn’t show on mobile.
+
+At first I thought it was a CSS problem.
+
+The cause was the structure.
+
+JB Skin 167 applies 'display: none' on mobile to the nav area that holds the desktop translation buttons. That’s how the skin was built. The buttons were inside that area, so of course they disappeared with it.
+
+I also tried pulling them out with 'position: fixed', thinking they might show.
+
+No luck.
+
+If the parent is 'display: none', no CSS on the child will make it render at all. When the parent disappears, the child disappears with it. I knew that already, but I wasn’t satisfied until I’d checked it myself.
+
+In the end I decided to make separate buttons for mobile.
+
+I planted KR EN JP CN buttons at the far right of the mobile nav bar, at the end of the row with Home, Tag, and Guestbook. Same font and same weight, only slightly smaller.
+
+At first I had a button click call 'doGTranslate()'. I’d used the same function on the PC version before, found it unstable, and switched to clicking '. glink'. Still, I thought mobile might be different.
+
+It wasn’t.
+
+The buttons were visible. I could click them. Only the translation failed. The function was there, but the page didn’t translate. The reason was the same as on desktop.
+
+So I changed my approach.
+
+GTranslate internally reads the 'googtrans' cookie to decide the translation language. So there’s no need to call the function; just set the cookie myself and reload the page.
+
+In the end, this was all it needed. Press a button, the cookie is set, the page reloads, and the translation applies.
+
+One item that had sat as Ongoing for a long time got crossed off.
+
+I’d introduced the blog in the Reddit community [r/indieweb](1), and people from abroad were visiting. That made fixing mobile translation a little more urgent. Now I can breathe easier.
+
+Thanks to Reddit, it seems people farther away than I expected are reading this blog. If you’ve reached here through translation, feel free to leave a trace now and then on posts you like. 😊
+
+#JP モバイルでは見えなかった
+昨日、ブログに多言語の翻訳機能を付けた。ところがモバイルでは見えなかった。
+
+最初はCSSの問題だと思った。
+
+原因は構造だった。
+
+PCで翻訳ボタンが入っているnavの領域は、モバイルでは'display: none'で処理される。JB Skin 167がもともとそう作られていた。翻訳ボタンもその中に一緒に入っていたのだから、一緒に消えるのは当然だった。
+
+もしかして'position: fixed'で取り出せば見えるのではと、試してもみた。
+
+だめだった。
+
+parentが'display: none'なら、childにどんなCSSを当てても描画そのものが行われない。親が消えれば子も一緒に消える。知っていた内容なのに、自分で一度確かめてみないとすっきりしなかった。
+
+結局、モバイル専用のボタンを別に作ることにした。
+
+モバイルのnavバーの右端に、KR EN JP CNのボタンを植えた。Home、Tag、Guestbookがある行の端に。同じ書体と同じ太さを使い、大きさだけ少し縮めた。
+
+最初は、ボタンを押すと'doGTranslate()'を呼ぶように作った。以前PC版でも同じ関数を使ったところ動きが不安定で、'. glink'をクリックする方式に変えたことがあった。それでもモバイルでは違うかもしれないと思った。
+
+違わなかった。
+
+ボタンは見えた。クリックもできた。翻訳だけができなかった。関数は存在したが、実際の翻訳は実行されなかった。理由もPCと同じだった。
+
+それで、やり方を変えた。
+
+GTranslateは内部で'googtrans'というクッキーを読んで翻訳先の言語を決める。それなら関数を呼ぶ必要はなく、クッキーだけを自分で設定してからページを再読み込みすればいい。
+
+結局必要なのは、これだけだった。ボタンを押すとクッキーが設定され、ページが再読み込みされ、翻訳が適用された。
+
+長くOngoingのまま残っていた項目が、一つ消えた。
+
+Redditのコミュニティ[r/indieweb](1)にブログの紹介を載せて、外国の方が訪れてくださるので、モバイルで翻訳が動かない問題は少し急いで直す必要があった。これで安心した。
+
+Redditのおかげで、思ったより遠いところでこのブログを読んでくれる方がいるようだ。翻訳を通してここにたどり着いた方がいれば、気に入った記事にときどき足跡を残してくれてもいい。😊

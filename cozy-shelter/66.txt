@@ -1,0 +1,389 @@
+#EN (Release) Card Studio v1.9.13: A Tool That Turns One Picture into a Printable Card
+A finished picture doesn’t become a card right away.
+
+You have to set the card size, leave margins for printing, and make room for a border and a title. You need to tell the front from the back, and how you save the result depends on whether it’s for the web or for print.
+
+An image editor can do all this too. But matching the same specs for every new card, and adjusting title position and border thickness over and over, is more tedious than you’d think.
+
+Card Studio is a tool I made to add a name plate and a consistent frame to my tarot artwork, check the bleed and safe areas, and put it together as one deck.
+
+With the same structure, you can also make oracle cards, or name vertical photos and illustrations and turn them into photo cards or art cards.
+
+There’s nothing to install or sign up for. Just open the hosted page or a downloaded HTML file in your browser. Images and settings are processed in the browser and aren’t sent to any outside server.
+
+The last step in turning a picture into a card
+
+This tool began with tarot cards too.
+
+I wanted to make not pictures to look at on a screen, but a deck I could print and hold. That meant giving each picture a name plate, matching card size and trim margins, and marking a safe area so important art and lettering wouldn’t get cut off.
+
+When you make many tarot pictures with AI, apart from matching the art style, the look of the cards also comes out uneven.
+
+Some pictures have a border and some don’t. Even with borders, thickness and position differ from card to card, and the title box and the area the art covers are all over the place. Titles generated inside an image may come out garbled or in a different shape on each card.
+
+Even if you like each picture, side by side they don’t look like one deck. And for cards that will actually be cut, looking good on screen isn’t enough. You have to work out in advance the outer margin that may be trimmed, and where the title and key elements must stay inside it.
+
+You could rebuild the name plate, border, and print margins for each card in a graphic design tool. But matching exact sizes and positions again and again takes familiarity with such tools, and the more cards there are, the more times you repeat the work.
+
+So I needed a workspace that wouldn’t rely on the imperfect titles and borders left in the original art, and could apply the same size, frame, name plate, and print margin to every card.
+
+Once you’ve set the card ratio, bleed, safe area, border, and title position, you only need to load a picture and pick a style to keep the whole deck looking consistent.
+
+Card Studio is a tool for arranging your pictures into cards of a shared size, with physical production in mind, even without professional graphic design skills.
+
+It doesn’t create the pictures or interpret the cards. It takes the last production step: placing finished artwork in a card and adding a name plate and print margins, giving uneven pictures one shared structure.
+
+Load one picture and fit it to a card
+
+Card Studio works on one card image at a time.
+
+It supports PNG, JPG, and WebP, and you can drag a file onto the upload area or click to choose one.
+
+There are two ways to place the image in the card.
+
+"Cover" fills the card with no empty space, but part of the image may be cut off. "Contain" shows the whole image without cropping, but depending on the card ratio, there may be margins around it.
+
+You can also adjust the image opacity. It’s handy for checking how the frame and image relate, or when you want the picture as a faint background.
+
+In the card panel on the right, you choose the front or back and set the project and card name.
+
+You can choose a preset name, such as the name of a Major Arcana card, or enter your own title in the Edit Title field.
+
+If it isn’t a tarot card, type the name of a photo, person, or artwork in the Edit Title field to make an oracle card or a vertical photo card.
+
+In that case Card Studio doesn’t provide card meanings or a classification system. It applies the same ratio, frame, and name plate to your photos or pictures so they read as one series.
+
+Two ways to add a title
+
+There are two title modes: Overlay Band and Frame Template.
+
+Overlay Band lays a translucent title strip over the image. It suits cases where you want the art to fill nearly the whole card with a title at the bottom.
+
+You can adjust the band’s height and position, and set the title background’s color and transparency separately. Just change them to suit the card, such as light lettering on dark pictures and dark lettering on bright ones.
+
+Frame Template makes a separate space for the title below the picture. Use it when the title shouldn’t overlap the image, or when you want the art and the name plate apart, as on traditional tarot cards.
+
+The Frame Template title cell comes in two forms.
+
+"Closed Caption Cell" surrounds the title area with a single rectangle. The art and the title cell look like separate boxes.
+
+"Open Caption Cell" keeps only the line between the art and the title, and doesn’t draw the sides or bottom of the title area. The title sits a little more lightly inside the outer frame.
+
+You can switch between the two depending on the card’s art style or purpose. Even with the same picture, where the title goes and what surrounds it changes the card’s impression.
+
+Using it for tarot and photo cards
+
+Card Studio began as a way to make tarot cards, but the image you load doesn’t have to be tarot art.
+
+Load a vertical photo or illustration and name it yourself, and you can make photo cards or art cards that share the same frame.
+
+For a portrait, the person’s name; for a travel photo, the place and date; for a series of illustrations, the title of each work. With the same frame, font, and title position on every card, different images come together as one series.
+
+It also works for cards whose names and system you define yourself, like oracle cards. In that case, don’t follow the ready-made tarot names; just type the name you want in the Edit Title field.
+
+It has no feature that writes tarot symbolism or readings for you. What Card Studio offers is a shared look and size to apply to your images.
+
+Use it when you want more than a vertical crop of a photo or picture: a card with a name and a frame.
+
+Card ratios and print margins
+
+Tarot card and poker card sizes are provided as standard.
+
+The tarot size is 70×120mm and the poker size is 63×88mm. If you don’t use a standard size, choose Custom and enter the width and height yourself.
+
+With printing in mind, you can also set the bleed and safe area.
+
+Bleed is the extra area beyond the trim line that allows for small variations in cutting. The safe area is the space inside the trim line that keeps titles and important elements away from the edge.
+
+The starting values are a 3mm bleed and a 5mm safe area, but if your print shop gives its own specs, use those first.
+
+QA guides include a structure overlay, center lines, guides that divide the card into thirds, and color markings outside the safe area.
+
+These guides are preview marks for checking the card’s balance and margins. They aren’t included in the exported image.
+
+Start from a preset and fine-tune
+
+For borders there are presets: Full Bleed, Minimal, Standard, Classic, Warm Brown, Pure Black, and Cozy.
+
+Choosing a preset applies the border thickness and color and the default transparency of the title band together. It’s less a way to force a finished design than a way to pick a starting point.
+
+After choosing a preset, you can still change the border color, text color, and title background color and transparency individually.
+
+You can also adjust the title font, size, letter spacing, and weight. Besides the default fonts, you can add your own TTF, OTF, WOFF, or WOFF2 font files.
+
+Added fonts are used only in the current browser session. The original font file isn’t saved into the HTML file or card images.
+
+Zooming in to check details
+
+In the center preview you can check the balance of the whole card and the finer positions of the frame.
+
+"Fit" shows the whole card within the current screen. With the mouse wheel or the + and − keys, you can zoom in and out in steps from 50% to 300%.
+
+The 0 key switches to 100% at original pixels, and the F key returns to fit the screen.
+
+While zoomed in, you can drag the preview with the mouse to look around. A minimap at the top right shows the whole card and the area you’re viewing.
+
+Click the minimap or drag the marked area to jump to another part of the card.
+
+Zoom level and preview position are only for viewing on screen. They don’t affect the size or composition of the exported card.
+
+Making the front and back
+
+The front uses the card name and title area.
+
+Switching to the back lets you add a copyright line instead of a card title. Items the back doesn’t need, like the front’s title band settings, are hidden, so you see only what the current side calls for.
+
+Since you can make the front and back with the same ratio and outer size, it’s easy to match the two sides of a finished card.
+
+If you’ve prepared separate back art, load, place, and save it the same way as the front.
+
+Exporting for your purpose
+
+Finished cards can be exported as PNG, WebP, or JPEG.
+
+PNG is a good choice for your first finished export or for keeping a master copy when quality matters. The recommended default height is 2400px. You can use that file as the source for later conversions.
+
+WebP suits places like blogs and web pages where file size needs to be small. JPEG is an option for photo-centered cards when you want a fairly small file.
+
+You can also export with rounded corners and adjust the radius.
+
+Once you load an image, you can see the recommended output quality and estimated file size for the current settings. Actual results may vary with the image’s colors and detail.
+
+Card Studio doesn’t modify the original file you load. The export is a new file, and the original on your PC stays as it was.
+
+Clearing only the current work, or resetting only settings
+
+"Clear Memory" tidies up the currently loaded image and references to fonts added temporarily to the browser.
+
+It doesn’t delete the original image or font files saved on your PC.
+
+"Reset to Defaults" keeps the selected image and card name, and returns only the frame, layout, style, and export settings to their initial state.
+
+Use it when you want to try another design from scratch but keep the image and card choice.
+
+Among three tools in the card-making flow
+
+Visual Review is for spreading out candidates, comparing them, and picking the final image.
+
+Card Studio adds card size, frame, and title to the image you picked, turning it into a finished card.
+
+If you need to convert finished files for a blog or the web and make them smaller, you can carry on to Image Studio.
+
+The three weren’t planned as a set from the start. I split off tasks I needed while making tarot cards, and later gave them the same look and flow.
+
+Choose in Visual Review, finish as a card in Card Studio, and prepare the result for posting in Image Studio.
+
+You don’t have to go through all three. Just use the one for the step you need.
+
+Between a picture and a card
+
+Card Studio doesn’t make pictures for you.
+
+Which frame suits a picture, where to put the title, and how much margin to leave are, in the end, for the person using it to decide.
+
+What the tool does is let you repeat those choices within one size, and turn exactly what you saw on screen into a file.
+
+I first made it to bring the uneven borders and title areas of each finished picture in my tarot project into one standard.
+
+But what you need doesn’t have to be tarot art. Load vertical photos or illustrations and name them yourself, and you can use it for photo cards or art cards that share a frame. You can also make a card series with its own names and system, like oracle cards.
+
+Even without mastering professional design tools, you can still apply the same ratio, margins, border, and title structure to your images again and again.
+
+Card Studio was born for making tarot cards, but now it remains a small workshop for card frames, for tarot and oracle cards and vertical photo cards.
+
+It’s a tool for handling, inside the browser, the last step a single picture takes into a card series with a shared name and size.
+
+#JP （配布）一枚の絵を印刷できるカードにする道具、Card Studio v1.9.13
+絵が一枚仕上がったからといって、すぐにカードになるわけではない。画面は韓国語と英語だ。
+
+カードの規格を決め、印刷のための余白を取り、縁とタイトルの入る場所を作らなければならない。表と裏を区別し、仕上がりをウェブで使うか印刷するかで、保存のしかたも変わる。
+
+画像編集ソフトでもできる作業だ。ただ、カードが変わるたびに同じ規格を合わせ直し、タイトルの位置や縁の太さを何度も調整するのは、思ったより手間がかかる。
+
+Card Studioは、用意したタロットカードの絵に名札と揃いのフレームを加え、裁ち落としと安全領域を確認しながら、一組のカードにまとめるために作った道具だ。
+
+同じ仕組みでオラクルカードを作ったり、縦長の写真やイラストに名前を付けて、フォトカードや作品カードにまとめたりもできる。
+
+別のソフトをインストールしたり登録したりする必要はなく、配布ページか、ダウンロードしたHTMLファイルをブラウザで開けば使える。画像と設定はブラウザの中で処理され、外部のサーバーには送られない。
+
+絵がカードになる最後の段階
+
+この道具の始まりもタロットカードだった。
+
+画面で眺める絵ではなく、実際に印刷して手に取れる一組のカードを作りたかった。そのためには絵ごとに名札を付け、カードの規格と裁断の余白を合わせ、大事な絵や文字が切れないように安全領域を区別しなければならなかった。
+
+AIで何枚ものタロットの絵を作っていると、画風を揃えることとは別に、カードの外見が揃わないという問題も出てくる。
+
+縁のある絵もあれば、ない絵もある。縁があっても太さや位置がカードごとに違い、タイトル欄の大きさや絵の占める範囲もまちまちだ。画像の中に生成されたタイトルは、文字が崩れたり、カードごとに違う形で現れたりもする。
+
+絵そのものは気に入っていても、そのまま並べると一組のカードに見えない。まして実際に裁断するカードなら、画面で見栄えがするだけでは足りない。裁断で切れるかもしれない外側の余白と、必ず内側に残すべきタイトルや主な要素の位置まで、前もって計算しなければならない。
+
+グラフィックデザインのツールで、カードごとに名札と縁、印刷の余白を作り直すこともできる。しかし正確な大きさと位置を繰り返し合わせるにはツールに慣れていなければならず、枚数が増えるほど同じ作業を何度も繰り返すことになる。
+
+そこで、元の絵に残る不完全なタイトルや縁に頼らず、すべてのカードに同じ規格とフレーム、名札と印刷の余白を付け直せる作業場が必要だった。
+
+カードの比率と裁ち落とし、安全領域、縁とタイトルの位置を先に決めておけば、絵を読み込んで好きな形を選ぶだけで、一組の外見を揃えられる。
+
+Card Studioは、専門的なグラフィックデザインの技術がなくても、用意した絵を実物の制作を見据えた共通規格のカードにまとめるために作った道具だ。
+
+絵そのものを作ったり、カードの意味を解釈したりはしない。用意されたアートワークをカードに配置し、名札と印刷の余白を加えて、まちまちだった絵に一つの共通の構造を与える、最後の制作段階を受け持つ。
+
+一枚読み込んでカードに合わせる
+
+Card Studioは、一度にカード画像を一枚読み込んで作業する。
+
+PNG・JPG・WebPに対応し、ファイルをアップロード欄にドラッグするか、クリックして選べる。
+
+画像はカードの中に二通りで配置できる。
+
+「Cover（塗りつぶし）」はカードの領域を隙間なく埋めるかわりに、画像の一部が切れることがある。「Contain（全体表示）」は画像を切らずにすべて見せるかわりに、カードの比率によっては周りに余白ができることがある。
+
+画像の不透明度も調整できる。フレームと画像の関係を確かめるときや、絵を薄い背景のように使いたいときに役立つ。
+
+右側のカードパネルでは表と裏を選び、プロジェクトとカードの名前を決められる。
+
+大アルカナのように用意された名前を選ぶこともできるし、「Edit Title（直接編集）」の欄に好きなタイトルを入力することもできる。
+
+タロットカードでなければ、Edit Titleの欄に写真や人物、作品の名前を入力して、オラクルカードや縦長のフォトカードにできる。
+
+この場合、Card Studioはカードの意味や分類の体系を提供しない。用意した写真や絵に同じ比率とフレーム、名札を適用して、一つのシリーズのようにまとめる役割をする。
+
+二つのタイトル方式
+
+タイトルの入れ方は、「Overlay Band（重ね帯）」と「Frame Template（フレーム型）」に分かれる。
+
+Overlay Bandは、画像の上に半透明のタイトル帯を重ねる方式だ。絵をカード全体に近く使いながら、下にタイトルを載せたいときに合う。
+
+帯の高さと位置を調整でき、タイトル背景の色と透明度も別に決められる。暗い絵には明るい文字、明るい絵には濃い文字というように、カードに合わせて変えればよい。
+
+Frame Templateは、絵の下にタイトル用の別の空間を作る方式だ。タイトルが画像と重ならないようにしたいときや、伝統的なタロットカードのように絵と名札の領域を分けたいときに使える。
+
+Frame Templateのタイトル欄は、二つの形がある。
+
+「Closed Caption Cell（閉じたタイトル欄）」は、タイトルの領域を一つの四角で囲む。絵とタイトル欄がそれぞれ独立した箱のように見える形だ。
+
+「Open Caption Cell（開いたタイトル欄）」は、絵とタイトルの間の横線だけを残し、タイトル領域の左右と下の線を描かない。外枠の中にタイトルが少し軽やかに置かれる形だ。
+
+カードの画風や使う目的に応じて、二つの方式を使い分けられる。同じ絵でも、タイトルをどこに置き、どんな構造で囲むかによって、カードの印象は変わる。
+
+タロットとフォトカードに使う
+
+Card Studioはタロットカードを作るために始まったが、読み込む画像が必ずタロットの絵である必要はない。
+
+縦長の写真やイラストを読み込んで自分で名前を付ければ、同じフレームを持つフォトカードや作品カードにできる。
+
+人物の写真には人の名前を、旅の写真には場所と日付を、連作のイラストには作品名を入れるといった具合だ。カードごとに同じフレームと書体、タイトル位置を使えば、違う画像も一つのシリーズのようにまとまる。
+
+オラクルカードのように、自分で名前と体系を決めるカードにも使える。その場合は用意されたタロットのカード名に従わず、Edit Titleの欄に好きな名前を入力すればよい。
+
+タロットカードの象徴や解釈を自動で作る機能はない。Card Studioが提供するのは、画像に適用する共通の外見と規格だ。
+
+写真や絵をただ縦長に切って終わりではなく、名前とフレームを備えたカードの形にしたいときに使える。
+
+カードの比率と印刷の余白
+
+基本の規格として、タロットカードとポーカーカードの規格を用意している。
+
+タロットカードの規格は70×120mm、ポーカーカードの規格は63×88mmだ。決まった規格を使わないなら、「Custom（カスタム）」で幅と高さを直接指定できる。
+
+印刷を考える場合は、裁ち落としと安全領域も設定できる。
+
+裁ち落としは裁断の誤差に備えて外側に余分に取る余白で、安全領域はタイトルや大事な要素が裁断線の近くに来ないよう内側に確保する空間だ。
+
+初期値は裁ち落とし3mm、安全領域5mmだが、実際に印刷を頼むところの規格があれば、その数値を優先すべきだ。
+
+構造のオーバーレイ、中央線と三分割線、安全領域の外の色表示といったQAガイドもある。
+
+これらのガイドは、カードのバランスと余白を確かめるためのプレビュー表示だ。書き出した画像には含まれない。
+
+プリセットから始めて細かく調整する
+
+縁の設定には、Full Bleed、Minimal、Standard、Classic、Warm Brown、Pure Black、Cozyのプリセットがある。
+
+プリセットを選ぶと、縁の太さと色、タイトル帯の初期の透明度がまとめて適用される。完成したデザインを押し付ける機能というより、作業を始める基準点を選ぶ機能に近い。
+
+プリセットを選んだあとも、縁の色、文字の色、タイトル背景の色と透明度をそれぞれ変えられる。
+
+タイトルの書体と大きさ、字間、太さも調整できる。基本の書体のほかに、TTF・OTF・WOFF・WOFF2形式のフォントファイルを自分で追加することもできる。
+
+追加したフォントは、今のブラウザのセッションでだけ使われる。HTMLファイルやカード画像に元のフォントファイルが保存されるわけではない。
+
+拡大して細部を確かめる
+
+中央のプレビューでは、カード全体のバランスと細かなフレームの位置を確かめられる。
+
+「Fit（合わせる）」はカード全体が今の画面に収まるように表示する。マウスホイールかキーボードの+・−キーで、50%から300%まで段階的に拡大・縮小できる。
+
+0キーは元のピクセル基準の100%表示に切り替え、Fキーは画面に合う大きさに戻る。
+
+拡大した状態では、プレビューをマウスでドラッグして好きな位置を見られる。右上のミニマップには、カード全体と今見ている範囲が一緒に表示される。
+
+ミニマップをクリックするか表示範囲をドラッグすると、カードの別の位置へすぐに移れる。
+
+拡大率とプレビューの位置は、画面で確認するための設定にすぎない。書き出すカードの大きさや構図には影響しない。
+
+表と裏を作る
+
+表では、カード名とタイトルの領域を使う。
+
+裏に切り替えると、カードのタイトルのかわりに著作権表記を入れられる。表のタイトル帯の設定のように裏で要らない項目は隠れ、今作業している面に必要な設定だけが見えるようにした。
+
+同じ比率と外側の規格で表と裏をそれぞれ作れるので、仕上がったカードの両面を同じ大きさに揃えやすい。
+
+裏の絵を別に用意した場合は、表と同じ方法で読み込んで配置し、保存すればよい。
+
+用途に合わせて書き出す
+
+仕上がったカードは、PNG・WebP・JPEG形式で書き出せる。
+
+PNGは最初の完成版や、品質を優先する原本の保管に向いている。おすすめの基本の高さは2400pxで、のちに別の用途へ変換する元ファイルとして使える。
+
+WebPは、ブログやウェブページのようにファイル容量を減らしたいところに合う。JPEGは、写真中心のカードで比較的小さなファイルが必要なときに選べる。
+
+角を丸くして書き出す機能と、半径の調整もある。
+
+画像を読み込むと、今の設定をもとにおすすめの出力品質と予想ファイルサイズを確認できる。実際の結果は、画像の色や細部の描写によって変わることがある。
+
+Card Studioは、読み込んだ元のファイルを直接書き換えない。書き出した結果は新しいファイルとして作られ、PCにある原本はそのまま残る。
+
+今の作業だけを消去する、または設定だけを初期状態に戻す
+
+「Clear Memory（メモリを空ける）」は、今読み込んでいる画像と、ブラウザに一時的に追加したフォントの参照を整理する機能だ。
+
+PCに保存された元の画像やフォントファイルは削除しない。
+
+「Reset to Defaults（初期値に戻す）」は、今選んでいる画像とカード名はそのままに、フレーム・レイアウト・スタイル・書き出しの設定だけを初期状態に戻す。
+
+別のデザインを最初から試したいが、画像とカードの選択は残したいときに使える。
+
+カード制作の流れの三つの道具のあいだで
+
+Visual Reviewは、いくつもの候補を広げて比べ、最終の画像を選ぶ道具だ。
+
+Card Studioは、そうして選んだ画像にカードの規格とフレーム、タイトルを加えて、完成したカードの形にする道具だ。
+
+仕上がったファイルをブログやウェブで使いやすく変換し、容量を減らしたいなら、Image Studioへ進める。
+
+三つの道具は、最初から一組として計画されたわけではない。タロットカードを作りながらそのつど必要だった作業を分けて作り、のちに同じ見た目と使い方になるよう整えた。
+
+Visual Reviewで選び、Card Studioでカードに仕上げ、Image Studioで公開する形に整える。
+
+三つすべてを通る必要はない。必要な段階の道具だけを使えばよい。
+
+絵とカードのあいだ
+
+Card Studioは、絵を代わりに作る道具ではない。
+
+どのフレームが絵に合うか、タイトルをどこに置くか、どれくらい余白を残すかは、結局使う人が決めることだ。
+
+この道具がするのは、その選択を同じ規格の中で繰り返せるようにし、画面で確かめた結果をそのままファイルにすることだ。
+
+最初はタロットの企画で、仕上がった絵ごとにばらばらだった縁とタイトルの領域を、一つの規格にまとめるために作った。
+
+使う画像はタロットの絵に限らない。縦長の写真やイラストを読み込んで自分で名前を付ければ、同じフレームのフォトカードや作品カードにできる。オラクルカードのように、自分で名前と体系を決めたカードシリーズも作れる。
+
+専門的なグラフィックデザインのツールをうまく扱えなくても、用意した画像に同じ比率と余白、縁とタイトルの構造を繰り返し適用できる点は変わらない。
+
+Card Studioはタロットカード制作のために生まれたが、今はタロット・オラクルカードと縦長のフォトカードのための、小さなカードフレーム工房として残った。
+
+一枚の絵が、同じ名前と規格を持つカードのシリーズに入るまでに必要な最後の段階を、ブラウザの中で整えるための道具だ。

@@ -1,0 +1,255 @@
+#EN (Re-release) Image Studio v5.0.20: A Tool for Preparing Images Right in the Browser
+Before uploading images to the blog, I always repeat similar tasks.
+
+Shrink the image, convert it to WebP, check the file size. Add a watermark if I need a copyright line, and if I don’t like the result, adjust the position and size again.
+
+None of these tasks is hard on its own. With several images, though, it’s a different story. Repeating the same settings, checking the converted files again, and making sure the size didn’t actually grow goes on and on.
+
+Image Studio is a tool I made to cut down that repetition.
+
+There’s nothing to install; just open the HTML file in your browser and use it. Drag in images or folders, set the output format and size, and conversion starts. Everything happens in the browser, and the images you choose aren’t sent to any outside server.
+
+Smart optimisation that keeps only the smaller result
+
+This time I added "Smart optimisation" as the default output method.
+
+Saving an image again doesn’t always make it smaller. A file that’s already well compressed can even grow when re-encoded in the same format.
+
+Smart optimisation compares the original and the converted result file by file.
+
+If the converted file is smaller, it uses that; if it’s the same or larger, it keeps the original. Even with many images at once, it judges each file separately.
+
+You don’t need to compare results one by one and choose. It shrinks only the images that can shrink, and automatically discards results that would grow for nothing.
+
+In the screen above, a 2.58MB PNG image dropped to 749.9KB. The results list shows the sizes before and after and the percentage saved.
+
+Conversely, if the converted result is larger than the original, it’s marked "Original kept", and the original file is what you actually download.
+
+Converting to the format and size you need
+
+Besides Smart optimisation, you can choose the output format yourself.
+
+You can re-encode keeping the original format, or convert to WebP, JPEG, or PNG. You can keep the original size, or scale down by the long edge or width.
+
+For blog photos, WebP at quality 85 with a 1920px long edge makes a good starting point. Change the quality and size freely to suit the image and where it’s used.
+
+PNG behaves a little differently from ordinary photos, so I gave it its own handling.
+
+For web publishing, you can optimize the colors to reduce the file size substantially. You can also choose lossless optimization, which leaves the pixels unchanged.
+
+Text and image watermarks
+
+The watermark isn’t actually a new topic.
+
+Three days before I put up v4.0, mjcafe left a comment saying it would be nice to have a way to insert image or text watermarks.
+
+I put the suggestion off then. v4.0 itself was about stripping features away one by one, and adding a watermark on top seemed likely to muddy that direction.
+
+It wasn’t that I thought it unnecessary. It was more that I’d set it aside as "not now".
+
+While reworking Image Studio this time, I took that saved suggestion out again.
+
+At first I thought of simply adding one copyright line under the image.
+
+But in actual use, changing just the text wasn’t enough. I needed to choose fonts, adjust size and opacity, and set a fitting position for each image. Sometimes I wanted a signature or logo image instead of text.
+
+Now you can set up text and image watermarks separately, and use both at once.
+
+For text watermarks you can save phrases you use often. You can pick a basic font or add your own font files such as TTF or OTF.
+
+For image watermarks you can load PNG, WebP, or JPG files and use them like a signature or logo.
+
+For each watermark, you pick one of nine quick positions as the anchor, then adjust size, opacity, and horizontal and vertical offset.
+
+The preview on the right updates as you make adjustments. Use it for a quick check, or open the larger preview and drag the watermark into place if you need finer control.
+
+The quick positions set the starting point, and the large preview is for polishing the final position on the actual image.
+
+Many images, same flow
+
+You can add images one at a time or load a whole folder.
+
+Put in several files and they’re processed in turn with the current settings, each showing its original and converted size. Download them one by one, or get all the results in a ZIP.
+
+After changing settings, a notice appears that the existing results were made with the old settings. Press "🔄 Reconvert with new settings" to apply the new settings to all loaded images.
+
+Originals stay as they are
+
+Image Studio doesn’t modify original files directly.
+
+Results are created as new files, and the images and settings you’re working with are handled only in the browser. Since files aren’t uploaded to an outside server, you can handle personal images with relatively little worry.
+
+Because it runs in the browser, though, download the results you need when you’re done. Close the page or clear the memory and temporary results are gone.
+
+Needs that added up one by one
+
+Image Studio didn’t start out as a tool packed with features.
+
+It began with resizing images and shrinking file size. After that, each time I hit something awkward in real use, I added the feature I needed, one at a time.
+
+I built Smart optimisation this time to keep already well-compressed files from getting bigger when converted again.
+
+Looking back, it’s less a program built from a list of features than the result of fixing the inconveniences I ran into one by one.
+
+Image Studio is now a small workspace where you can tidy images in the browser without special knowledge, and add a watermark when needed before saving.
+
+---
+
+Update (v5.0.18)
+
+Bug fix
+When you chose an output format such as "JPEG" directly (not Smart optimisation), the re-encoded result could come out larger than the original, whether or not a watermark was used. Now, with the same format, no resizing, and no watermark, if the re-encoded result is larger than or equal to the original, the original file is used as is.
+
+New feature: automatically fit under a target size (KB)
+When the output format is JPEG or WebP, a "Target size (KB) or less" field appears. Enter the size you want (say 100) and it keeps the resolution, lowers only the quality automatically, and finds the highest quality that fits under the target. It’s useful when you have to meet a fixed file size spec, as for ad media, but mustn’t change the resolution. If even the lowest quality exceeds the target, it shows a warning with the smallest result at that point, and in that case you need to use resizing as well.
+
+---
+
+Update (v5.0.19)
+
+UI improvement: individual download button
+The download button for each result changed from an icon only to a "↓ Download" button. I separated the result information from the download area so that first-time users can understand the features more easily.
+
+Improvement: distinct result file names
+The suffix -optimized is now added automatically to downloaded result file names.
+
+Example)
+- photo.png → photo-optimized.png
+- photo.png → photo-optimized.webp (when converting format)
+The same rule applies to batch ZIP downloads, so originals and results are easier to tell apart.
+
+---
+Update (v5.0.20)
+
+New feature: per-image watermark settings within a batch
+When processing several images at once, you can now give just one particular image a different watermark. Select an image in the results list and press "Edit selected image" to copy the current shared settings and adjust that file’s own text, image, position, size, color, opacity, and on/off separately. Other images without their own settings keep using the shared settings, and you can return at any time with "Back to global settings" or "Remove override". The watermark image file itself and the saved list of phrases remain shared across the whole batch.
+
+In the results list, images with their own settings show a "Per-image watermark" badge, so you can see at a glance which files were handled differently.
+
+#JP （再配布）画像をブラウザの中で整える道具、Image Studio v5.0.20
+ブログに画像を載せる前には、いつも似た作業を繰り返す。画面は韓国語と英語だ。
+
+画像の大きさを縮め、WebPに変え、容量を確かめる。著作権表記が必要ならウォーターマークを入れ、結果が気に入らなければ位置と大きさをもう一度調整する。
+
+作業の一つひとつは難しくない。だが画像が何枚もあると話は変わる。同じ設定を繰り返し、変換したファイルを確かめ直し、容量がかえって増えていないかを調べる過程が延々と続く。
+
+Image Studioは、その繰り返しを減らすために作った道具だ。
+
+別のソフトをインストールしなくても、HTMLファイルをブラウザで開けばすぐに使える。画像やフォルダをドラッグして出力の形式と大きさを決めれば、変換が始まる。すべての作業はブラウザの中で行われ、選んだ画像は外部のサーバーには送られない。
+
+小さくなった結果だけを残すスマート最適化
+
+今回、基本の出力方式として「Smart optimisation（スマート最適化）」を追加した。
+
+画像を保存し直せば、いつも容量が減るわけではない。すでに十分圧縮されたファイルは、同じ形式で再エンコードするとかえって大きくなることがある。
+
+スマート最適化は、ファイルごとに原本と変換結果を比べる。
+
+変換したファイルのほうが小さければその結果を使い、同じか大きければ原本を維持する。何枚もの画像をまとめて入れても、ファイルごとに別々に判断する。
+
+使う人が結果を一つずつ比べて選ぶ必要はない。縮められる画像だけを縮め、無駄に大きくなる結果は自動で捨てる。
+
+上の画面では、2.58MBだったPNG画像が749.9KBに減った。結果の一覧には、変換前後の容量と削減率が一緒に表示される。
+
+反対に変換結果が原本より大きければ、「Original kept（原本を維持）」と表示され、実際のダウンロードにも元のファイルが使われる。
+
+必要な形式と大きさに変換する
+
+スマート最適化のほかに、出力形式を自分で選ぶこともできる。
+
+元の形式を保ったまま再エンコードすることも、WebP・JPEG・PNGから好きな形式に変換することもできる。元の大きさを保つことも、長辺か幅を基準に縮めることもできる。
+
+ブログに写真を載せるときは、WebP、品質85、長辺1920pxくらいを出発点にできる。画像の性質や使う場所に応じて、品質と大きさは自由に変えればよい。
+
+PNGは普通の写真と少し性質が違うので、別の処理方法を用意した。
+
+ウェブ掲載向けに色を整理して容量を大きく減らす方式と、ピクセルを変えずに可逆で最適化する方式から選べる。
+
+テキストと画像のウォーターマーク
+
+ウォーターマークは、実は今回初めて出た話ではない。
+
+v4.0を公開する三日前、mjcafeさんがコメントで、画像やテキストのウォーターマークを入れる機能もあるといいと書き残してくださった。
+
+そのときは、その提案を先送りした。ちょうどv4.0自体が機能を一つずつ取り払う方向だったし、そこにウォーターマークまで載せると方向がぶれそうだった。
+
+必要ないと思ったわけではない。ただ、今ではないと後回しにしたのに近かった。
+
+今回Image Studioを磨き直しながら、そのとき残しておいた提案をもう一度取り出した。
+
+最初は、画像の下に著作権表記を一つ入れる程度を考えていた。
+
+だが実際に使ってみると、文言を変えるだけでは足りなかった。書体を選び、大きさと不透明度を調整し、画像ごとに合う位置を決める必要があった。ときには文字のかわりに、署名やロゴの画像を載せたいこともあった。
+
+今はテキストのウォーターマークと画像のウォーターマークをそれぞれ設定でき、二つを同時に使うこともできる。
+
+テキストのウォーターマークでは、よく使う文言を保存できる。基本の書体を選ぶことも、TTF・OTFなどのフォントファイルを自分で追加することもできる。
+
+画像のウォーターマークでは、PNG・WebP・JPGファイルを読み込んで、署名やロゴのように使える。
+
+各ウォーターマークは、九つのクイック位置の一つを基準点に選んだあと、大きさ・不透明度・横と縦のずれを調整できる。
+
+右側の結果プレビューには、調整した内容がすぐに反映される。おおよその姿はこの画面で素早く確かめ、もっと細かい配置が必要なら、大きなプレビュー画面を開いてウォーターマークを直接ドラッグできる。
+
+クイック位置は出発点を決める機能で、大きなプレビューは実際の画像の上で最後の位置を整える機能だ。
+
+何枚でも同じ流れで
+
+画像は一枚ずつ追加することも、フォルダ単位で読み込むこともできる。
+
+複数のファイルを入れると、今の設定で順に処理され、結果ごとに元の容量と変換後の容量が表示される。一つずつダウンロードすることも、全部の結果をZIPにまとめて受け取ることもできる。
+
+設定を変えたあとは、今ある結果が以前の設定で作られたという案内が現れる。このとき「🔄 Reconvert with new settings（新しい設定で再変換）」を押すと、読み込んだ画像すべてに変更後の設定を適用し直す。
+
+原本はそのまま残る
+
+Image Studioは、元のファイルを直接書き換えない。
+
+変換結果は新しいファイルとして作られ、作業中の画像と設定はブラウザの中だけで処理される。ファイルを外部のサーバーにアップロードしないので、個人的な画像も比較的気軽に扱える。
+
+ただしブラウザで動く道具なので、作業を終えたら必要な結果は自分でダウンロードしなければならない。ページを閉じるかメモリを空けると、一時的な変換結果は消える。
+
+必要が一つずつ積み重なって
+
+Image Studioは、最初からたくさんの機能を入れようとして作った道具ではなかった。
+
+画像の大きさを変え、容量を減らす機能から始まった。その後、実際に使って不便な点を見つけるたびに、必要な機能を一つずつ足した。
+
+今回は、すでによく圧縮されたファイルを再び変換して容量が増える問題を避けようと、スマート最適化を作った。
+
+振り返ると、機能を先に決めて作ったプログラムというより、使いながら出会った不便を一つずつ直した結果に近い。
+
+今のImage Studioは、特別な知識がなくてもブラウザの中で画像を整え、必要ならウォーターマークまで加えて保存できる、小さな作業場になった。
+
+---
+
+アップデート（v5.0.18）
+
+バグ修正
+出力形式を「JPEG」のように直接指定したとき（スマート最適化でない場合）、再エンコードの結果が原本よりかえって大きくなる問題がありました。ウォーターマークの有無に関係なく起きていました。今は、同じ形式・リサイズなし・ウォーターマークなしの条件で、再エンコードの結果が原本以上の大きさなら、元のファイルをそのまま使います。
+
+新機能：目標容量（KB）以下に自動で合わせる
+出力形式をJPEGかWebPにすると、「Target size (KB) or less（目標容量（KB）以下）」の入力欄が現れます。希望の容量（例：100）を入力すると、解像度はそのままに品質だけを自動で下げながら、目標容量以下になる一番高い品質を探します。広告媒体のように決まったファイル容量の規格を守る必要があるのに、解像度は変えられない場合に便利です。最低品質でも目標を超える場合は、警告とともにその時点で一番小さい結果を表示します。この場合はリサイズを併用する必要があります。
+
+---
+
+アップデート（v5.0.19）
+
+UIの改善：個別ダウンロードボタン
+個別の結果のダウンロードボタンを、アイコンだけの表示から「↓ Download（ダウンロード）」ボタンに変えました。結果の情報とダウンロードの領域を分け、初めて使う方も機能をより分かりやすくしました。
+
+改善：結果ファイル名の区別
+ダウンロードされる結果ファイル名に、-optimizedという接尾辞が自動で付きます。
+
+例）
+- photo.png → photo-optimized.png
+- photo.png → photo-optimized.webp（形式を変換する場合）
+一括のZIPダウンロードにも同じ規則が適用されるので、元のファイルと結果のファイルをさらに区別しやすくなります。
+
+---
+アップデート（v5.0.20）
+
+新機能：一括処理の中の画像ごとのウォーターマーク設定
+複数の画像を一度に処理するとき、特定の画像一枚だけウォーターマークを変えられるようになりました。結果の一覧で画像を選んで「Edit selected image（選択画像の個別設定）」を押すと、今の共通設定をコピーして、そのファイルだけの文言・画像・位置・大きさ・色・不透明度・使用の有無を別々に調整できます。個別設定のない残りの画像はそのまま共通設定を使い、「Back to global settings（共通設定に戻る）」や「Remove override（個別設定を解除）」でいつでも元に戻せます。ただし、ウォーターマークに使う画像ファイルそのものと、保存した文言の一覧は、一括処理全体で共通のままです。
+
+結果の一覧では、個別設定を適用した画像に「Per-image watermark（個別ウォーターマーク）」のバッジが表示され、どのファイルが違う処理をされたかを一目で区別できます。

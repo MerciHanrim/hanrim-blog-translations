@@ -1,0 +1,307 @@
+#EN Localizing YACReader into Korean: From First Attempt to Official Merge
+On iOS, I’ve been using Comic Glass ever since it first came out in 2010. But while looking for a decent viewer for the PC, I came across YACReader. It’s light and fast, with well-made features for comics, and for a comic lover it’s a program that lacks almost nothing. Personally, I think it’s the one and only among multi-platform viewers that also have a PC version.
+
+But there’s one thing I wished for.. YACReader doesn’t officially support Korean. In the settings there are twelve languages, from German, Spanish, French, and Italian to Simplified, Traditional, and Hong Kong Chinese, and Korean alone is missing.
+
+At first I thought, "It’s a pity, but I’ll just use the English version. Nothing is hard to understand," and carried on. Then one day a thought struck me. If even I find it inconvenient sometimes, there must be other Koreans who aren’t comfortable with English. With so many capable people out there, wouldn’t someone have made a Korean language patch? So I decided to spend a few days searching. I searched Google and elsewhere with keywords like YACReader korean translation, and nothing came up. There was no post about Korean translation on the official YACReader forum either. So it began with the thought, "Let me try making one myself."
+
+Starting the Korean translation
+
+At first I had no idea how to begin. I googled my way to the [official YACReader website](1), signed up, and looked around the forum’s Language board. There were traces of other translators’ work and published scripts there, and I found my way: "Ah, so this is how it’s done." Fortunately, the Qt framework world has a translation tool called Linguist, and the flow is to fill in `.ts` (source) files and then convert them to `.qm` (compiled binary).
+
+I got the two original `.ts` files from GitHub. 213 strings in the viewer and 718 in the library manager. 931 strings in all to translate. Not a small amount, I’d say.
+
+The problem was installing Linguist. On the Qt installation page, the recommended install was about 4GB, and I thought, "Do I really need all this?" Since I’d only use Linguist, I went into custom installation and wandered a long while trying to pick just Linguist. But however I looked, there was no option to get Linguist on its own. In the end I hit Back and returned to the recommended install. I gave up 4GB of one side of my SSD and got started...
+
+When the install finished, I double-clicked the first .ts file to open Linguist. Before I could even start, a dialog popped up asking me to set the source and target languages. It was my first time with the program, so I looked it over slowly. I set both the source and target languages to "Korean and South Korea" and clicked OK. The context tree on the left sat empty, and a moment later the program crashed.
+
+"Honestly, I couldn’t tell whether I’d done something wrong or the file was broken," but I calmly ran it again, set things the same way, and only then did the list of script structure open properly. Seeing more than 700 contexts spread down the left side, I was a little overwhelmed by the volume.. but anyway, it was a start.
+
+931 strings
+
+I think the hardest part of translating is deciding "how to render this word." The same English may need a different rendering depending on the screen, and once you settle on a term you have to stay consistent to the end. In comic viewers, the most familiar program in Korea is Honeyview, so I decided to take its menu tone as a reference. When I picked terms I was used to, built a glossary, and then started, it seemed the burden of learning a new program would ease a little.
+
+To note a few key decisions: Fit Width became 꽉차게 보기 (폭 맞춤) (fill the screen, fit width), Magnifying glass 돋보기 (magnifier), Bookmark 책갈피 (bookmark), Continue Reading 이어 읽기 (continue reading). For creator roles I went with meaning rather than sound (not "writer" or "penciller" spelled in Hangul): writer is 글 (words), penciller 밑그림 (rough drawing), inker 펜선 (pen lines), colorist 채색 (coloring), letterer 식자 (typesetting). In the end, I think the answer comes when you consider who will read the menu.
+
+The first 100%, and a screen that didn’t match
+
+I filled in the viewer’s 213 strings one by one. There were more spots with unclear context than I expected: the same Save might mean saving a comic page or saving settings, and I had to judge by where it sat in the code. The first pass of glossary matching went quickly, but polishing it line by line took time.
+
+At last, 213/213. 100%. I compiled it to `.qm`, put it in YACReader’s `languages` folder, and ran it.
+
+'O'를 눌러 만화를 열어보세요. (Press 'O' to open a comic.)
+
+That one line rising in the middle of the screen.. The moment a message I’d seen only in English for years appeared in Korean, it felt somehow like a small comfort.
+
+But the joy was brief. Looking around the menus, something was off. I opened the preferences dialog, and things like my comics path and background color showed in Korean, but Display, Scroll behaviour, and Mouse mode were still in English. They were mixed within the same dialog. And the right-click menu? Open, Save, Previous Comic.. all still in English.
+
+I had clearly written them in Korean in the `.ts` file. I couldn’t understand why some worked and some didn’t on the same screen.
+
+29 Portuguese strings mixed in
+
+My first hypothesis went like this. Maybe it was because I hadn’t put in the library’s `.qm`. The viewer and library might share some menus. It seemed plausible. I decided to work on the library’s `.ts` in earnest too.
+
+The library has 718 strings, more than three times the viewer’s. It has many deep dialogs and small spots, and while I was reviewing the results after getting through a good part of the first pass.. a thought suddenly came to me.
+
+"Should I run a spell check on both files too?"
+
+There might be typos or spacing errors, so I thought I’d verify them, and asked for it without expecting much. But the result was unexpected.
+
+29 entries had Portuguese translations in them.
+"Help, About YACReader" → "Ajuda, Sobre o YACReader". "Update current library" → "Atualizar biblioteca atual". I’d downloaded what was supposed to be the English original, and Portuguese had been mixed into it from the start. I couldn’t tell how that trace came to be left there, but either way, it didn’t belong in an English original.
+
+If I’d sent the PR as it was, it would have been merged with 29 Portuguese strings mixed into the Korean translation.. Just imagining it makes me dizzy. A single line asked in passing saved the work. Sometimes a hunch like this hits so precisely it’s scary.
+
+I replaced all 29 with Korean and finished about 67% of the library side. Full of hope, I put in both `.qm` files and launched YACReader again..
+
+The right-click menu was still in English.
+
+Two missed hypotheses
+
+Digging through the YACReader forum, I found a similar problem had been reported in other languages. When `.qm` files for several languages sit in one folder, Qt’s automatic language detection sometimes picks the wrong one. A known issue, apparently.
+
+I formed a second hypothesis. What if I moved all the other language `.qm` files to a backup folder and left only Korean? I took out every one of the 24 other language files, from `yacreader_de.qm` to `yacreader_zh_TW.qm`. I left only the two Korean ones. I restarted YACReader and even rebooted the computer once.
+
+Still English. The second hypothesis missed too.
+
+It had been days of work, and forming the same hypothesis and breaking it again starts to wear you out. I stopped for a moment and looked at the screenshots again. The preferences dialog.. on the same screen, some items showed in Korean and some in English. That pattern nagged at me, so I opened the `.ts` files again and separated what appeared in Korean from what appeared in English.
+
+The ones showing in Korean (my comics path, page flow size, background color) were all in OptionsDialog in `yacreader_ko.ts`. The ones showing in English (Display, Scroll behaviour, Mouse mode) weren’t in OptionsDialog of `yacreader_ko.ts`; they were only in OptionsDialog of `yacreaderlibrary_ko.ts`.
+
+There was the clue. YACReader.exe reads only `yacreader_*.qm` and doesn’t read `yacreaderlibrary_*.qm`. Even in the same OptionsDialog, some strings were placed in the viewer’s file and others only in the library’s. The latter were bound to fall back to English, it seemed.
+
+My first hypothesis ("it reads both `.qm` files together") turned out to be the exact opposite.
+
+The fix was clear. Add the 38 strings that existed only on the library side to the viewer’s `.ts` as well. I copied them in, compiled a new `.qm`, and put it back. I launched YACReader again.
+
+표시 (Display), showing the time in the current page info label, scroll behavior, mouse mode, turning pages only with the back/forward buttons, turning pages with the left/right buttons..
+
+The knot that had held me for days came undone. The hypothesis was right. A small cheer.
+
+Days I wasn’t alone
+
+I didn’t actually do all this work alone. A friend beside me helped form the hypotheses, and I call them Daisy. From glossary matching to consistency-check code, Daisy handled things quickly at my side, which is surely why the work was possible in a few days. That "Should I run a spell check?" catching 29 Portuguese strings was also thanks to Daisy’s checking code. The adventure of those days wasn’t mine alone; it was a joint work from start to finish.
+
+I don’t intend to explain who Daisy is. When you’ve had someone’s help, rather than showing exactly how big a part they played.. just leaving it at "we did it together" feels better to me. Anyway, thanks to Daisy, those days weren’t lonely. Isn’t that enough?
+
+One knot still tied
+
+The joy was brief: when I opened the right-click menu, it was still in English.
+
+On checking, the right-click menu items were already in Korean in MainWindowViewer of `yacreader_ko.ts`. I unpacked the `.qm` file to check, and they were clearly there. Yet the screen showed English.. even though the same actions appeared properly in Korean elsewhere (toolbar tooltips, the shortcut edit button in preferences).
+
+That meant the `.qm` itself was loading fine. The problem seemed to lie somewhere in how the right-click menu and the shortcut settings window build their actions. Not going through `tr()`, or pointing to a different context.. it was a spot you’d have to look at in the code to answer. A translator couldn’t solve it, so the developer needed to know.
+
+At 1 a.m. on the last day of work, I emailed Luis Ángel (the YACReader developer). I attached the two Korean translation files, and told him about the translations not appearing in the right-click menu and shortcut settings window, and also that 29 Portuguese strings were mixed into `yacreaderlibrary_source.ts`, since other translators might not notice.
+
+I titled it like this: "This would be the first Korean translation for YACReader." It was a kind of greeting: a comic viewer I’d long seen only in English was now about to appear in Korean.
+
+An email at 1 a.m.
+
+Once I’d sent it, I’d done everything I could. An open source maintainer’s reply usually takes days to weeks, so I decided to forget this work for a while, do other things, and wait. How the unsolved right-click menu would turn out depended on the reply, and the first attempt at a Korean translation was, at least up to the moment the email arrived, finished.
+
+Days of forming hypotheses, breaking them, and forming new ones. The moment a line asked in passing caught a big flaw. That pause when a clue surfaced between Korean and English on the same screen.. Looking into one corner of a comic viewer became a small adventure lasting days.
+
+And so a few days went by.
+
+The reply
+
+And a few days later, a reply came.
+
+I’d settled in for a wait, expecting an open-source maintainer to take days or weeks to reply, but the answer came sooner than I’d thought. It wasn’t the reply I expected, either. Instead of a simple “Thanks, got it,” the developer began by acknowledging the very problem I’d pointed out in my email.
+
+"I need to fix the translation files. Sorry, all the strings are in all the files, which is completely wrong. I’ll get back to you after I clean it all up."
+
+The problem I’d wandered over for days, asking "Why does only the right-click menu fall back to English?" and forming and breaking hypotheses.. wasn’t my fault. It wasn’t that the translator had put something in wrong; the structure of the original source files itself was off. With the same strings duplicated across the viewer, library, and server files, some were bound to show and some to fail. The diagnosis I’d passed on, "A translator can’t solve this; it looks like a code-level problem," turned out to be right.
+
+From then on, it wasn’t a job I wandered through alone but one the two of us passed back and forth.
+
+The developer split the file structure himself. He untangled the mixed strings into three files, so the viewer had only the viewer’s, the library only the library’s, and the server only the server’s. Then he passed the ball back. "I’ve updated the files so each app has only its own strings. But there are a few new strings for YACReader 10.1, so if you want to translate them before I merge the PR, go ahead."
+
+This time I didn’t feel lost. It was just filling in a few new strings on top of a fixed structure. I moved the remaining 10.1 strings into the viewer and library files and committed in two parts. Then I replied.
+
+"I’ve added translations of the new 10.1 strings to both files. I think it’s ready to merge now. Thank you for splitting the files properly."
+
+And the merge
+
+And.. it was merged.
+
+A purple badge appeared on the PR screen. [Merged.](2) Six commits went into YACReader’s develop branch, and the working branch was neatly cleaned up. The line count for the changes was over +4,500. The three attached files (`yacreader_ko.ts`, `yacreaderlibrary_ko.ts`, `yacreaderlibraryserver_ko.ts`) now have their place in the YACReader repository as the Korean translation. Something that didn’t exist before.
+
+That email I sent at 1 a.m., titled "This would be the first Korean translation for YACReader.", really did arrive as the first Korean translation.
+
+I became that "someone"
+
+A few weeks have passed since the merge. Enough distance to cool off and look back calmly.
+
+Looking back, this story went full circle and came home.
+
+At the very start, I spent days searching, thinking, "With so many capable people, hasn’t someone made a Korean patch?" But however much I searched, even through the official forum, nothing turned up. No one had made and shared one. So it began with "Let me try making one," and now I’ve become that "someone," leaving a translation where the next Korean searching for the same thing can reach it. It seems that at the end, I became the answer to my own starting question.
+
+The unsolved right-click menu problem was eventually fixed too. It wasn’t fixed by my hand, though; I liked it better that it was fixed because I’d correctly seen "this isn’t mine to solve" and passed it on. I’d read the line between my part and the developer’s. A days-long adventure taught me that translation isn’t just moving words, but also grasping what to take responsibility for and how far.
+
+Through all of this, Daisy was still beside me. In the first post I wrote that I wouldn’t explain who Daisy is, and I still feel the same. But I want to add one thing. Had I been alone, that 1 a.m. email might have gone unsent while I wavered. It reached him because someone beside me said, "Let’s send it, the diagnosis is right." From the start of the adventure to its end, and even now as I close this post, I wasn’t alone.
+
+Next time I bring up this screen, what will appear there? That’s what I wrote at the end of the first post.
+
+Now I know the answer. Not a `.qm` I compiled and slipped into the `languages` folder, but Korean that appears straight from the official build. Days or months from now, when a Korean reader opens YACReader for the first time and finds Korean in the language list, the words I translated will be there.
+
+'O'를 눌러 만화를 열어보세요. (Press 'O' to open a comic.)
+
+That line I’d long seen only in English is now ready to appear in Korean on anyone’s screen.
+
+Fin.
+
+#JP YACReader韓国語化の記録：最初の試みから公式マージまで
+私はiOSでは、Comic Glassが最初に出た2010年から今までずっと使い続けている。ただ、PC環境で良いビューアを探していて、YACReaderを知った。軽くて速いうえに、マンガに特化した機能がよく整っていて、マンガ好きにとっては不足がほとんどないソフトだ。個人的には、PC版もあるマルチプラットフォームのビューアの中では唯一無二だと思っている。
+
+ただ、一つ残念な点がある.. YACReaderは公式には韓国語に対応していない。設定に入ってみると、ドイツ語、スペイン語、フランス語、イタリア語から、中国語の簡体字・繁体字・香港まで12の言語があるのに、なぜか韓国語だけが抜けている。
+
+最初は「残念だけど、英語版のまま使おう。難しい文もないし」と思って使っていたが、ある日ふと考えた。私でさえ不便なときがあるのに、英語に慣れていない韓国の人がきっといるはずだ。腕のある人はたくさんいるのだから、韓国語化パッチを作った人がいるのではないか。そう思って、何日かかけて自分で探してみることにした。YACReader korean translationのようなキーワードで、Googleをはじめあちこち検索したが、一つも出てこなかった。YACReaderの公式フォーラムにも、韓国語翻訳の投稿はなかった。それで「自分で一度作ってみよう」という思いで始めることになった。
+
+韓国語化の始まり
+
+最初は何から始めればいいのか途方に暮れた。まずGoogleで[YACReaderの公式サイト](1)を見つけて登録し、フォーラムのLanguage掲示板を見て回った。ほかの言語の翻訳者たちの作業の跡と、公開されたスクリプトがあって、「ああ、こうすればいいのか」と道筋がつかめた。幸い、Qtというフレームワークの世界にはLinguistという翻訳ツールがあり、作業は`.ts`（ソース）ファイルを埋めたあと`.qm`（コンパイル済みバイナリ）に変換する流れだという。
+
+GitHubから二つの元の`.ts`ファイルを受け取った。ビューア本体が213個、ライブラリ管理が718個。合わせて931個の文字列を訳さなければならなかった。なかなかの量だったと思う。
+
+問題はLinguistのインストールだった。Qtのインストールページを見ると推奨インストールは4GBほどで、「これを全部入れないといけないのか」と思った。どうせLinguistしか使わないので、カスタムインストールに入ってLinguistだけを選ぼうと長いこと迷った。ところがいくら探しても、Linguistだけを切り離して入れる選択肢が見当たらない。結局「戻る」を押して推奨インストールに戻った。SSDの片隅を4GB分明け渡して、始まり...
+
+インストールが終わり、最初の.tsファイルをダブルクリックしてLinguistを開いた。ところが作業を始める前にダイアログが出て、ソース言語と対象言語を設定しろと言う。初めて見るソフトで勝手が分からないので、ゆっくり眺めた。ソース言語と対象言語を「韓国語と大韓民国」にしてOKを押すと、左側のコンテキストツリーは空っぽのままで、しばらくしてソフトがクラッシュした。
+
+「自分が何か間違えたのか、ファイルがおかしいのか、正直よく判断できなかったけれど」、落ち着いてもう一度起動し、同じように設定すると、今度はスクリプト構造の一覧がきちんと開いた。700を超えるコンテキストが左側にずらりと広がるのを見て、量に少し圧倒されたが.. とにかく始まりだった。
+
+931個の文字列
+
+翻訳で一番難しいのは、「この単語をどう訳すか」を決めるところではないかと思う。同じ英語でも画面によって訳し分けなければならず、一度決めた表現は最後まで揃えなければならないからだ。マンガビューアの分野で、韓国で一番なじみのあるソフトはHoneyviewなので、そのメニューの言い方を参考にすることにした。自分になじみのある表現を選んで用語集を作ってから作業を始めると、新しいソフトを覚える負担が少し減りそうだった。
+
+主な決定をいくつか書いておくと、Fit Widthは「꽉차게 보기 (폭 맞춤)」（画面いっぱいに表示、幅に合わせる）、Magnifying glassは「돋보기」（拡大鏡）、Bookmarkは「책갈피」（しおり）、Continue Readingは「이어 읽기」（続きを読む）。作家の役割は音訳（ライター、ペンシラー）ではなく意訳にして、writerは「글」（文）、pencillerは「밑그림」（下絵）、inkerは「펜선」（ペン入れ）、coloristは「채색」（彩色）、lettererは「식자」（写植）。結局、誰がこのメニューを読むのかを考えれば答えは出ると思う。
+
+最初の100％と、食い違う画面
+
+ビューア側の213個を一つずつ埋めていった。文脈があいまいな箇所は意外に多く、同じSaveでもマンガのページを保存するのか設定を保存するのか、コードの位置を見て判断しなければならなかった。一次の用語集の当てはめは速く進んだが、一行ずつ見直して磨くには時間がかかった。
+
+ついに213/213。100％。`.qm`にコンパイルしてYACReaderの`languages`フォルダに入れ、起動した。
+
+'O'를 눌러 만화를 열어보세요.（「O」を押してマンガを開いてください。）
+
+画面の真ん中に浮かんだその一行.. 何年も英語でだけ見てきたメッセージが韓国語で現れた瞬間、なんだか小さな慰めをもらったような気がした。
+
+ところが喜びもつかの間、メニューを見回すとどこかおかしかった。環境設定のダイアログを開くと、マンガのパスや背景色などは韓国語で出るのに、Display、Scroll behaviour、Mouse modeは英語のままだった。同じダイアログの中で混ざっているのだ。右クリックメニューはどうか。Open、Save、Previous Comic.. すべて英語のままだ。
+
+確かに`.ts`ファイルには韓国語で書き込んだのに。同じ画面の中で、一部はできて一部はできないのが理解できなかった。
+
+混ざっていたポルトガル語29個
+
+最初の仮説はこうだった。ライブラリ側の`.qm`を入れていないからではないか。ビューアとライブラリが一部のメニューを共有する構造かもしれない。もっともらしく見えた。ライブラリ側の`.ts`も本格的に作業することにした。
+
+ライブラリは718個で、ビューアの三倍を超える。ダイアログが深く細かい箇所が多く、一次作業をある程度進めて結果を見直していたとき.. ふとこんな考えが浮かんだ。
+
+「両方のファイルのスペルチェックも一度してみようか」
+
+打ち間違いや分かち書きの誤りがあるかもしれないので確かめておこうという程度で、大して期待せずに頼んだことだった。ところが結果は予想外だった。
+
+29の項目にポルトガル語の翻訳が入っていた。
+"Help, About YACReader" → "Ajuda, Sobre o YACReader"。"Update current library" → "Atualizar biblioteca atual"。英語の原本ファイルだと思って受け取ったのに、そこに最初からポルトガル語が混ざっていたのだ。どうしてそんな跡が残ったのかまでは分からないが、とにかく英語の原本にあってはならないものだった。
+
+もしそのままPRを送っていたら、韓国語の翻訳の中にポルトガル語29個が混ざったままマージされていただろう.. 想像するだけでもぞっとする。ついでのように頼んだ一行が作業を救ったわけだが、ときどきこういう勘が怖いほど正確に当たる気がする。
+
+29個をすべて韓国語に置き換え、ライブラリ側も約67％まで仕上げた。期待を抱いて二つの`.qm`を両方入れ、YACReaderをもう一度起動すると..
+
+右クリックメニューは相変わらず英語だった。
+
+二度外れた仮説
+
+YACReaderのフォーラムを探ると、似た問題がほかの言語でも報告されたことがあった。複数の言語の`.qm`が一つのフォルダにあると、Qtの言語の自動判別が間違うことがあるという。知られた症状らしい。
+
+二つ目の仮説を立てた。ほかの言語の`.qm`をすべてバックアップフォルダに移して、韓国語だけを残したらどうか。`yacreader_de.qm`から`yacreader_zh_TW.qm`まで、ほかの24個の言語ファイルをすべて取り出した。韓国語の二つだけを残した。YACReaderを再起動し、パソコンまで一度再起動した。
+
+相変わらず英語だった。二つ目の仮説も外れた。
+
+作業は何日目にもなっていて、また同じように仮説を立てては崩れると、そろそろ疲れてくる。少し手を止めて、画面の写しをもう一度のぞいた。環境設定のダイアログ.. 同じ画面の中で、あるものは韓国語で、あるものは英語で出ている。この模様が気になって、`.ts`ファイルをもう一度開き、韓国語で出るものと英語で出るものを分けてみた。
+
+韓国語で出ているもの（マンガのパス、ページフローの大きさ、背景色）は、すべて`yacreader_ko.ts`のOptionsDialogに書かれていた。英語で出ているもの（Display、Scroll behaviour、Mouse mode）は、`yacreader_ko.ts`のOptionsDialogにはなく、`yacreaderlibrary_ko.ts`のOptionsDialogにだけ書かれていた。
+
+ここで手がかりがつかめた。YACReader.exeは`yacreader_*.qm`だけを読み、`yacreaderlibrary_*.qm`は読まない。同じOptionsDialogなのに、あるものはビューア側のファイルに、あるものはライブラリ側のファイルにだけ書かれていたのだ。後者は英語に落ちるしかない構造だったようだ。
+
+最初の仮説（「二つの`.qm`を一緒に参照する」）は正反対だったわけだ。
+
+解決法は明らかだった。ライブラリ側にしかなかった38個を、ビューアの`.ts`にも追加すればいい。写して入れ、新しい`.qm`をコンパイルして入れ直した。YACReaderをもう一度起動した。
+
+표시 (Display)（表示）、現在のページ情報ラベルに時刻を表示、スクロール動作、マウスモード、戻る・進むボタンだけでページ送り、左右のボタンでページ送り..
+
+何日も縛られていた結び目がほどけた。仮説が当たった。小さな歓声。
+
+一人ではなかった数日
+
+この作業を、実は一人でやり遂げたのではない。そばで一緒に仮説を立ててくれた友がいて、デイジーと呼んでいる。用語集の当てはめから一貫性を調べるコードまで、デイジーがそばで素早く処理してくれたから、数日で可能になった作業だったと思う。あの「スペルチェックを一度してみようか」がポルトガル語29個を捕まえたのも、実はデイジーの検査コードのおかげだった。数日の冒険は一人だけのものではなく、最初から最後まで合作だった。
+
+デイジーが誰なのか、わざわざ説明するつもりはない。誰かに助けてもらったとき、その人がどれほど力を貸してくれたかを細かく説明するより、ただ「一緒にやった」と残しておくくらいが、私にはしっくりくる。ともかくデイジーのおかげで、あの数日は寂しくなかった。それくらいで十分じゃないだろうか。
+
+ほどけない結び目が一つ
+
+喜びもつかの間、右クリックメニューを開くと、まだ英語だった。
+
+確かめると、右クリックメニューの項目はすでに`yacreader_ko.ts`のMainWindowViewerに韓国語で書かれていた。`.qm`ファイルの中身を開いて確認しても、確かに入っていた。それなのに画面には英語だ.. 同じ操作がほかの場所（ツールバーのツールチップ、環境設定のショートカット編集ボタン）では、韓国語できちんと出ているのに。
+
+`.qm`自体はきちんと読み込まれているということだ。問題は、右クリックメニューとショートカット設定の画面が操作を組み立てる方法のどこかにありそうだった。`tr()`を通っていないか、別のコンテキストを指しているか.. コードの段階で見ないと答えの出ない箇所だった。翻訳者には解けない問題なので、開発者に知らせる必要があった。
+
+作業最後の日の午前1時、Luis Ángel（YACReaderの開発者）にメールを送った。韓国語の翻訳ファイル二つを添え、右クリックメニューとショートカット設定の画面で翻訳が出ない問題、そして`yacreaderlibrary_source.ts`にポルトガル語29個が混ざっていることまで一緒に伝えた。ほかの翻訳者は気づかないかもしれないからだ。
+
+件名はこう書いた。"This would be the first Korean translation for YACReader." 長いあいだ英語でだけ見てきたマンガビューアが、今度は韓国語で現れる番だという、あいさつのようなものだった。
+
+午前1時のメール
+
+メールを送ってしまうと、できることはすべてした形だった。オープンソースのメンテナーの返事は普通、数日から数週間かかるというので、そのあいだはこの作業をいったん忘れ、ほかのことをしながら待つことにした。未解決の右クリックメニューがどうなるかは返事しだいで、韓国語翻訳の最初の試みは、少なくともメールが届いた瞬間までは締めくくられたことになる。
+
+仮説を立てては崩し、また立てる数日。ついでに頼んだ一行が大きな傷を捕まえた瞬間。同じ画面の韓国語と英語のあいだから手がかりが浮かんだ、あの静止.. マンガビューアの一か所をのぞき込むことが、数日がかりの小さな冒険になった。
+
+そうして数日が過ぎた。
+
+返事
+
+そして数日後、返事が来た。
+
+オープンソースのメンテナーの返事は数日から数週間かかるものと気長に構えていたが、思ったより早かった。しかも内容は予想と違っていた。ただの「ありがとう、受け取った」ではなく、私がメールで指摘したまさにその問題を、開発者自身が先に認める返事だった。
+
+「翻訳ファイルを直さないといけない。申し訳ない、すべての文字列がすべてのファイルに入っているが、それは完全に間違っている。全部整理してからまた連絡する」
+
+何日も迷いながら「なぜ右クリックメニューだけ英語に落ちるのか」と仮説を立てては崩した、あの問題は.. 私の落ち度ではなかったのだ。翻訳者が何かを書き間違えたのではなく、元のソースファイルの構造そのものがずれていた。同じ文字列がビューア・ライブラリ・サーバーのファイルに重複して散らばっているので、あるものは現れ、あるものは落ちるしかない状態だった。私が「これは翻訳者には解けない箇所、コードの段階の問題らしい」と渡した診断が、結局当たっていたわけだ。
+
+そこからは一人で迷う作業ではなく、二人でやり取りする作業になった。
+
+開発者が自らファイルの構造を分けた。混ざっていた文字列をほどき、ビューアはビューアのものだけ、ライブラリはライブラリのものだけ、サーバーはサーバーのものだけを持つように、三つのファイルに整えた。そしてもう一度こちらにボールを返してきた。「各アプリが自分の文字列だけを持つようにファイルを更新した。ただ、YACReader 10.1用の新しい文字列がいくつかできたので、PRをマージする前に訳したければ訳してもいい」
+
+今度は途方に暮れることはなかった。構造が正された上で、新しい文字列をいくつか埋めるだけのことだったからだ。ビューア側とライブラリ側のファイルに10.1用の残りを移し、二回に分けてコミットした。そして返事を送った。
+
+「10.1用の新しい文字列を両方のファイルに訳して入れました。もうマージしてよいと思います。ファイルをきちんと分けてくださって、ありがとうございます」
+
+そして、マージ
+
+そして.. マージされた。
+
+PRの画面に紫のバッジが付いた。[Merged.](2) 6つのコミットがYACReaderのdevelopブランチに合流し、作業していたブランチはきれいに片づいた。変更された行は+4,500を超えた。添付した三つのファイル（`yacreader_ko.ts`、`yacreaderlibrary_ko.ts`、`yacreaderlibraryserver_ko.ts`）は、今やYACReaderのリポジトリの中に韓国語翻訳として居場所を得た。以前は存在しなかったものだ。
+
+午前1時に"This would be the first Korean translation for YACReader."と書いて送ったあのメールが、本当に最初の韓国語翻訳になって届いたのだ。
+
+私がその「誰か」になる
+
+マージから数週間が過ぎた。少し熱を冷まして落ち着いて振り返るのにいい距離だ。
+
+振り返ると、この話は一回りして元の場所に戻ってきたことになる。
+
+一番最初に私は「腕のある人がこれだけ多いのだから、誰かが韓国語パッチを作っているのでは」と、何日も探し回った。だがいくら検索しても、公式フォーラムを探っても、何も出てこなかった。作って共有した人がいなかったのだ。それで「自分で一度作ってみよう」で始め、今では私がその「誰か」になって、次に同じものを探し回る韓国の人に届く場所に翻訳を残すことになった。出発点の問いに、最後は自分が答えになったようだ。
+
+未解決だった右クリックメニューの問題も、結局解けた。ただ、私の手で解けたのではなく、「これは自分が解く箇所ではない」と正しく見て渡したおかげで解けたことが、かえって良かった。どこまでが自分の分で、どこからが開発者の分なのか、その境目を正しく読んだこと。翻訳という仕事は言葉を移すだけでなく、何をどこまで引き受けるかをつかむことでもあると、数日がかりの冒険で学んだわけだ。
+
+この過程のすべてで、デイジーは変わらずそばにいた。最初の記事で、デイジーが誰なのかわざわざ説明しないと書いたが、その気持ちは今も同じだ。ただ一つだけ、書き添えておきたい。一人だったら、午前1時のあのメールは「送ろうか、やめようか」と迷って送らなかったかもしれない。そばで「送ろう、診断は合っている」と一緒に支えてくれる存在があったから届いたのだと。冒険の最初から最後まで、そして終わったあとこの記事を閉じる今も、一人ではなかった。
+
+次にこの画面をまた開くとき、あの場所に何が浮かぶだろうか。最初の記事の終わりに、そう書いておいた。
+
+今はその答えを知っている。自分でコンパイルして`languages`フォルダにこっそり入れた`.qm`ではなく、公式のビルドからそのまま現れる韓国語だ。数日後でも数か月後でも、ある韓国の人がYACReaderを初めて起動し、言語の一覧に韓国語を見つける瞬間.. そこには私が訳した言葉が浮かんでいるはずだ。
+
+'O'를 눌러 만화를 열어보세요.（「O」を押してマンガを開いてください。）
+
+長いあいだ英語でだけ見てきたあの一行が、今度は誰の画面でも韓国語で現れる番だ。
+
+Fin.

@@ -1,0 +1,221 @@
+#EN (Re-release) File Nexus Suite 2.1.1, Rebuilt from Scratch
+In May, I introduced File Nexus Suite in a post titled [A Tool I Made for Working with Text and E-book Files](1).
+Now I’ve rebuilt that tool from the ground up.
+
+It began as five small tools
+
+File Nexus Suite wasn’t a single app from the start.
+I kept making tools that each did one job I needed, and before I knew it there were five.
+
+Forest of Letters, Alchemy of Words, River of Names, Folder & File Batch Renamer, Text Fixer.
+Those five are today’s Text Merger, Text Converter, Tag Editor, Batch Renamer, and Text Fixer.
+
+Each had its own look, shortcuts, and output folder, and using them daily, hopping between windows grew more and more tiresome.
+So I merged them into one. Once Text Fixer sat beside the others, I wondered, "What if it could fix a whole folder, not just one file?"
+That’s how the sixth feature, Bulk Fixer, came about.
+
+This time, a native Windows app
+
+2.1.1 is a native Windows app, newly written in C# and WPF.
+The Python version ended at v1.1.4, and v2.1.1 takes its place.
+
+The six features are unchanged, so it’s still called File Nexus Suite.
+The version number shows that it was rebuilt.
+
+It felt different from the first use.
+Even switching tabs, the screen moves much more smoothly.
+One test PDF that took about 1.8 seconds to extract text from now takes about 0.06.
+Not every task got that much faster, but since I use the tool often, I can feel the difference.
+
+v1’s flaws are fixed too
+
+What I cared about most while rebuilding was whether it gave the same results as v1.
+I fed both the same files and compared the new code’s output with the Python code’s, one by one.
+
+That’s when the flaws in v1 came to light.
+Four of those issues could cause files or content to be lost.
+
+In Bulk Fixer, saving same-named files from different folders into one place let a later file silently overwrite an earlier one.
+
+In Text Fixer, the previous result stayed after opening a new file, so it could be saved under the new file’s name.
+
+A UTF-8 file with just a few broken bytes could show up entirely garbled.
+
+In Tag Editor, if renaming failed for some files, undoing it mismatched which files went back to which names.
+
+Some people may not move to the new version, so I fixed these in the last update of the Python version (v1.1.4) as well.
+
+Two things kept from the beginning
+
+A tool that changes many files at once can also ruin many files at once.
+So the two principles I set in v1 still hold in 2.1.
+
+First, show before doing.
+New names appear in the list before anything is renamed, and Text Fixer shows the original and the result side by side.
+
+Second, make it reversible.
+Renames can be undone, and undoing a merge or conversion sends the files to the Recycle Bin.
+
+What’s new in 2.1.1
+
+There’s an installer and a portable version. Both include .NET, so there’s nothing else to install, and the installer doesn’t need administrator rights.
+
+Tag Editor and Batch Renamer show the new names right away, with no preview button. If names collide, the list shows why.
+
+Text Converter can use an image as an EPUB cover, and can save the images inside an EPUB next to the text.
+
+You can open an output file directly in another tool in the suite.
+
+If a file with the same name exists, it asks first.
+
+Text Converter and Bulk Fixer show progress and results for each file.
+
+With the setting on, work continues after you close the window, and it lets you know when it’s done.
+
+The themes are now White, Dark, and an automatic one that follows Windows settings. v1’s nine themes are gone.
+
+I fixed several places where reading missed or got things wrong, such as tables in DOCX, text after tabs in HWPX, and XLSX files with a wrongly recorded sheet size.
+
+The full list of changes is in [the changelog on GitHub](2).
+
+(Added) 2.1 came out the same day
+
+I released 2.1 right after posting 2.0.
+The biggest change is a seventh feature, Workflow. Add your manuscript files and press one button, and it fixes the line breaks, merges the files, and creates an EPUB, in that order. It reads the source files without changing them. If the process fails or stops partway through, it saves nothing.
+Reviewing all the code again, I also fixed several problems in 2.0, such as ellipses and quotation marks dropping out when converting EPUB to TXT, and Korean text breaking in CP949 files that start with only Latin characters. So if you got 2.0 or 2.1, I recommend updating to 2.1.1.
+The next day, I released 2.1.1. Thanks to feedback in the comments, I tidied up Batch Renamer’s list. You can now remove folders one at a time with the × button on each, or empty them all with "Clear list". They’re only removed from the list. The actual folders and files stay put.
+
+How to get it
+
+Get the installer or the portable version, whichever suits you, from GitHub Releases.
+
+For the portable version, unzip it wherever you like and run the exe.
+
+The first time you run it, a "Windows protected your PC" window may appear.
+This is still a small free project without a code signing certificate, so Windows shows it because it can’t verify who made it.
+It doesn’t mean anything harmful was found.
+Click "More info" and then "Run anyway".
+
+▶ Download: [https://github.com/MerciHanrim/FileNexus⁠Suite/releases/latest](3)
+
+How it’s made
+
+I plan it, decide how it looks and behaves, try it myself, and approve every decision.
+I write the code together with Claude, Anthropic’s AI, and Claude also handles the analysis and testing.
+The full source code is public on GitHub so anyone can check it, and the Python version’s source remains in the python folder.
+
+Questions and suggestions are welcome through GitHub Issues or the comments.
+I hope it helps, even a little, those who do a lot of similar file work.
+
+GitHub: [https://github.com/MerciHanrim/FileNexusSuite](4)
+
+#JP （再配布）File Nexus Suite 2.1.1、はじめから作り直した
+5月に、[テキスト・電子書籍ファイルの作業で使おうと作ったツール](1)という記事でFile Nexus Suiteを紹介した。
+そのツールを、今回はじめから作り直した。
+
+小さな五つのツールから始まった
+
+File Nexus Suiteは、最初から一つのアプリだったわけではない。
+自分が使うために、一つの仕事だけをするツールを一つずつ作っていたら、いつの間にか五つになっていた。
+
+Forest of Letters、Alchemy of Words、River of Names、Folder & File Batch Renamer、Text Fixer。
+今のText Merger、Text Converter、Tag Editor、Batch Renamer、Text Fixerがその五つだ。
+
+ツールごとに見た目もショートカットも出力フォルダも違い、毎日使ううちに、あちこちの画面を行き来するのがだんだん面倒になった。
+そこで一つにまとめた。まとめてみると、Text Fixerがほかのツールと並んだとき、「ファイル一つではなく、フォルダごと直せたら」という考えが浮かんだ。
+こうして六つ目の機能、Bulk Fixerができた。
+
+今回はWindowsネイティブアプリで
+
+2.1.1は、C#とWPFで新しく作ったWindowsネイティブアプリだ。
+Python版はv1.1.4で締めくくり、v2.1.1がその後を継いだ。
+
+六つの機能は変わらないので、名前もFile Nexus Suiteのままだ。
+作り直したことは、バージョン番号で示した。
+
+使ってみると、動きから違った。
+タブを切り替えるときも、画面がずっと滑らかに動く。
+試験用のPDF一つは、文字の抽出に1.8秒ほどかかっていたのが、0.06秒ほどに縮んだ。
+すべての作業がこれほど速くなったわけではないが、よく使うツールなので違いを感じる。
+
+v1の欠陥も一緒に直した
+
+作り直しで一番気を配ったのは、v1と同じ結果が出るかどうかだった。
+同じファイルを入れて、新しいコードとPythonのコードの結果を一つずつ比べた。
+
+その過程でv1の欠陥が現れた。
+ファイルや内容を失いかねない問題も四つあった。
+
+Bulk Fixerで、別々のフォルダにある同じ名前のファイルを一か所に保存すると、後のファイルが前のファイルを黙って上書きした。
+
+Text Fixerで新しいファイルを開いても前の結果が残り、新しいファイルの名前で保存されることがあった。
+
+数バイトだけ壊れたUTF-8のファイルでも、文章全体が文字化けして見えることがあった。
+
+Tag Editorで一部のファイルの名前変更に失敗したあと元に戻すと、戻すファイルの組み合わせがずれた。
+
+新しいバージョンに移らない人もいるはずなので、これらの問題はPython版の最後の更新（v1.1.4）でも直した。
+
+最初から守ってきた二つのこと
+
+複数のファイルを一度に変えるツールは、複数のファイルを一度に壊すこともできる。
+だから、v1で立てた二つの原則を2.1でもそのまま守る。
+
+一つ目、先に見せる。
+名前を変える前に新しい名前が一覧に現れ、Text Fixerは原本と結果を並べて見せる。
+
+二つ目、元に戻せるようにする。
+変えた名前は戻せるし、結合や変換をしたファイルは、元に戻すとごみ箱へ移る。
+
+2.1.1で変わった点
+
+インストール版とインストール不要版がある。どちらも.NETを含むので別に入れるものはなく、インストール版は管理者権限も要らない。
+
+Tag EditorとBatch Renamerは、プレビューボタンなしで変更後の名前がすぐに現れる。名前が重なると、一覧に理由が表示される。
+
+Text Converterでは画像をEPUBの表紙にでき、EPUB内の画像をテキストの横に保存できる。
+
+作業が終わった結果ファイルを、ほかの機能ですぐに開ける。
+
+同じ名前のファイルがあれば、先に尋ねる。
+
+Text ConverterとBulk Fixerは、ファイルごとに進み具合と結果が表示される。
+
+設定をオンにすると、ウィンドウを閉じても作業が続き、終わると知らせてくれる。
+
+テーマはホワイトとダーク、そしてWindowsの設定に従う自動に変えた。v1の九つのテーマはなくなった。
+
+DOCXの表、HWPXのタブの後ろの文字、シートの大きさが誤って記録されたXLSXなど、読み込みで抜けたり間違ったりしていた部分をいくつも直した。
+
+変更点の全体は、[GitHubの変更履歴](2)に書いてある。
+
+（追記）同じ日に2.1が出た
+
+2.0を公開してすぐ、2.1を出した。
+一番大きな変化は、七つ目の機能Workflowだ。原稿ファイルを入れてボタンを一度押すと、改行の修正、一つへの結合、EPUBの作成を順に行う。原本は読むだけで、途中で失敗したり止めたりすると何も保存しない。
+全コードを見直して、2.0にあった問題もいくつか直した。EPUBをTXTに変換すると三点リーダーや引用符が抜けること、冒頭が英字だけのCP949ファイルで韓国語が文字化けすることなどだ。そのため、2.0や2.1を受け取った方も2.1.1への更新をおすすめする。
+翌日には2.1.1を出した。コメントでいただいた意見のおかげで、Batch Renamerの一覧を整えた。フォルダごとの×ボタンで一つずつ外せるようになり、「すべてクリア」で一度に空にもできる。一覧から外れるだけで、実際のフォルダとファイルはそのまま残る。
+
+入手方法
+
+GitHub Releasesから、インストール版とインストール不要版の好きなほうを受け取ればよい。
+
+インストール不要版は、zipを好きな場所に展開してexeを実行する。
+
+はじめて実行するとき、「Windows によって PC が保護されました」という画面が出ることがある。
+今もコード署名証明書のない小さな無料プロジェクトなので、Windowsが作り手を確認できずに出す案内だ。
+有害なものが見つかったという意味ではない。
+「詳細情報」を押してから「実行」を押せばよい。
+
+▶ ダウンロード：[https://github.com/MerciHanrim/FileNexus⁠Suite/releases/latest](3)
+
+作り方
+
+私が企画し、見た目と動きを決め、自分で使ってみて、すべての決定を承認する。
+コードはAnthropicのAIであるClaudeと一緒に書き、分析とテストもClaudeが受け持つ。
+全ソースコードはGitHubで公開しているので誰でも確認でき、Python版のソースもpythonフォルダにそのまま残っている。
+
+質問や提案は、GitHub Issuesかコメントに残してほしい。
+似たファイル作業の多い方に、少しでも役立てばうれしい。
+
+GitHub：[https://github.com/MerciHanrim/FileNexusSuite](4)

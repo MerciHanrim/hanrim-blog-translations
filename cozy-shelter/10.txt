@@ -1,0 +1,129 @@
+#EN 寒林 Builds a House
+I love the scene of snow lying thick on a winter forest. So for a long time I’ve used the nickname "겨울나무숲" (winter tree forest).
+
+In English it would be WinterTreeForest. The meaning was the same, but somehow it didn’t stay with me.
+
+While looking through Chinese characters, I came upon two: 寒林.
+
+寒 (han) means cold, and 林 (rim) means woods. Together they suggest the winter forest of an East Asian landscape painting, its trees having let go of every leaf.
+
+That mood stayed with me a long time, and in the end I settled on the name Hanrim, just as it’s pronounced.
+
+And so Hanrim came to make a place called Cozy Shelter.
+
+I thought that if a winter forest was to be a place to stay, it would be nice if it were a little warm and snug.
+
+Wanting to slowly fill this long-neglected place with warmth, I began customizing the blog.
+
+The base is JB FACTORY’s Tistory skin JBSKIN 167 (v3.3.4). On top of it I layered, one by one, the seasons, the time of day, and the moods I like.
+
+For the profile image I chose a bare winter tree. It’s a scene like the start of my nickname.
+
+I thought long about the header.
+
+寒林.
+
+A cold, quiet winter forest.
+
+I wondered whether it wouldn’t be nice to have one small cabin in it for me to stay in.
+
+I tinkered with this and that, and before I knew it, it became the view you see now.
+
+What if the tree in the profile changed with the seasons too?
+
+Cherry blossoms in spring,
+green deepening in summer,
+slowly turning red in autumn,
+and in winter, letting every leaf go again.
+
+I made the cabin in the header pass through the seasons with it.
+
+In the sidebar, instead of a digital clock, I put the 24 solar terms.
+
+It’s now 立夏, the Start of Summer.
+
+The time when summer just begins to rise.
+
+There are still 7 days until Lesser Fullness (소만).
+
+I added a music player too. The songs change with the season and time of day, and it skips the silence at the start of a track automatically. The music carries on unbroken even as you move between pages.
+
+On iOS, though, because of its autoplay policy, whatever the browser, you need to tap the mini player once after moving to resume it.
+
+Over the profile image, different particles drift each season.
+
+In spring, cherry petals sway,
+in summer, green leaves fall quietly,
+in autumn, maple leaves scatter on the wind,
+and in winter, snow falls every which way.
+
+Hover your mouse over it and they move a bit more lively.
+
+I did this work together with Claude.
+
+▶ [Preview](1)
+
+#JP 寒林、家を建てる
+私は、冬の森に雪がこんもり積もった風景が好きだ。だからずっと前から「겨울나무숲」（冬の木の森）というニックネームを使ってきた。
+
+英語にするとWinterTreeForest。意味は同じなのに、どこか心に残らなかった。
+
+漢字を探していて出会った二文字、寒林。
+
+寒い「寒」と、林の「林」。東洋の山水画の中で、葉をすべて落とした冬の森を指す言葉だった。
+
+その雰囲気が長く心に残り、結局、韓国語の読みそのままのHanrimという名前に落ち着いた。
+
+そうしてHanrimは、Cozy Shelterという空間を作ることになった。
+
+冬の森がとどまる場所なら、少しは温かくてほっとするといいと思った。
+
+長いあいだ放っておかれたこの場所に、ゆっくり温もりを満たしたくて、ブログの作り変えを始めた。
+
+土台は、JB FACTORYさんのTistoryスキンJBSKIN 167（v3.3.4）。その上に季節と時間、そして自分の好きな雰囲気を一つずつ載せていった。
+
+プロフィール画像には、葉を落とした冬の木を選んだ。私のニックネームの始まりのような風景だから。
+
+ヘッダーは長く悩んだ。
+
+寒林。
+
+冷たく静かな冬の森。
+
+その中に、自分がとどまる小さな山小屋が一つくらいあってもいいのではと思った。
+
+あれこれ触っているうちに、いつの間にか今の風景になった。
+
+プロフィールの中の木も、季節に合わせて変わったらどうだろう。
+
+春には桜が咲き、
+夏には緑が濃くなり、
+秋にはゆっくり赤くなり、
+冬にはまた葉をすべて落とす風景。
+
+ヘッダーの山小屋も、一緒に季節を過ごすようにした。
+
+サイドバーには、デジタル時計のかわりに二十四節気を載せた。
+
+今は立夏。
+
+夏がようやく立ち上がりはじめる時。
+
+小満（소만）まではまだ7日残っている。
+
+音楽プレーヤーも載せた。季節と時間帯によって流れる曲が変わり、曲の冒頭の無音は自動で飛ばす。ページを移っても音楽は途切れずに続く。
+
+ただしiOSは、ブラウザに関係なく自動再生の方針のため、移動後にミニプレーヤーを一度タップしないと再開しない。
+
+プロフィール画像の上には、季節ごとに違う粒が流れる。
+
+春には桜の花びらがそよぎ、
+夏には緑の葉が静かに落ち、
+秋には紅葉が風に舞い、
+冬には雪がそれぞれの方向に降る。
+
+マウスを乗せると、少し活発に動く。
+
+この作業はClaudeと一緒にした。
+
+▶ [Preview](1)

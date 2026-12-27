@@ -1,0 +1,65 @@
+#EN It Was Fine in Korean
+While making the omok and janggi games, I gave both of them seven languages. I built them in Korean, then added English, Japanese, Chinese, German, and French, filling in the translations one by one, menus, explanations and all.
+
+Then, while switching to Japanese, I noticed something odd.
+
+Only certain letters in the settings menu looked strangely dark and thick. The other items were fine, and just a few were bold. And there had been nothing wrong at all when I looked in Korean.
+
+At first I thought the font weight was set wrong.
+
+So I went through everything to do with weight. But however I looked, the weight was normal. Fine in Korean and thick only in Japanese; I couldn’t even guess where it had gone wrong.
+
+I spent a while looking in the wrong places before I found the cause somewhere I hadn’t expected.
+
+The font I was using didn’t have Japanese characters.
+
+A font can’t actually draw every character. Even one that draws Hangul and the alphabet beautifully often has no shapes at all for Japanese or Chinese characters. The calm font I’d chosen was exactly like that. It knew Hangul but not Japanese kanji.
+
+So what does the computer do? When it meets a character it doesn’t know, it finds another font on its own to draw it instead. The trouble was that the stand-in was nothing like what I intended. That’s why only the Japanese characters suddenly looked thick and clumsy.
+
+Of course it could never show up on the Korean screen. The original font knew Hangul well. It was a problem that only came to light when you switched to another language.
+
+Fixing it was surprisingly simple.
+
+I set in advance which font to call in for unknown characters: a Japanese font for Japanese, a Chinese font for Chinese. After that, whether I switched to Japanese or Chinese, the letters settled calmly into place.
+
+It was a small difference, but it changes the first impression for people who open the game in another language, so I was glad.
+
+Looking back, this was a problem I’d never have known about without adding other languages. Had I made only the Korean version, it’s a trap I’d never have met. Thanks to being greedy and putting in seven languages, I learned one more thing as a bonus.
+
+For anyone curious, this is what’s called font fallback. Another font filling in characters a font lacks is normal behavior in itself, but if you don’t choose the stand-in, something odd gets called in. They say anyone who works with multiple languages runs into this at least once.
+
+I set out to make a game, and ended up looking into how letters get drawn. Problems always turn up outside familiar ground. Still, one step at a time, I keep learning things I didn’t know. 🌿
+
+#JP 韓国語では何ともなかったのに
+五目並べと韓国将棋を作りながら、どちらも七つの言語に対応させました。韓国語で作って、英語、日本語、中国語、ドイツ語、フランス語まで。メニューも説明も、一つずつ翻訳を埋めていきました。
+
+そうして日本語に切り替えて見ていたとき、おかしなものを見つけました。
+
+設定メニューの一部の文字だけが、妙に濃く太く見えるのです。ほかの項目は何ともないのに、いくつかだけが太くなっていました。韓国語で見たときは、確かに何の問題もなかったのに。
+
+最初は、文字の太さの設定が間違っているのだと思いました。
+
+それで、太さに関わるところを全部調べました。ところが、どう見ても太さは正常でした。韓国語では何ともなく、日本語でだけ太いので、いったいどこから間違ったのか見当もつきませんでした。
+
+しばらく迷ったあげく、原因は思いがけないところにありました。
+
+使っていた書体が、日本語の文字を持っていなかったのです。
+
+書体というのは、実はすべての文字を描けるわけではありません。ハングルとアルファベットはきれいに描いてくれる書体でも、日本語や中国語の漢字は形そのものを持っていないことがよくあります。私が選んだ落ち着いた書体が、まさにそうでした。ハングルは知っていても、日本語の漢字は知らなかったわけです。
+
+では、コンピューターはどうするのでしょうか。知らない文字に出会うと、代わりに描いてくれる別の書体を自分で探します。問題は、代わりに呼ばれた書体が、私の意図とまるで違っていたことです。それで日本語の文字だけが、急に太く無骨に見えたのでした。
+
+韓国語の画面では、この問題に気づかないのも当然でした。ハングルなら、もとの書体でそのまま表示できるからです。ほかの言語に切り替えてみて、初めて見えた問題でした。
+
+直すのは意外に簡単でした。
+
+知らない文字が出たときに代わりに呼ぶ書体を、前もって決めておきました。日本語は日本語用の書体、中国語は中国語用の書体に。すると、日本語に切り替えても、中国語に切り替えても、文字が落ち着いて収まりました。
+
+小さな違いでしたが、ほかの言語でゲームを開く方には第一印象が変わるところなので、うれしかったです。
+
+振り返ると、多言語を付けなければ、ずっと知らないままだった問題です。韓国語だけで作っていたら、出会うこともなかった落とし穴でしょう。欲張って七つの言語を入れたおかげで、おまけにこんなことも一つ学びました。
+
+興味のある方のために付け加えると、これはフォントフォールバック（font fallback）と呼ばれる現象でした。書体にない文字を別の書体が代わりに埋める動きそのものは正常ですが、その代わりの書体を決めておかないと、とんでもないものが呼ばれてきます。多言語を扱う人なら、一度は出会う話だそうです。
+
+ゲームを一つ作ろうと始めたのに、文字が描かれる仕組みまでのぞくことになるとは思いませんでした。問題はいつも、慣れた場所の外で見つかるものですね。それでもこうして一歩ずつ、知らなかったことを一つずつ覚えていきます。🌿

@@ -1,0 +1,71 @@
+#EN Care for a Game of Omok?
+While making janggi, I found myself wanting to play omok too.
+
+On the same ink wash painting, this time I placed stones the color of white porcelain (白磁). Ink-black stones and white porcelain stones set down one by one on a landscape.. It’s omok played in a small tea room. You might call it a sister game, served in the same bowl as the janggi.
+
+The rules are simple. Whoever first lines up five of their stones, across, down, or diagonally, wins. It’s simple enough for anyone to play right away, but as you play there come moments when you slap your knee and think, "So it was here."
+
+Before anyone could beat the computer
+
+What I stuck with longest this time wasn’t the screen or the shape of the stones, but the computer’s skill.
+
+When I first hooked up the computer and played it, I couldn’t win a single game. It played too well. Omok looks like a simple game of lining up five, but the computer goes straight for the gaps a person carelessly leaves.
+
+So teaching it how to play weakly became my homework. It was trickier than I thought. If you let it play just anywhere, it looks not like a weak opponent but a broken one. When five is right in front of it and it plays some random corner, you can tell it’s letting you win, and that’s no fun.
+
+So I polished it little by little. It never misses the decisive moves right in front of it (a winning move, a move it must block), but otherwise it sometimes plays loosely, around the second-best move. And I split the difficulty into four levels.
+
+🌱 Beginner: For those just starting out
+🍃 Familiar Friend: A casual game
+🎋 Seasoned Player: Rarely leaves an opening
+🏮 Master: Flawless, without a single gap
+
+I tuned it by playing many games. When I lost once and won once against Beginner, it felt about right, and to be honest I still can’t beat Master very often. I left it that way on purpose.
+
+You can try it yourself
+
+Go play omok ▶ [https://omok-tea.pages.dev](1)
+
+There’s nothing to install; it opens right in the browser. It works on phones too.
+
+I’ve added omok and janggi to the Link section at the bottom right of the blog. Feel free to stop by whenever you’d like another game.
+
+Like the janggi, you can play it in seven languages, and besides the landscape painting there are a few board backgrounds to choose from. If you like, you can turn on the 3-3 restriction rule too.
+
+Rather than a grand finished piece, I’ve left it in a playable state and I’m polishing it a step at a time. If anything feels awkward or there’s something you wish for, feel free to leave me a note. 🌿
+
+#JP 五目並べ、一局いかがですか
+将棋を作っているうちに、五目並べも指したくなりました。
+
+同じ水墨画の上に、今度は白磁を思わせる石を置きました。墨色の黒い石と白磁のような白い石が、山水画の上に一つずつ置かれていく……小さな茶室で打つ五目並べです。将棋と同じ器に盛った、姉妹のようなゲームとでも言いましょうか。
+
+ルールは簡単です。縦・横・斜め、どの方向でも、自分の石を先に五つ並べた人の勝ちです。簡単だから誰でもすぐに打てますが、打っていると「ここだったのか」と膝を打つ瞬間があります。
+
+コンピューターに勝てるようになるまで
+
+今回いちばん長く取り組んだのは、画面でも石の形でもなく、コンピューターの実力でした。
+
+はじめてコンピューターを付けて打ってみたら、一局も勝てませんでした。強すぎたのです。五目並べは五つ並べれば勝ちという単純なゲームに見えますが、コンピューターは人がうっかり残した隙を正確に突いてきます。
+
+それで、「弱く打つ方法」を教えるのが宿題になりました。ところが、これが思ったより難しかったのです。やみくもにどこにでも打たせると、「弱い相手」ではなく「壊れた相手」のように見えます。五つが目の前なのに見当違いの隅に打つと、手加減が見えて、かえって面白くありません。
+
+そこで少しずつ整えました。目の前の勝負（自分が勝つ手、防がなければならない手）は必ず押さえ、それ以外ではときどき「二番目に良い手」くらいに緩く打つように。そして難易度を四つに分けました。
+
+🌱 初心者：初めての方のための相手
+🍃 気軽な友：軽く一局
+🎋 老練な棋客：なかなか隙を見せません
+🏮 名人：一分の隙もありません
+
+何局も打ちながら合わせていきました。初心者に一度負けて一度勝つと「このくらいでいい」と思い、名人には正直なところ、今もなかなか勝てません。それはそれで、そのまま残しておきました。
+
+実際に打ってみられます
+
+五目並べを打ちに行く ▶ [https://omok-tea.pages.dev](1)
+
+インストールするものはなく、ブラウザですぐに開きます。スマートフォンでも大丈夫です。
+
+ブログの右下のLinkにも五目並べと将棋を掛けておいたので、また打ちたくなったら気軽に寄ってください。
+
+将棋と同じく七つの言語で打てて、山水画のほかにもいくつかの盤の背景を選べます。お望みなら、三三（3-3）の禁じ手ルールをオンにして打つこともできます。
+
+大がかりな完成よりも、打てる状態にしておいて、一歩ずつ磨いているところです。打ってみて気になるところや望むことがあれば、気軽に書き残してください。🌿

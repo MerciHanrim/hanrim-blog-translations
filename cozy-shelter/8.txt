@@ -1,0 +1,69 @@
+#EN Programs I Use Often
+Last updated: 2026.05.26
+
+As you work, some tools grow familiar without you noticing. There’s no grand reason. You just keep using them until you miss them when they’re gone. I thought I’d make a list.
+
+f.lux: automatically adjusts the monitor’s color temperature to your location and time. When the screen turns warm at night, I can feel my eyes tire noticeably less. I’ve been fond of it for quite a while; in the early iPhone days I even jailbroke my phone just to use it. By now I can’t do without it, and I recommend setting Custom Colors to 4850k!  The one catch is not to forget to turn it off for a moment when shopping for clothes or checking hems and true colors.  Free for both individuals and businesses.
+
+Everything: I use it instead of Windows’ default search when looking for files. It searches file names in real time, so it finds things almost instantly even on large disks. Use it once and you can’t live without it. It supports only PCs, though, so even if you connect an Android-based e-reader, it can’t find the files on it. Free for both individuals and businesses.
+
+FreeMind: a mind map program I use to sort my thoughts. Once you’re used to its shortcut-centered controls, it’s quite handy for spreading ideas fast. I once tried using it to organize all my plan documents like a wiki, and noticed it getting visibly slower as the data piled up. It’s a bit heavy going for large jobs, but still, there’s nothing quite like it. Java-based open source, free for both individuals and businesses.
+
+Notepad++: the editor I keep open in place of Notepad. Windows 11’s Notepad felt slower and heavier than I expected, so I switched. Lately I’ve been using it even more as I work with source files and MD files while pair programming with AI. Once I got used to it, I found it worked quite well for me. Free for both individuals and businesses.
+
+반디카메라 (Bandi Camera): with a light window-frame interface, it quickly captures a screen region, a web page, or the whole screen. Windows’ built-in capture handles most of it, but I bring it out when I need a capture after 3 seconds or keep shooting the same region. Free for both individuals and businesses.
+
+Paint.net: for when I need image editing without Photoshop. It supports layers and special effects out of the box, and among the plugins made by outside developers are some real treasures. Opening PSD files and removing image backgrounds automatically are both handled by plugins. Some plugins are quite large, though, so check before installing. Free for both individuals and businesses.
+
+XnConvert: the tool I take out for batch image processing. It supports more than 500 formats and can apply resizing, conversion, watermarking, and the like to thousands of images at once. I switched from the TinyPNG website because it was inconvenient, and this is far easier. Free for personal use; commercial use needs a license.
+
+YACReader: for organizing and reading comic files. It supports many formats, including CBR, CBZ, ZIP, RAR, and PDF. To view a single file lightly I use the Honeyview viewer, but when I want to register thousands of volumes as posters and manage them like a library, YACReader is much better. It’s also a program whose Korean translation I took part in 😊 Free for both individuals and businesses.
+
+Honeyview: a light image viewer that shows images inside compressed files without extracting them. With an intuitive interface and many formats, I use it to skim single files quickly. Being able to convert image formats right in the viewer, without opening an editor, is quietly useful too. Official support ended with v5.53, but I still use it happily. Free for both individuals and businesses.
+
+FFmpeg: a command-line tool, so there’s a barrier at first, but once it’s in your hands, nothing beats it. You type commands into a CMD window, so I mostly write batch files, and it’s indispensable for converting old AVI files to MP4 or MKV, or shrinking large files with 10-bit encoding. An open source toolkit that handles audio, video, and multimedia files in general, it copes with most media jobs. The license is LGPL v2.1+ by default, but GPL may apply depending on codec settings, so check if you plan commercial use.
+
+Google Chrome: not a browser that needs explaining, but a big part of why I can’t leave the Chrome ecosystem is how much I depend on extensions. Free for both individuals and businesses.
+
+드래그프리 (drag-free): when researching, there are more sites than you’d think that block dragging text or saving images. When I’m gathering material to sort into a mind map, or capturing reference images with their sources, that restriction is quite a nuisance. Since using drag-free, it just works without a hitch. Character counting and image saving come bundled, so I hunt for separate tools less. Of course, it mustn’t be used for illegal reprocessing or copyright infringement. Free.
+
+스크롤 스크린샷 (Scroll Screenshot): extracts the web page on screen, whole or a chosen area, as an image or PDF. I take it out when I need to save a long page as one image that Bandi Camera can’t handle, and it’s a tool I end up using now and then, both for myself and for work. Free.
+
+Adblock Plus: filters out ads on web pages and YouTube. It’s past the point of "it’d be awkward without it"; it’s an extension I already rely on too much. If there’s an error or ads aren’t filtered properly, turning it off and on usually fixes it. Note that some sites require you to disable ad blocking to use them. Free, with a premium plan.
+
+Remove YouTube Shorts: on mobile I watch shorts now and then, but having them show up on the YouTube home page on PC really bothered me. After installing the extension, they vanish completely from the feed. When I want them, I just go to the Shorts tab, so there’s no inconvenience. Free.
+
+#JP よく使うプログラム
+最終更新：2026.05.26
+
+作業をしていると、いつの間にか手になじんでしまう道具ができる。大した理由があってではなく、ただ使っているうちに、ないと不便になったもの。一度まとめておこうと思う。
+
+f.lux：場所と時間に合わせて、モニターの色温度を自動で調整してくれる。夜に画面が温かい色に変わると、目の疲れが確かに減るのを感じる。愛用してかなり経つが、iPhoneの初期にはこのソフト一つを使うために脱獄までした。今ではないと困るほどで、Custom Colorsで4850kに合わせて使うのをおすすめする！　服の買い物や裾、原色を確認するときに、少し切っておくのを忘れてはいけないのが唯一の落とし穴。　個人・企業ともに無料。
+
+Everything：ファイルを探すとき、Windows標準の検索のかわりに使う。ファイル名をもとにしたリアルタイム検索なので、大容量のディスクでもほぼ一瞬で見つけてくれる。一度使うと、なしでは暮らせない。ただしPC環境しか対応していないので、Androidベースの電子書籍リーダーをつないでも、そちらのファイルは拾えない。個人・企業ともに無料。
+
+FreeMind：考えを整理するときに使うマインドマップのソフトだ。ショートカット中心の操作に慣れると、アイデアを素早く広げるのにかなり楽だ。一時、手元の企画書をすべてウィキのように整理する作業に使ってみたことがあるが、データがたまるほど目に見えて遅くなるのを経験した。大容量の作業には少し荷が重いが、それでもこれほどのものはない。Javaベースのオープンソースで、個人・企業ともに無料。
+
+Notepad++：メモ帳のかわりにいつも開いているエディタだ。Windows 11のメモ帳は思ったより遅くて重いので自然に乗り換えたが、最近はAIとペアプログラミングをして、ソースファイルやMDファイルを扱うことが増え、使う頻度がさらに上がった。慣れてみるとなかなか良い。個人・企業ともに無料。
+
+반디카메라（バンディカメラ）：軽い窓枠の操作画面で、画面の特定の範囲、ウェブページ、全画面を素早くキャプチャできる。Windows標準のキャプチャ機能でたいてい足りるが、3秒後のキャプチャが必要なときや、同じ範囲を繰り返し撮るときに取り出す。個人・企業ともに無料。
+
+Paint.net：Photoshopなしで画像編集が必要なときに使う。レイヤーと特殊効果を標準で備え、外部の開発者が作ったプラグインには宝物のようなものがかなりある。PSDファイルを開くことも、画像の背景を自動で消すことも、プラグインで解決できる。ただし一部のプラグインは容量がかなり大きいので、入れる前に確認しておくとよい。個人・企業ともに無料。
+
+XnConvert：画像の一括処理が必要なときに取り出す道具だ。500以上の形式に対応し、サイズ変更・変換・ウォーターマークといった作業を、数千枚に一度で適用できる。TinyPNGのウェブ版を使っていて不便を感じて乗り換えたのだが、こちらがずっと楽だ。個人の利用は無料、商用はライセンスの購入が必要。
+
+YACReader：マンガのファイルを整理して読むときに使う。CBR、CBZ、ZIP、RAR、PDFなど、いろいろな形式に対応する。一つのファイルを気軽に見るときはHoneyviewのマンガビューアを使うが、数千冊規模の資料をポスター形式で登録して、ライブラリのように管理したいときは、YACReaderのほうがずっと良い。韓国語化の作業に自分で参加したソフトでもある 😊 個人・企業ともに無料。
+
+Honeyview：圧縮ファイルの中の画像を展開せずにすぐ見られる、軽い画像ビューアだ。直感的な操作画面で多くの形式に対応するので、一つのファイルを素早く流し見するときに使う。別の編集ソフトを開かなくても、ビューアの中ですぐに画像の形式を変換できるのも、地味に便利だ。v5.53を最後に公式サポートは終了したが、今もよく使っている。個人・企業ともに無料。
+
+FFmpeg：コマンドラインの道具なので最初は敷居があるが、手になじめばこれほどのものはない。CMDの画面にコマンドを直接入力する方式なので、主にバッチファイルを書いて使うが、古いAVIファイルをMP4やMKVに変換したり、大きなファイルを10bitエンコードで縮めたりするときに、なくてはならないツールだ。音声・映像をはじめ、マルチメディアのファイル全般を扱うオープンソースのツールキットで、たいていのメディア作業はこなせる。ライセンスは基本がLGPL v2.1+だが、コーデックの設定によってGPLが適用されることがあるので、商用に使うつもりなら確認が必要だ。
+
+Google Chrome：特に説明の要るブラウザではないが、Chromeの世界から抜け出せない理由のうち、かなり大きいのが拡張機能への依存度だ。個人・企業ともに無料。
+
+드래그프리（ドラッグフリー）：資料を調べていると、テキストのドラッグや画像の保存を禁じているサイトが思ったより多い。マインドマップに整理する内容を集めたり、参考画像をキャプチャして出典と一緒に取っておいたりするとき、この制限にかかるとかなり面倒だ。ドラッグフリーを使ってからは、引っかかりなくできる。文字数の計測と画像保存の機能も一緒に入っているので、別の道具を探すことも減った。ただし、不正な再加工や著作権の侵害を目的に使うのは、当然いけない。無料。
+
+스크롤 스크린샷（スクロールスクリーンショット）：画面に見えているウェブページを、全体または範囲を指定して、画像やPDFとして取り出せる。バンディカメラではできない長いページを一枚で保存したいときに使うが、個人でも仕事でもときどき使うことになる道具だ。無料。
+
+Adblock Plus：ウェブページに出る広告とYouTubeの広告を取り除いてくれる。ないと不便そうという程度ではなく、すでに依存しすぎてしまった拡張機能だ。エラーがあったり広告がうまく除けなかったりしたら、切って入れ直すとたいてい直る。ただし一部のサイトは、広告ブロックを解除しないと利用できないことがあるので注意。無料、プレミアムプランあり。
+
+Remove YouTube Shorts：モバイルではショート動画をときどき見るほうだが、PCのYouTubeのトップにショートが出るのはどうにも気になった。拡張機能を入れてからは、フィードからきれいに消える。見たいときは自分でShortsのタブに入ればいいので、不便もない。無料。

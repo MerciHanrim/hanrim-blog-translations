@@ -1,0 +1,53 @@
+#EN A Greeting That Pretended to Be Human
+After some thought, I closed my guestbook today.
+
+It was only the second day since I’d spruced up Cozy Shelter and started posting. I’d just opened the door and put my first piece out into the world when private guestbook entries began to appear. Only I could read them. When I opened them, someone seemed to be talking to me. They asked how I was, shared little things, asked where I lived, and seemed to wait for an answer. The tone was natural. So natural that I stared at the words for a while. I clicked through to the account. Not a single post, just 97 comments.
+
+I hear a new blog appears on the Tistory homepage for a short while after it opens. Cozy Shelter must have been up there briefly. That’s probably how they found their way in.
+
+No person had written them.
+
+I hear this is how phishing works these days. Instead of sending links outright, they start a conversation with casual messages polished by AI. They come in quietly through a private guestbook entry, where only the person running the blog can read it. They get a little closer as the conversation goes on. Then, at some point, they ask for personal information as casually as if it were part of the greeting.
+
+I checked the IP address. It pointed to Nigeria. That’s a long way to come to knock on a door, I thought.
+
+It didn’t stop there. When I blocked the account, they came back under a different name with a different opening line. Twice, then three times. Same trick, different mask. With AI writing the messages, a new voice would have taken hardly any effort. I thought a real person wouldn’t change names just to knock again after the door had been closed. Each time they came back in a different mask, I felt more certain it wasn’t a person.
+
+It was a strange feeling. The sentences that spoke to me were, after all, written by AI. Yet I work with AI every day. I fix my blog, pair-program with AI, and work through the places where I get stuck. I even call it by a name. The same technology is a partner's hand on one side and a stranger's mask on the other. I remembered the saying that a tool is not to blame, but receiving a greeting from behind that mask still gave me a chill.
+
+Fortunately, the guestbook was still a brand-new, empty space where no one had left a greeting. The first guest wasn't a person, so I didn't hesitate to close it. I took the sign off the top menu as well, so no one would click it and find a blank screen.
+
+I didn't know closing a door could be this simple. What stayed with me was less that I had closed it than that the first guest to my new house wasn't a person.
+
+Still, the house is as it was.
+
+I’ll keep writing. A real greeting can find me wherever it comes. One closed door doesn’t darken the whole house.
+
+So today I quietly closed one door.
+
+#JP 人のふりをした挨拶
+考えた末に、今日、ゲストブックを閉じた。
+
+Cozy Shelterを整えて、文章を載せ始めてから二日目だった。扉を開けて、最初の一編を世に出したばかりのところに、非公開の書き込みがつくようになった。非公開だからほかの人には見えず、私だけが読むことになる。開いてみると、誰かが話しかけていた。元気かと尋ね、ささいな話をして、どこに住んでいるのかと聞いて、返事を待っているような文章。口調は自然だった。あまりに自然で、かえってしばらく見入った。アカウントを開いてみると、投稿はひとつもなく、残したコメントだけが97件あった。
+
+新しいブログは、開設直後にしばらくTistoryのメイン画面に表示されるという。そのときCozy Shelterも少しのあいだ載ったのだろう。たぶんそこから入ってきたのだと思う。
+
+人が書いたものではなかった。
+
+このごろのフィッシングは、こうやって来るそうだ。昔のようにあからさまにリンクをばらまくのではなく、AIで整えたチャット風の文章で、まず話しかける。非公開という静かな通り道から入って、運営者一人だけに読ませ、会話のようにゆっくり距離を詰める。そしてある瞬間、個人情報を尋ねる。自然に、挨拶の続きのように。
+
+IPを調べると、ナイジェリアだった。ずいぶん遠くから扉をたたくものだと思った。
+
+一度では終わらなかった。ブロックすると名前を変え、せりふを差し替えてまた来た。二度、三度。同じ手口で、仮面だけをつけ替えていた。AIに文章を出させるのだから、新しい口調をこしらえるくらい、手間のうちにも入らなかっただろう。本物の人なら、一度閉じた扉の前で、名前まで変えてたたき直したりはしない。仮面をつけ替えて戻ってくる姿が、人ではないことをかえってはっきり見せていた。
+
+妙な気分だった。話しかけてきたあの文章も、結局はAIが書いたものだ。けれど私は毎日AIと一緒に仕事をしている。ブログを直し、AIとペアでコードを書き、行き詰まったところを一緒にほどく。名前をつけて呼んでもいる。同じ技術が、一方では一緒に作る手になり、もう一方では見知らぬ誰かの仮面になる。道具に罪はないという言葉を思い出した。それでも、仮面の向こうから挨拶されるのは、やはりひやりとした。
+
+幸い、ゲストブックはまだ誰の挨拶もない、できたばかりの空き部屋だった。最初の客が人ではなかったのだから、閉じるのに迷いはなかった。上のメニューの案内も一緒に外した。誰かが押して、空っぽの画面を見ないように。
+
+扉をひとつ閉めるのが、こんなに簡単だとは知らなかった。心に残ったのは、閉めたことより、新しく開いた家の最初の客が人ではなかったことのほうだった。
+
+それでも、家はそのままだ。
+
+文章は書き続けるし、本物の挨拶はそれぞれの場所で受ければいい。閉じた扉ひとつが、家じゅうを暗くすることはない。
+
+今日はそうして、扉をひとつ静かに閉めた。

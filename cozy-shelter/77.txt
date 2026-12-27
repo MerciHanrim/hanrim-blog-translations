@@ -1,0 +1,69 @@
+#EN After Moving the Ink
+Coming back to work on the blog after a long while, I felt a small weight on my mind. There was more to take care of around the blog than there was to write.
+
+So I built another place, a [winter forest](1), just to hang my writing. I filled it with ink.
+
+In truth, I had first wanted to build this house entirely in ink, too. But when I tried giving the profile tree seasons and times of day, it didn’t look quite right in ink, so I painted just the tree in watercolor. The mountain above the roof was in ink, the tree beside it in watercolor. And so ink and watercolor came to live under one roof.
+
+Once the winter forest had been filled with ink, the tree in this house caught my eye again. I only meant to touch it up a little more.
+
+Then I got a little carried away.
+
+I redrew the tree, then repainted the mountain in watercolor too. Four seasons, each with morning, daytime, evening, and night. Sixteen header images alone.
+
+Change one thing, and whatever stood next to it began to bother me. The ink washes behind the tags and the ink marks on the calendar turned to watercolor, one by one.
+
+The snow falling on the mountain and the snow falling on the tree were different, too. That was because they had been made separately and pasted on. Now the same snow falls.
+
+Even so, there were still things that knew nothing of the seasons. I gave the music player a watercolor tint that changes with the seasons, and a different illustration for each season in the letter to first-time visitors.
+
+When spring comes, this house will turn to spring all at once.
+
+Strip off the wallpaper and you see the wall. Only then did I notice the things that hadn’t been working.
+
+The solar term in the sidebar was off by a day on some days. Now, instead of keeping a list of dates, it calculates where the sun is and shows the result.
+
+The lunar calendar in the 30,000-Day Life Calculator had never once worked properly. A few of the music titles, too, had been hanging there with mistakes in them.
+
+No one said anything, and I did not know either.
+
+I took away about as much as I fixed. I cleared out a few boxes I was not using, and made the letters larger instead. People come here to read, so that seemed right.
+
+So much to take care of before I could write, I thought. In the end, all I did was fix the house.
+
+Even so, the light in the window is still on.
+
+#JP 墨を移してから
+久しぶりにまたブログに手を入れようとすると、少し気が重かった。書くことそのものより、ほかに気を配ることのほうが多かった。
+
+そこで、文章だけを掛けておける[冬の森](1)をもうひとつ作った。そこは水墨で満たした。
+
+実は、この家もはじめはすべて水墨で建てたかった。ところが、プロフィールの木に季節と時間を入れてみると、墨ではさまにならず、木だけを水彩に変えた。屋根の上の山は水墨、そばの木は水彩。こうして、墨と水彩の色がひとつの家に住むことになった。
+
+冬の森が墨で満たされると、この家の木がまた目に入った。もう少しだけ手を加えるつもりだった。
+
+そのうち、欲が出た。
+
+木を描き直し、山も水彩で描き直した。四つの季節に、朝と昼、夕方と夜。ヘッダーだけで十六枚だ。
+
+ひとつ変えると、その隣が気になった。タグににじんでいた墨も、カレンダーに押されていた墨の跡も、ひとつずつ水彩の色に変わった。
+
+山に降る雪と、木に降る雪も違っていた。別々に作って貼りつけたものだったからだ。今は同じ雪が降る。
+
+それでも、まだ季節を知らないものが残っていた。音楽プレーヤーの色合いも、はじめての方への手紙の絵も、季節ごとに変わるようにした。
+
+春が来れば、この家はいっせいに春になるだろう。
+
+壁紙をはがすと、壁が見える。壊れていたことにも、そのとき初めて気づいた。
+
+サイドバーの節気は、日によって一日ずれていた。今は日付を書き込んでおくのではなく、太陽の位置を計算して表示する。
+
+3万日の人生計算機の旧暦は、一度もまともに動いたことがなかった。曲名もいくつかは、間違ったまま掛かっていた。
+
+誰も何も言わなかったし、私も知らなかった。
+
+直した分だけ、減らしたものもある。使っていない欄をいくつか片づけ、代わりに文字を大きくした。読みに来る場所なのだから、それが正しい気がした。
+
+書くことのほかに気を配ることが多いとためらっていたのに、結局、書かずに家ばかり直していたわけだ。
+
+それでも、窓にはいまも明かりがともっている。

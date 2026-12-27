@@ -1,0 +1,65 @@
+#EN Farther Down the Road Than I Thought
+At first it was simple curiosity.
+
+While reading “365 오늘의 힐링타로” (365 days of daily healing tarot) by “사온타로” (Saon Tarot), I suddenly wanted to make a daily tarot of my own. I hadn’t studied tarot in much depth. More often than not, I’d buy a book and let time go by without really opening it.
+
+The plan was simple. I’d use Universal Tarot as a reference for the card images and make a little program to draw one card a day. I thought it wouldn’t take long.
+
+That guess didn’t even come close.
+
+The program itself came together faster than I’d expected. It already shuffles the cards, draws one, and shows its description.
+
+The problem was the cards that had to fill it.
+
+At first I thought I’d only have to adjust the design of the existing deck a little. Then I started looking at the cards one by one, and something strange happened.
+
+I grew more curious about why a card was composed that way than about what it said.
+
+Why is the figure looking in that direction?
+
+Why is the hand in that position?
+
+Why is that the setting behind the figure?
+
+In the end, making the cards became a matter of reading their meaning rather than making pictures.
+
+On some cards, the spacing at the fingertips determined the meaning. On others, it was the direction of a gaze. On others still, the space around the figure mattered more than the figure itself.
+
+So Cozy Shelter Tarot is now being made far more slowly than I first imagined.
+
+The program already works. I’m still making the part that matters most, one card at a time.
+
+Perhaps this project is less about making a tarot deck than about learning how symbols carry meaning.
+
+#JP 思ったより遠くまで来た道
+はじめは、ただの好奇心だった。
+
+「사온타로」（サオンタロット）さんの「365 오늘의 힐링타로」（365日、今日の癒やしタロット）を読んでいて、ふと、自分だけの今日のタロットを作ってみたくなった。実は、タロットカードを深く学んだ人間ではない。本を買っても、まともに開かないまま時間が過ぎることのほうが多かった。
+
+だから最初の計画は単純だった。ユニバーサルタロットを参考にカードの画像を用意して、一日に一枚引ける小さなプログラムを作る。そのくらいなら、すぐ終わると思っていた。
+
+けれど、予想は見事に外れた。
+
+機能を作る作業は、思ったより早く終わった。カードを混ぜて、引いて、説明を見せる機能は、もう動いている。
+
+問題は、そこに入れるカードだった。
+
+はじめは、既存のタロットの構成を少し変えればいいと考えていた。ところが一枚ずつ見始めると、不思議なことが起きた。
+
+カードが何を語るかより、なぜそんな構図で描かれたのかが気になりだした。
+
+人物の視線は、なぜあの方向なのか。
+
+手は、なぜあの位置にあるのか。
+
+背景は、なぜあんな空間でなければならないのか。
+
+結局、カードを作る作業は、絵を作ることではなく、意味を読み解くことになった。
+
+あるカードは指先の距離で意味が決まり、あるカードは視線の向きで決まり、あるカードは人物よりまわりの空間が大きな役割を持った。
+
+だから今、Cozy Shelter Tarotは最初に思っていたよりもずっとゆっくり作っている。
+
+機能はもう出来上がっている。肝心のカードは、まだ一枚ずつ作っているところだ。
+
+もしかするとこれは、タロットを作るというより、象徴と意味がどう伝わるのかを学ぶプロジェクトに近いのかもしれない。

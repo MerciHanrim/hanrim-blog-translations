@@ -1,0 +1,81 @@
+#EN Building a Korean Janggi Web Game, Step by Step
+Last updated: 2026.12.23  1:07 PM
+
+I’m making a small janggi board of my own to suit the blog. It’s Korean janggi with the feel of white porcelain pieces set on an ink wash painting, where a blue-green Cho (楚) and a seal-ink red Han (漢) sit facing each other against a landscape.
+
+When I first posted, it was "I’m making it," but now you can play a game against the computer, and someone new to janggi can learn it alone. Rather than a grand finished piece, I’ve left it in a playable state and I’m continuing to polish it a step at a time.
+
+You can try it at the link below.
+
+▶ [[Play Korean Janggi](1)]
+
+A. What you can do now
+
+A1. Set up a game: choose your side, Cho (楚) or Han (漢), and pick one of four elephant and horse setups.
+
+A2. Basic play: from showing where a piece can go, capturing, and taking back a move, to keeping a game record. There are coordinates along the board’s edges (A to I across, 1 to 10 down), so you can follow the record and the board side by side.
+
+A3. Play against the computer: choose your side and a difficulty level. The computer takes the other side and plays one move at a time.
+
+A4. Learn janggi: learn the pieces’ movements by moving them yourself, and check the rules page for check, checkmate, and how to win.
+
+A5. The texture of a game: besides judging check and checkmate and allowing resignation, I added a "멍군" (meonggun) call when you answer a check, and a gliding effect when pieces move. A mist falls once at the start and the end.
+
+A6. Traditional rules: if the two generals face each other and the side to move can’t break the face-off, the game ends in a draw, called bikjang. The points of the remaining pieces then decide which side has the edge. If the same position repeats four times, the game ends. The reason is shown on the end screen.
+
+A7. Multiple languages: 한국어 · English · 日本語 · 中文(简体 · 繁體) · Deutsch · Français. On your first visit, it picks one to match your browser language.
+
+A8. Four janggi boards: Ink Wash, Wood, Sipjangsaeng, and Hanji.
+
+B. What I’d like to do next
+
+B1. Tune the difficulty: it’s set for beginners; keep refining the higher levels more finely
+B2. Review feature: think about a way to look back over games you’ve played
+B3. Fuller tutorial: add a bit more explanation, not only of how pieces move but also what role each plays
+
+Rather than aiming for a grand finish, I mean to polish it slowly, one step at a time.
+
+Give it a try, and if anything feels awkward or there’s something you’d like to see, feel free to leave me a note. 🌿
+
+(Added 2026.12.23) I made a new one with the things written here. Cozy Janggi: [https://cozyshelter.tistory.com/73](2)
+
+#JP 韓国将棋のウェブゲームを、少しずつ作っています
+最終更新：2026.12.23  午後1時7分
+
+ブログに似合う小さな将棋盤を、自分で作っています。水墨画の上に白磁の駒を載せたような雰囲気で、山水画を背景に、青緑の楚と朱肉色の漢が向かい合う韓国将棋です。
+
+最初に記事を書いたときは「作っています」でしたが、今はコンピューターと一局指すことも、将棋に初めて触れる方が一人で覚えることもできるところまで来ました。大がかりな完成よりも、指せる状態にしておいて、一歩ずつ磨き続けているところです。
+
+下のリンクから実際に指せます。
+
+▶ [[韓国将棋をプレイ](1)]
+
+A. 今できること
+
+A1. 一局を用意する：楚と漢のどちらの陣営かを選び、四つの象と馬の並びから一つを選びます。
+
+A2. 基本の対局：行ける場所の表示、駒を取る、一手戻す、棋譜の記録まで。盤の端には座標（横A～I・縦1～10）があるので、棋譜と盤を並べて追えます。
+
+A3. コンピューターと指す：陣営と難易度を選ぶと、反対側をコンピューターが受け持って一手ずつ指します。
+
+A4. 将棋を覚える：駒の動きを自分で指しながら覚え、ルールのページで王手・詰み・勝ちの条件を確認できます。
+
+A5. 対局の味わい：王手と詰みの判定や投了はもちろん、王手を受け返した手には「멍군」（モングン）の声を、駒が動くときには滑るような演出を加えました。始まりと終わりには、一度霧がかかります。
+
+A6. 伝統のルール：二つの王が向かい合ったまま解けなければビッカンで引き分けになり、このときは残った駒の点数で勝負を決めます。同じ局面が四回繰り返されると対局は終了します。終わった理由は終了画面に一緒に表示します。
+
+A7. 多言語対応：한국어 · English · 日本語 · 中文(简体 · 繁體) · Deutsch · Français。はじめて訪れると、ブラウザの言語に合わせて自動で選びます。
+
+A8. 四つの将棋盤：山水画・木目・十長生・韓紙。
+
+B. これからやりたいこと
+
+B1. 難易度の調整：初めて学ぶ方の基準は合わせたので、上の段階もさらに細かく整えていく
+B2. 振り返り機能：指した対局をもう一度見返せる機能を考えてみる
+B3. チュートリアルの補強：駒の動きだけでなく、それぞれの駒がどんな役割をするのかも少しずつ説明を足す
+
+大がかりな完成を目標にするより、一歩ずつゆっくり磨いていこうと思います。
+
+指してみて気になるところや望むことがあれば、気軽に書き残してください。🌿
+
+（2026.12.23 追記）ここに書いたことを詰め込んで、新しく作りました。Cozy Janggi：[https://cozyshelter.tistory.com/73](2)
