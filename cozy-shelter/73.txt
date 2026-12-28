@@ -16,7 +16,7 @@ It’s a game I made to give to my father.
 ■ Tuning the difficulty
 
 The web game had four levels of opponents.
-This time, thirteen opponents with names and ratings are waiting. The weakest, "꼬마 솔이" (Little Sol), is rated 350, and the strongest, "은둔 고수" (Hidden Master), is rated 3140.
+This time, thirteen opponents with names and ratings are waiting. The weakest, "Little Sol", is rated 350, and the strongest, "Hidden Master", is rated 3140.
 
 The ratings come from having the computer play many games against itself.
 They only apply inside this game, so they differ from ratings elsewhere.
@@ -30,7 +30,7 @@ You can step back and forth through a finished game, one move at a time.
 It shows how your winning chances changed with each move, and where you made a mistake, a green arrow points to a better one.
 You can also save the game record to a file and open it again.
 
-For those who find it hard to review alone, I also added a coach.
+For those who find it hard to review alone, I also added a mode called "Play with a coach".
 When you make a big mistake, the coach tells you why and gives you another chance.
 
 ■ A fuller tutorial
@@ -42,10 +42,10 @@ After you move a piece yourself, it points out things like why the chariot is wo
 
 ■ And a little more
 
-· Janggi puzzles: 400 problems, from mate in 1 to mate in 5
+· Solve puzzles: 400 problems, from mate in 1 to mate in 5
 · Play with a friend: use an invite code to play with another PC. It connects best on the same Wi-Fi, and between different homes it may not work, depending on the router.
-· 장기 도감 (janggi guide): see words like 뜰장 and 멍군 as scenes on the board
-· 장기 이야기 (janggi stories): six old tales, such as the Goryeo sailor’s pebble janggi and the day Shin Sukju lost
+· Janggi glossary: see terms like "Discovered check" and "Check answered" as scenes on the board
+· Janggi stories: six old tales, such as the Goryeo sailor’s pebble janggi and the day Shin Sukju lost
 · Large text and light graphics: for those with tired eyes or older laptops
 
 ■ How it differs from the web game
@@ -84,7 +84,7 @@ The code and tests were done with Claude, Anthropic’s AI.
 · Janggi engine: Fairy-Stockfish 14 (GPLv3)
 · Game engine: Godot Engine 4.8
 · Background art: images made with GPT
-· 장군 and 멍군 voices: AI synthesized speech (TTS For Free)
+· Janggun and meonggun voices: AI synthesized speech (TTS For Free)
 · Background music: HEALING SOUND 417 HZ · sonorahealing (Pixabay)
 · Birdsong: Forest Wind with Birds Singing · Eryliaa (Pixabay)
 · Janggi terms: Korea Janggi Association
@@ -112,7 +112,7 @@ If anything feels awkward when you play, feel free to leave me a note.
 ■ 難易度の調整
 
 ウェブ版の相手は4段階でした。
-今回は、名前と点数のついた13人の相手が待っています。いちばん弱い「꼬마 솔이」（ちびっこソリ）が350点、いちばん強い「은둔 고수」（隠れた達人）が3140点です。
+今回は、名前と点数のついた13人の相手が待っています。いちばん弱い「Little Sol」（ちびっこソリ）が350点、いちばん強い「Hidden Master」（隠れた達人）が3140点です。
 
 点数は、コンピューター同士で何局も指させて付けました。
 このゲームの中だけで使う点数なので、ほかの場所の点数とは違います。
@@ -126,7 +126,7 @@ If anything feels awkward when you play, feel free to leave me a note.
 一手ごとに勝つ見込みがどう変わったかが表示され、ミスをしたところでは、より良い手を緑の矢印で教えてくれます。
 棋譜をファイルに保存して、あとで開くこともできます。
 
-一人で振り返るのが難しい方のために、「Coach」（名人の指導）も入れました。
+一人で振り返るのが難しい方のために、「Play with a coach」（名人の指導）も入れました。
 大きなミスをすると、名人が理由を話して、指し直す機会をくれます。
 
 ■ チュートリアルの充実
@@ -138,10 +138,10 @@ If anything feels awkward when you play, feel free to leave me a note.
 
 ■ そして、もう少し
 
-・「Janggi puzzles」（詰将棋を解く）：1手詰めから5手詰めまで400問
+・「Solve puzzles」（詰め問題を解く）：1手詰めから5手詰めまで400問
 ・友だちと指す：招待コードで、ほかのPCと一緒に指せます。同じWi-Fiがいちばんつながりやすく、別々の家ではルーターによってつながらないこともあります。
-・「장기 도감」（将棋図鑑）：뜰장、멍군といった言葉を盤上の場面で見る
-・「장기 이야기」（将棋の話）：高麗の船乗りの小石の将棋、申叔舟が負けた日など、昔話が6編
+・「Janggi glossary」（韓国将棋図鑑）：「Discovered check」（空き王手）や「Check answered」（王手を防ぐ手）といった言葉を盤上の場面で見る
+・「Janggi stories」（韓国将棋の物語）：高麗の船乗りの小石の将棋、申叔舟が負けた日など、昔話が6編
 ・大きな文字と軽い画質：目がかすむ方や、古いノートPCをお使いの方のために
 
 ■ ウェブ版と違うところ
@@ -180,7 +180,7 @@ GitHubから受け取る：[Cozy Janggi v1.1をダウンロードする](4)
 ・将棋エンジン：Fairy-Stockfish 14（GPLv3）
 ・ゲームエンジン：Godot Engine 4.8
 ・背景画像：GPTで作った絵
-・장군・멍군の声：AI合成音声（TTS For Free）
+・「チャングン」「モングン」の声：AI合成音声（TTS For Free）
 ・背景音楽：HEALING SOUND 417 HZ · sonorahealing（Pixabay）
 ・鳥の声：Forest Wind with Birds Singing · Eryliaa（Pixabay）
 ・将棋用語の参考：大韓将棋協会
