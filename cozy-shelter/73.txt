@@ -1,4 +1,4 @@
-#EN (Release) The Janggi Game I Promised, Rebuilt from Scratch: Cozy Janggi v1.1
+#EN (Release) The Janggi Game I Promised, Rebuilt from Scratch: Cozy Janggi v1.2
 Back in June, I posted [Building a Korean Janggi Web Game, Step by Step](1). The game’s screens are in Korean and English.
 At the end of that post, I wrote down three things I wanted to do next.
 
@@ -10,7 +10,7 @@ The things I’d written down stayed on my mind.
 So this time, instead of fixing it, I built it again from the start.
 It’s 쉼터 장기 (Cozy Janggi), a 3D janggi game you play on a PC, not in a browser.
 
-I set a wooden janggi board on the floor of a hanok, with late afternoon sunlight coming in.
+I set a wooden janggi board on the floor of a hanok, with late afternoon sunlight coming in. The doors are open, so when you look up you can see a garden wall and a pine tree.
 It’s a game I made to give to my father.
 
 ■ Tuning the difficulty
@@ -61,11 +61,11 @@ If you’d like to play on your phone or need a language other than Korean or En
 Easy download: [Get it from Google Drive](3)
 You’ll see a notice that Google can’t scan the file for viruses because it’s large. It doesn’t mean a virus was found.
 
-Download from GitHub: [Download Cozy Janggi v1.1](4)
+Download from GitHub: [Download Cozy Janggi v1.2](4)
 
 The files in both places are identical. Just get one from whichever is easier.
 
-1. Download CozyJanggi_v1.1_NoInstall.zip (about 74MB) and unzip it first. It won’t run properly if you start it from inside the zip file.
+1. Download CozyJanggi_v1.2_NoInstall.zip (about 76MB) and unzip it first. It won’t run properly if you start it from inside the zip file.
 2. Run "쉼터 장기.exe" in the folder. No installation needed.
 
 The first time you run it, a "Windows protected your PC" window may appear.
@@ -83,7 +83,7 @@ The code and tests were done with Claude, Anthropic’s AI.
 
 · Janggi engine: Fairy-Stockfish 14 (GPLv3)
 · Game engine: Godot Engine 4.8
-· Background art: images made with GPT
+· Background art: images made with GPT, and the garden with Z-Image
 · Janggun and meonggun voices: AI synthesized speech (TTS For Free)
 · Background music: HEALING SOUND 417 HZ · sonorahealing (Pixabay)
 · Birdsong: Forest Wind with Birds Singing · Eryliaa (Pixabay)
@@ -94,7 +94,7 @@ The engine, fonts, music, and other bundled items follow their own licenses.
 This time, I won’t write down "things I want to do next".
 If anything feels awkward when you play, feel free to leave me a note.
 
-#JP （配布）約束していた韓国将棋を、はじめから作り直しました。Cozy Janggi v1.1
+#JP （配布）約束していた韓国将棋を、はじめから作り直しました。Cozy Janggi v1.2
 今年の6月に、[韓国将棋のウェブゲームを、少しずつ作っています](1)という記事を書きました。ゲームの画面は韓国語と英語です。
 その記事の最後に、「これからやりたいこと」を三つ書いておきました。
 
@@ -106,7 +106,7 @@ If anything feels awkward when you play, feel free to leave me a note.
 それで今回は、直すのではなく、はじめから作り直しました。
 ブラウザではなくPCで指す3Dの韓国将棋、쉼터 장기（Cozy Janggi）です。
 
-夕方近くの日差しが入る韓屋の板の間に、木の将棋盤をひとつ置きました。
+夕方近くの日差しが入る韓屋の板の間に、木の将棋盤をひとつ置きました。戸を開けてあるので、顔を上げると塀と松の木が見えます。
 父に贈ろうと思って作ったゲームです。
 
 ■ 難易度の調整
@@ -157,11 +157,11 @@ Windows PCでしか動かず、韓国語と英語に対応しています。
 かんたんに受け取る：[Google ドライブから受け取る](3)
 ファイルが大きいため、Googleがウイルス検査をできないという案内が出ます。ウイルスが見つかったという意味ではありません。
 
-GitHubから受け取る：[Cozy Janggi v1.1をダウンロードする](4)
+GitHubから受け取る：[Cozy Janggi v1.2をダウンロードする](4)
 
 二つの場所のファイルは同じです。便利なほうからひとつだけ受け取ってください。
 
-1. CozyJanggi_v1.1_NoInstall.zip（約74MB）を受け取り、まず展開します。圧縮ファイルの中から直接起動すると、正しく動きません。
+1. CozyJanggi_v1.2_NoInstall.zip（約76MB）を受け取り、まず展開します。圧縮ファイルの中から直接起動すると、正しく動きません。
 2. フォルダの中の「쉼터 장기.exe」を実行します。インストールは必要ありません。
 
 はじめて起動するとき、「Windows によって PC が保護されました」という画面が出ることがあります。
@@ -179,7 +179,7 @@ GitHubから受け取る：[Cozy Janggi v1.1をダウンロードする](4)
 
 ・将棋エンジン：Fairy-Stockfish 14（GPLv3）
 ・ゲームエンジン：Godot Engine 4.8
-・背景画像：GPTで作った絵
+・背景画像：GPTで作った絵、庭はZ-Imageで作った絵
 ・「チャングン」「モングン」の声：AI合成音声（TTS For Free）
 ・背景音楽：HEALING SOUND 417 HZ · sonorahealing（Pixabay）
 ・鳥の声：Forest Wind with Birds Singing · Eryliaa（Pixabay）
