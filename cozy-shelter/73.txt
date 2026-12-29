@@ -10,7 +10,7 @@ The things I’d written down stayed on my mind.
 So this time, instead of fixing it, I built it again from the start.
 It’s 쉼터 장기 (Cozy Janggi), a 3D janggi game you play on a PC, not in a browser.
 
-I set a wooden janggi board on the floor of a hanok, with late afternoon sunlight coming in. The doors are open, so when you look up you can see a garden wall and a pine tree.
+I set a wooden janggi board on the floor of a hanok, with late afternoon sunlight coming in. I left the doors open, so when you look up, you can see the garden wall and a pine tree.
 It’s a game I made to give to my father.
 
 ■ Tuning the difficulty
@@ -83,7 +83,7 @@ The code and tests were done with Claude, Anthropic’s AI.
 
 · Janggi engine: Fairy-Stockfish 14 (GPLv3)
 · Game engine: Godot Engine 4.8
-· Background art: images made with GPT, and the garden with Z-Image
+· Background art: made with GPT, with the garden image made using Z-Image
 · Janggun and meonggun voices: AI synthesized speech (TTS For Free)
 · Background music: HEALING SOUND 417 HZ · sonorahealing (Pixabay)
 · Birdsong: Forest Wind with Birds Singing · Eryliaa (Pixabay)
