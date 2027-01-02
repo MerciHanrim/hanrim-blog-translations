@@ -1,4 +1,4 @@
-#EN (Release) The Janggi Game I Promised, Rebuilt from Scratch: Cozy Janggi v1.2
+#EN (Release) The Janggi Game I Promised, Rebuilt from Scratch: Cozy Janggi v1.3
 Back in June, I posted [Building a Korean Janggi Web Game, Step by Step](1). The game’s screens are in Korean and English.
 At the end of that post, I wrote down three things I wanted to do next.
 
@@ -48,6 +48,8 @@ After you move a piece yourself, it points out things like why the chariot is wo
 · Janggi stories: six old tales, such as the Goryeo sailor’s pebble janggi and the day Shin Sukju lost
 · Large text and light graphics: for those with tired eyes or older laptops
 
+· Board coordinates: the frame is marked A to I and 1 to 10, like a chessboard, so you can see at a glance where each move went during a review
+
 ■ How it differs from the web game
 
 It only runs on Windows PCs, and it supports Korean and English.
@@ -61,20 +63,29 @@ If you’d like to play on your phone or need a language other than Korean or En
 Easy download: [Get it from Google Drive](3)
 You’ll see a notice that Google can’t scan the file for viruses because it’s large. It doesn’t mean a virus was found.
 
-Download from GitHub: [Download Cozy Janggi v1.2](4)
+Download from GitHub: [Download Cozy Janggi v1.3](4)
 
 The files in both places are identical. Just get one from whichever is easier.
 
-1. Download CozyJanggi_v1.2_NoInstall.zip (about 76MB) and unzip it first. It won’t run properly if you start it from inside the zip file.
+1. Download CozyJanggi_v1.3_Portable.zip (about 72MB) and unzip it first. It won’t run properly if you start it from inside the zip file.
 2. Run "쉼터 장기.exe" in the folder. No installation needed.
 
 The first time you run it, a "Windows protected your PC" window may appear.
 It shows up because this is a small free game without a code signing certificate. It doesn’t mean anything harmful was found. If you got the file from this post, click "More info" and then "Run anyway", as in the picture below.
 
 If it feels slow, try setting Graphics to "Light" in the settings.
+With Graphics on "Light", it should run on integrated graphics from around 2015 or later and 8GB of memory. For "Normal", I recommend a graphics card like a GTX 1650. These are estimates made before testing on many PCs.
 
 Anyone can enjoy it for free. However, I don’t permit modifying the game, uploading it under another name, or selling it.
 If you introduce it to someone, I’d be grateful if you shared the address of this post instead of uploading the file again.
+
+■ If you have a stronger PC: Cozy Janggi 2 (preview)
+
+This is the next game, with the hanok floor at sunset and the grain of wood and paper remade in a realistic style. The opponents and features are the same as in Cozy Janggi, and the sunlight moves slowly as you play.
+It suits a PC with a gaming graphics card, something like an RTX 3060. You can also copy over your rating and past games from Cozy Janggi.
+
+[About Cozy Janggi 2, and download](5)
+It’s still a preview, tested on only one PC so far. If you let me know how it runs, along with the name of your graphics card, it would be a great help.
 
 ■ How it was made
 
@@ -94,7 +105,7 @@ The engine, fonts, music, and other bundled items follow their own licenses.
 This time, I won’t write down "things I want to do next".
 If anything feels awkward when you play, feel free to leave me a note.
 
-#JP （配布）約束していた韓国将棋を、はじめから作り直しました。Cozy Janggi v1.2
+#JP （配布）約束していた韓国将棋を、はじめから作り直しました。Cozy Janggi v1.3
 今年の6月に、[韓国将棋のウェブゲームを、少しずつ作っています](1)という記事を書きました。ゲームの画面は韓国語と英語です。
 その記事の最後に、「これからやりたいこと」を三つ書いておきました。
 
@@ -144,6 +155,8 @@ If anything feels awkward when you play, feel free to leave me a note.
 ・「Janggi stories」（韓国将棋の物語）：高麗の船乗りの小石の将棋、申叔舟が負けた日など、昔話が6編
 ・大きな文字と軽い画質：目がかすむ方や、古いノートPCをお使いの方のために
 
+・盤の座標：チェス盤のように、ふちにAからI、1から10までが書いてあり、振り返るときにどこへ指したかがすぐわかります
+
 ■ ウェブ版と違うところ
 
 Windows PCでしか動かず、韓国語と英語に対応しています。
@@ -157,20 +170,29 @@ Windows PCでしか動かず、韓国語と英語に対応しています。
 かんたんに受け取る：[Google ドライブから受け取る](3)
 ファイルが大きいため、Googleがウイルス検査をできないという案内が出ます。ウイルスが見つかったという意味ではありません。
 
-GitHubから受け取る：[Cozy Janggi v1.2をダウンロードする](4)
+GitHubから受け取る：[Cozy Janggi v1.3をダウンロードする](4)
 
 二つの場所のファイルは同じです。便利なほうからひとつだけ受け取ってください。
 
-1. CozyJanggi_v1.2_NoInstall.zip（約76MB）を受け取り、まず展開します。圧縮ファイルの中から直接起動すると、正しく動きません。
+1. CozyJanggi_v1.3_Portable.zip（約72MB）を受け取り、まず展開します。圧縮ファイルの中から直接起動すると、正しく動きません。
 2. フォルダの中の「쉼터 장기.exe」を実行します。インストールは必要ありません。
 
 はじめて起動するとき、「Windows によって PC が保護されました」という画面が出ることがあります。
 コード署名証明書のない小さな無料ゲームなので出る案内です。有害なものが見つかったという意味ではありません。この記事から受け取ったファイルなら、下の絵のように「詳細情報」を押してから「実行」を押してください。
 
 動きが遅く感じたら、設定で画質（Graphics）を「Light」（軽く）に変えてみてください。
+「Light」なら、2015年ごろ以降の内蔵グラフィックスと8GBのメモリで動く見込みです。「Normal」（標準）には、GTX 1650くらいのグラフィックカードをおすすめします。いろいろなPCで試す前の、おおよその目安です。
 
 どなたでも無料で楽しめます。ただし、ゲームを改変すること、別の名前で公開すること、販売することは認めていません。
 紹介してくださるときは、ファイルを再びアップするかわりに、この記事のアドレスを伝えていただけるとうれしいです。
+
+■ もっと性能の良いPCをお使いなら、Cozy Janggi 2（試験版）
+
+夕暮れの板の間と、木や韓紙の質感を、実写風に新しく作り直した次の作品です。相手と機能はCozy Janggiと同じで、指しているあいだに日差しがゆっくり移っていきます。
+RTX 3060くらいのゲーム用グラフィックカードがあるPCに向いていて、Cozy Janggiの点数と記録をコピーしてくることもできます。
+
+[Cozy Janggi 2の紹介とダウンロード](5)
+まだ試験版で、1台のPCでしか試していません。どのように動くか、グラフィックカードの名前と一緒に教えていただけると、とても助かります。
 
 ■ 作り方
 
