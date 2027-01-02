@@ -105,6 +105,17 @@ The engine, fonts, music, and other bundled items follow their own licenses.
 This time, I won’t write down "things I want to do next".
 If anything feels awkward when you play, feel free to leave me a note.
 
+[그림 1] Start screen (the janggi board on the sunlit floor of a hanok)
+[그림 2] First questions (the first time you run it, the game asks you first)
+[그림 3] Game review (see at a glance where the game turned)
+[그림 4] Play with a coach (the coach tells you why)
+[그림 5] How to play (move a piece, then learn its role)
+[그림 6] Janggi stories (old tales about Korean janggi)
+[그림 7] Google Drive (hover over the file and click "Download", then click "Download anyway")
+[그림 8] Download (you only need the game file at the top)
+[그림 9] The first time you run it (click "More info", then click "Run anyway")
+[그림 10] Cozy Janggi 2 (realistic version)
+
 #JP （配布）約束していた韓国将棋を、はじめから作り直しました。Cozy Janggi v1.3
 今年の6月に、[韓国将棋のウェブゲームを、少しずつ作っています](1)という記事を書きました。ゲームの画面は韓国語と英語です。
 その記事の最後に、「これからやりたいこと」を三つ書いておきました。
@@ -211,3 +222,14 @@ RTX 3060くらいのゲーム用グラフィックカードがあるPCに向い�
 
 今回は「これからやりたいこと」を書かないことにします。
 指してみて気になるところがあれば、気軽に書き残してください。
+
+[그림 1] はじめの画面（日差しが入る韓屋の板の間に置いた将棋盤）
+[그림 2] はじめの質問（はじめて起動すると、まずお尋ねします）
+[그림 3] 「Game review」（振り返り）：どこで形勢が傾いたかがひと目でわかります
+[그림 4] 「Play with a coach」（名人の指導）：名人が理由を教えてくれます
+[그림 5] 指し方を学ぶ（駒を動かしてみてから、その役割を学びます）
+[그림 6] 「Janggi stories」（韓国将棋の物語）：韓国将棋にまつわる昔話
+[그림 7] Google ドライブ（マウスをのせて「ダウンロード」、続いて「エラーを無視してダウンロード」を押してください）
+[그림 8] ダウンロード（いちばん上のゲームファイルだけで大丈夫です）
+[그림 9] はじめて起動するとき（「詳細情報」を押し、続いて「実行」を押してください）
+[그림 10] Cozy Janggi 2（実写風のバージョン）
